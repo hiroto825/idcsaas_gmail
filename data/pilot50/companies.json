@@ -1,0 +1,452 @@
+[
+ {
+  "no": 1,
+  "code": "9432",
+  "name": "ＮＴＴ",
+  "market": "プライム（内国株式）",
+  "sector33": "情報・通信業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 2,
+  "code": "9433",
+  "name": "ＫＤＤＩ",
+  "market": "プライム（内国株式）",
+  "sector33": "情報・通信業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 3,
+  "code": "9434",
+  "name": "ソフトバンク",
+  "market": "プライム（内国株式）",
+  "sector33": "情報・通信業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 4,
+  "code": "6752",
+  "name": "パナソニック　ホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 5,
+  "code": "6758",
+  "name": "ソニーグループ",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 6,
+  "code": "6501",
+  "name": "日立製作所",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 7,
+  "code": "6702",
+  "name": "富士通",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 8,
+  "code": "6701",
+  "name": "日本電気",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 9,
+  "code": "4901",
+  "name": "富士フイルムホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "化学",
+  "sector17": "素材・化学",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 10,
+  "code": "7751",
+  "name": "キヤノン",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 11,
+  "code": "4902",
+  "name": "コニカミノルタ",
+  "market": "プライム（内国株式）",
+  "sector33": "電気機器",
+  "sector17": "電機・精密",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 12,
+  "code": "4452",
+  "name": "花王",
+  "market": "プライム（内国株式）",
+  "sector33": "化学",
+  "sector17": "素材・化学",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 13,
+  "code": "3407",
+  "name": "旭化成",
+  "market": "プライム（内国株式）",
+  "sector33": "化学",
+  "sector17": "素材・化学",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 14,
+  "code": "4183",
+  "name": "三井化学",
+  "market": "プライム（内国株式）",
+  "sector33": "化学",
+  "sector17": "素材・化学",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 15,
+  "code": "2502",
+  "name": "アサヒグループホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "食料品",
+  "sector17": "食品",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 16,
+  "code": "2503",
+  "name": "キリンホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "食料品",
+  "sector17": "食品",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 17,
+  "code": "2802",
+  "name": "味の素",
+  "market": "プライム（内国株式）",
+  "sector33": "食料品",
+  "sector17": "食品",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 18,
+  "code": "6301",
+  "name": "小松製作所",
+  "market": "プライム（内国株式）",
+  "sector33": "機械",
+  "sector17": "機械",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 19,
+  "code": "6367",
+  "name": "ダイキン工業",
+  "market": "プライム（内国株式）",
+  "sector33": "機械",
+  "sector17": "機械",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 20,
+  "code": "6326",
+  "name": "クボタ",
+  "market": "プライム（内国株式）",
+  "sector33": "機械",
+  "sector17": "機械",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 21,
+  "code": "7203",
+  "name": "トヨタ自動車",
+  "market": "プライム（内国株式）",
+  "sector33": "輸送用機器",
+  "sector17": "自動車・輸送機",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 22,
+  "code": "7267",
+  "name": "本田技研工業",
+  "market": "プライム（内国株式）",
+  "sector33": "輸送用機器",
+  "sector17": "自動車・輸送機",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 23,
+  "code": "7272",
+  "name": "ヤマハ発動機",
+  "market": "プライム（内国株式）",
+  "sector33": "輸送用機器",
+  "sector17": "自動車・輸送機",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 24,
+  "code": "1801",
+  "name": "大成建設",
+  "market": "プライム（内国株式）",
+  "sector33": "建設業",
+  "sector17": "建設・資材",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 25,
+  "code": "1812",
+  "name": "鹿島建設",
+  "market": "プライム（内国株式）",
+  "sector33": "建設業",
+  "sector17": "建設・資材",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 26,
+  "code": "1925",
+  "name": "大和ハウス工業",
+  "market": "プライム（内国株式）",
+  "sector33": "建設業",
+  "sector17": "建設・資材",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 27,
+  "code": "8801",
+  "name": "三井不動産",
+  "market": "プライム（内国株式）",
+  "sector33": "不動産業",
+  "sector17": "不動産",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 28,
+  "code": "8802",
+  "name": "三菱地所",
+  "market": "プライム（内国株式）",
+  "sector33": "不動産業",
+  "sector17": "不動産",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 29,
+  "code": "9020",
+  "name": "東日本旅客鉄道",
+  "market": "プライム（内国株式）",
+  "sector33": "陸運業",
+  "sector17": "運輸・物流",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 30,
+  "code": "9005",
+  "name": "東急",
+  "market": "プライム（内国株式）",
+  "sector33": "陸運業",
+  "sector17": "運輸・物流",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 31,
+  "code": "9064",
+  "name": "ヤマトホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "陸運業",
+  "sector17": "運輸・物流",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 32,
+  "code": "9202",
+  "name": "ＡＮＡホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "空運業",
+  "sector17": "運輸・物流",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 33,
+  "code": "9201",
+  "name": "日本航空",
+  "market": "プライム（内国株式）",
+  "sector33": "空運業",
+  "sector17": "運輸・物流",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 34,
+  "code": "9501",
+  "name": "東京電力ホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "電気・ガス業",
+  "sector17": "電力・ガス",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 35,
+  "code": "9531",
+  "name": "東京瓦斯",
+  "market": "プライム（内国株式）",
+  "sector33": "電気・ガス業",
+  "sector17": "電力・ガス",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 36,
+  "code": "9532",
+  "name": "大阪瓦斯",
+  "market": "プライム（内国株式）",
+  "sector33": "電気・ガス業",
+  "sector17": "電力・ガス",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 37,
+  "code": "8001",
+  "name": "伊藤忠商事",
+  "market": "プライム（内国株式）",
+  "sector33": "卸売業",
+  "sector17": "商社・卸売",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 38,
+  "code": "8031",
+  "name": "三井物産",
+  "market": "プライム（内国株式）",
+  "sector33": "卸売業",
+  "sector17": "商社・卸売",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 39,
+  "code": "3382",
+  "name": "セブン＆アイ・ホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "小売業",
+  "sector17": "小売",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 40,
+  "code": "8267",
+  "name": "イオン",
+  "market": "プライム（内国株式）",
+  "sector33": "小売業",
+  "sector17": "小売",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 41,
+  "code": "8306",
+  "name": "三菱ＵＦＪフィナンシャル・グループ",
+  "market": "プライム（内国株式）",
+  "sector33": "銀行業",
+  "sector17": "銀行",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 42,
+  "code": "8316",
+  "name": "三井住友フィナンシャルグループ",
+  "market": "プライム（内国株式）",
+  "sector33": "銀行業",
+  "sector17": "銀行",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 43,
+  "code": "8766",
+  "name": "東京海上ホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "保険業",
+  "sector17": "金融（除く銀行）",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 44,
+  "code": "4503",
+  "name": "アステラス製薬",
+  "market": "プライム（内国株式）",
+  "sector33": "医薬品",
+  "sector17": "医薬品",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 45,
+  "code": "5108",
+  "name": "ブリヂストン",
+  "market": "プライム（内国株式）",
+  "sector33": "ゴム製品",
+  "sector17": "自動車・輸送機",
+  "size": "TOPIX Large70"
+ },
+ {
+  "no": 46,
+  "code": "7912",
+  "name": "大日本印刷",
+  "market": "プライム（内国株式）",
+  "sector33": "その他製品",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 47,
+  "code": "7911",
+  "name": "ＴＯＰＰＡＮホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "その他製品",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 48,
+  "code": "2432",
+  "name": "ディー・エヌ・エー",
+  "market": "プライム（内国株式）",
+  "sector33": "情報・通信業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Mid400"
+ },
+ {
+  "no": 49,
+  "code": "6098",
+  "name": "リクルートホールディングス",
+  "market": "プライム（内国株式）",
+  "sector33": "サービス業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Core30"
+ },
+ {
+  "no": 50,
+  "code": "4324",
+  "name": "電通グループ",
+  "market": "プライム（内国株式）",
+  "sector33": "サービス業",
+  "sector17": "情報通信・サービスその他",
+  "size": "TOPIX Mid400"
+ }
+]
