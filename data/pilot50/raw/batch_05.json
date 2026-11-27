@@ -1,0 +1,609 @@
+{
+ "batch": "05",
+ "companies": [
+  {
+   "code": "7267",
+   "name": "本田技研工業",
+   "status": "一部調査",
+   "checked_scope": "WebSearch（IGNITION/2026新事業/有料サービス/Gachaco/Ashirase/Striemo/SmaChari）、Hondaニュース: UNI-ONE事業化(2025-09-08)、Gachaco連結子会社化(2026-04-01)、SmaChari Kitライセンス事業(2025-10-15)、JMS2025出展概要、UNI-ONE公式サイト、SmaChari公式サイト、ストリーモPR TIMES(2026-08-04)",
+   "remaining": "PathAhead(2026-03設立)はケニアで2027年実証・2028年量産予定のため候補外。Ashirase(IGNITION発)の2026年有料事業(IndoorFlow等)は実証中心で本文未精査。Gachaco料金ページ(SPAで取得不可)、UNI-ONE有料契約数",
+   "official_site": "https://global.honda/jp/"
+  },
+  {
+   "code": "7203",
+   "name": "トヨタ自動車",
+   "status": "一部調査",
+   "checked_scope": "WebSearch（新規事業/BE creation/2026新サービス/KINTO決算）、トヨタニュースルーム2026-07-16 OneStreamリリース本文、onestream.co.jp（トップ・ニュース・導入ステップ・導入事例・2026-07-16 PDF）、KINTO商品ページ、官報決算DB(catr.jp)、日刊工業(2025-06)、LOGISTICS TODAY(2026-09-07)",
+   "remaining": "OneStreamの料金・有料契約の一次根拠、KINTO決算公告の官報原本確認、Woven by Toyota・TEEMO(EV充電)・e-Palette等の他候補は未精査",
+   "official_site": "https://global.toyota/jp/"
+  },
+  {
+   "code": "7272",
+   "name": "ヤマハ発動機",
+   "status": "一部調査",
+   "checked_scope": "WebSearch（新規事業2026/販売開始）、2026年ニュースリリース一覧（1〜11月）全件見出し、ENYRING試験導入(2026-11-10)・きたもっく協業(2026-07-17)本文、無人システム/森林計測RINTOサイト（トップ・サービス・ソリューション/納入先）",
+   "remaining": "WebSearch上限到達のため追加検索不可。バイクレンタル『ビジネスシリーズ』(2026-11-16開始と検索要約、本文未閲覧)、Forecha(MTBパーク)料金、RINTO料金・受注推移、医療・細胞ピッキング等その他新事業、決算説明資料の新規事業言及は未確認",
+   "official_site": "https://global.yamaha-motor.com/jp/"
+  }
+ ],
+ "cases": [
+  {
+   "company_code": "7267",
+   "entity": "本田技研工業",
+   "parent": "本田技研工業(7267)",
+   "entity_type": "自社",
+   "business_name": "ハンズフリーパーソナルモビリティ「UNI-ONE」法人向けサービス契約",
+   "verdict": "収録",
+   "region": "日本",
+   "launch_date": "2025-09-24発売（法人向け）",
+   "target_customer_problem": "テーマパーク・商業施設・オフィス・介護/医療施設など。来場者が施設内を長く歩く負担で外出・滞在を控える、作業者の移動負荷、モビリティ導入時の事故リスクや資産保有・保守の負担",
+   "offering_value": "座って体重移動だけで移動でき両手が使える着座型モビリティを、バッテリー・充電器・定期点検・オンサイト修理・コールセンター・保険・運用管理アプリまで一括したサービス契約で提供。1日単位の短期レンタルも用意",
+   "revenue_model": "月額サービス契約（1台・税込: 3年契約 12万円/10台以上10万円、6年契約 9万円/8万円）、短期レンタル1日5万5000円/台。販売予定1,000台（2030年までの5年間）",
+   "origin_assets": "ASIMO等のロボティクス研究で培ったバランス制御技術（U3-X、UNI-CUBの後継）",
+   "paid_evidence": "2025-09-08リリースで発売日・料金表・販売方法（公式サイト経由のサービス契約）を明記[1]",
+   "scalability": "公式サイト経由で国内法人に共通のパッケージ・料金で販売[1][2]。用途も施設回遊・業務負荷軽減・リハビリ等に横展開を提示[2]。有料契約数は未確認",
+   "ingenuity": "機体売切りではなく、機体＋保険＋保守＋運用管理を含むアウトソーシング型サービス契約にし、施設側の固定資産化・保険・保守の手間を不要にした[2]",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "有料契約数・売上の開示は確認できず（導入例: ハーモニーランド2025-10導入予定[1]）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "自社資産の転用＋利用障壁の解消（収益モデルの変更）",
+    "comparison": "モビリティ機器の購入（資産保有・保険・保守を施設側が手配）",
+    "difference": "ASIMO由来の制御技術を施設向け移動サービスに転用し、機体・バッテリー・保険・保守・アプリを月額契約に一括。1日単位レンタルも用意",
+    "effect": "施設は固定資産化や保険・保守の手間なく、設備や専門知識なしで導入でき、来場者の回遊・滞在時間向上を狙える（会社説明）"
+   },
+   "reason": "基本条件（自社技術の事業化、具体的商品、料金明示の有料販売、共通パッケージでの法人展開、売切りからサービス契約への転換）とBを確認。2026年情報は公式サイトの日付付きニュース（2026-04、2026-10、2026-11）。Aは未確認",
+   "facts_confirmed": "2023年から有償実証、2025-01型式認定（移動用小型車）、2025-09-24発売",
+   "todo": "有料契約数・導入施設数の推移",
+   "current_status": "提供中",
+   "service_url": "https://www.honda.co.jp/UNI-ONE/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.honda/jp/news/2025/c250908a.html",
+     "title": "ハンズフリーパーソナルモビリティ「UNI-ONE」の事業化を決定",
+     "published": "2025-09-08",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "発売日、料金表、パッケージ内容、販売方法、ASIMO由来技術、販売予定台数"
+    },
+    {
+     "id": 2,
+     "url": "https://www.honda.co.jp/UNI-ONE/",
+     "title": "UNI-ONE公式サイト",
+     "published": "不明（掲載ニュース 2026-04-10, 2026-10-07, 2026-10-19, 2026-11-05）",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "アウトソーシング型サービス契約（固定資産化・保険・保守不要）、用途、2026年のイベント・出展情報"
+    }
+   ],
+   "fact_vs_inference_note": "顧客効果（回遊性・売上向上）は会社の説明であり実績値は未確認"
+  },
+  {
+   "company_code": "7267",
+   "entity": "本田技研工業（販売はライセンス先ホダカ株式会社）",
+   "parent": "本田技研工業(7267)",
+   "entity_type": "自社",
+   "business_name": "自転車電動アシスト化・コネクテッド化サービス「SmaChari」／SmaChari Kitライセンス事業",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "SmaChari Kitライセンス販売 2025-10-15開始（SmaChari自体の開始日は未確認）",
+   "target_customer_problem": "通学高校生の体力負担・事故不安。自転車メーカー/販売店にとっては電動アシスト車の開発負担",
+   "offering_value": "既存の多様な自転車に後付けできる電動アシストユニット＋アプリ（法規準拠のアシスト出力算出、走行データ・位置共有等）",
+   "revenue_model": "自転車製造・販売企業への制御ソフト等のライセンスとコネクテッドプラットフォームの有償提供、Kitはホダカがライセンスに基づき販売",
+   "origin_assets": "Hondaの電動・制御技術、新事業創出プログラムIGNITION",
+   "paid_evidence": "Honda発表で『各種ライセンス…ならびにコネクテッドプラットフォームを有償で提供』と明記、Kit販売開始[1]",
+   "scalability": "Kitパッケージ化で多くの販売店が取り扱い可能に[1]。搭載車はKhodaabloom、NESTO等複数モデル・販売店[2]",
+   "ingenuity": "従来は完成車ごとに販売会社と共同開発→ユニット＋ソフトをKit化しライセンス販売、販売店が幅広い車種・価格帯で搭載車を提供可能に[1]",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "収益モデル・提供構造の変更",
+    "comparison": "完成車ごとの共同開発",
+    "difference": "Kit化したライセンス販売",
+    "effect": "取扱店舗・車種の選択肢拡大（会社説明）"
+   },
+   "reason": "有料性・展開性・Bは2025年資料で確認できたが、対象期間(2026年)に公開/更新された日付付き情報を確認できないため保留（公式サイトに『2026年2月以降に製造された車両』の記載はあるがページ日付不明）",
+   "facts_confirmed": "IGNITION発サービス。2025-10-15にKitライセンス事業開始、完成車は2026年1月以降順次発売予定と発表",
+   "todo": "2026年の日付付き発表、搭載車販売台数・取扱店数",
+   "current_status": "提供中",
+   "service_url": "https://www.honda.co.jp/SmaChari/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.honda/jp/topics/2025/c_2025-10-15.html",
+     "title": "さまざまな自転車へ「SmaChari」の搭載を可能にする「SmaChari Kit」のライセンス事業を開始",
+     "published": "2025-10-15",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "ライセンス事業、有償提供、従来との違い、IGNITION発"
+    },
+    {
+     "id": 2,
+     "url": "https://www.honda.co.jp/SmaChari/",
+     "title": "SmaChari公式サイト",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "搭載車ラインアップと販売店、正規品証明シール（2026年2月以降製造車）"
+    }
+   ],
+   "fact_vs_inference_note": "B判断は会社説明に基づく評価"
+  },
+  {
+   "company_code": "7267",
+   "entity": "株式会社ストリーモ",
+   "parent": "本田技研工業(7267)",
+   "entity_type": "スピンアウト",
+   "business_name": "立ち乗り三輪電動モビリティ「Striemo」",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2023年デリバリー開始（会社概要記載）",
+   "target_customer_problem": "高齢化・過疎地域の移動課題、都市部業務移動（駐車場不足・酷暑）",
+   "offering_value": "バランスアシストで極低速でも転びにくい立ち乗り三輪電動モビリティ",
+   "revenue_model": "未確認（個人販売・レンタル・事業用利用と記載、価格は本文で未確認）",
+   "origin_assets": "Hondaのオープンイノベーションで開発、IGNITIONを通じて設立（Honda JMS2025資料）",
+   "paid_evidence": "未確認（『2023年よりデリバリー』『レンタル…事業用利用も開始』の記載のみ）[1]",
+   "scalability": "個人・レンタル・アミューズメントパーク・物流倉庫で利用と記載[1]",
+   "ingenuity": "未確認",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2026年情報（セコムでの実証開始）はあるが実証。有料販売の料金・実績、A・Bの根拠を本文で確認できず保留",
+   "facts_confirmed": "Honda IGNITION発で設立、ストリーモ社が販売[2]。2026-08セコム業務利用の実証開始[1]",
+   "todo": "価格、販売台数、法人導入（有料）事例",
+   "current_status": "提供中",
+   "service_url": "https://striemo.com/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000130.000102850.html",
+     "title": "ストリーモ、セコム株式会社の警備・巡回業務用モビリティとして実証開始",
+     "published": "2026-08-04",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "実証開始、会社概要（2023年デリバリー開始、用途）"
+    },
+    {
+     "id": 2,
+     "url": "https://global.honda/jp/news/2025/c251016.html",
+     "title": "「Japan Mobility Show 2025」Honda出展概要について",
+     "published": "2025-10-16",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "IGNITIONを通じて設立されたストリーモが販売"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "7267",
+   "entity": "株式会社Gachaco",
+   "parent": "本田技研工業(7267)（2026-04-01連結子会社化、出資47%）",
+   "entity_type": "子会社",
+   "business_name": "電動二輪車向け共通仕様交換式バッテリーシェアリング",
+   "verdict": "保留",
+   "region": "日本（東京・大阪中心）",
+   "launch_date": "2022年10月（法人向け）、2024年1月個人向け開始",
+   "target_customer_problem": "電動二輪ユーザーの充電待ち・航続距離不安、法人の電動二輪運用",
+   "offering_value": "ステーションで充電済みバッテリーに交換できる会員サービス",
+   "revenue_model": "未確認（公式サイトがJS描画で料金本文を取得できず）",
+   "origin_assets": "Honda Mobile Power Pack e:等の交換式バッテリー技術、二輪メーカー共通仕様",
+   "paid_evidence": "未確認",
+   "scalability": "東京・大阪中心にステーション網拡大と記載[1]",
+   "ingenuity": "二輪メーカー4社とENEOSによる共通仕様バッテリーの共同インフラ（評価未了）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2022年にENEOS・Honda・カワサキ・スズキ・ヤマハ発動機の5社で共同設立（Hondaは共同創出側）。2026年情報はあるが料金・有料会員実績を本文で確認できず保留。出資先事業の紹介に当たるかも要判断",
+   "facts_confirmed": "2026-04-01にHondaが3.4億円の第三者割当を引受け連結子会社化。今後、電動建機向けシェアリング、法人事業所内ステーションのレンタル・保守を予定",
+   "todo": "料金表、会員数・ステーション数の推移",
+   "current_status": "提供中",
+   "service_url": "https://gachaco.co.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.honda/jp/news/2026/c260401.html",
+     "title": "「株式会社Gachaco」の第三者割当による発行株式の引き受けおよび連結子会社化について",
+     "published": "2026-04-01",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "設立経緯、サービス開始時期、連結子会社化、今後の方針"
+    }
+   ],
+   "fact_vs_inference_note": "ヤマハ発動機も株主（7272と重複のためHonda側に記録）"
+  },
+  {
+   "company_code": "7267",
+   "entity": "PathAhead株式会社",
+   "parent": "本田技研工業(7267)",
+   "entity_type": "スピンアウト",
+   "business_name": "砂漠の砂を骨材とする道路素材「Rising Sand」",
+   "verdict": "除外",
+   "region": "ケニア等アフリカ（計画）",
+   "launch_date": "未提供（2027年実証開始、2028年量産開始計画）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "IGNITION",
+   "paid_evidence": "なし（計画段階）",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "非該当",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "会社設立と実証(2027年〜約3年)・量産(2028年ケニア工場)計画のみで有料提供前（2026-03-31リリース本文で確認）",
+   "facts_confirmed": "2026-03-31設立発表。砂漠の砂を造粒した人工骨材をアフリカの建設事業者向けに供給予定",
+   "todo": "2028年以降の販売開始",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.honda/jp/news/2026/c260331.html",
+     "title": "新事業創出プログラムIGNITION発のスタートアップ「PathAhead株式会社」設立",
+     "published": "2026-03-31",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "設立、実証・量産計画"
+    }
+   ],
+   "fact_vs_inference_note": "基準: 会社設立のみ・実証段階により除外"
+  },
+  {
+   "company_code": "7203",
+   "entity": "OneStream株式会社",
+   "parent": "トヨタ自動車(7203)",
+   "entity_type": "スピンアウト",
+   "business_name": "コンテナ物流DXプラットフォーム「One Stream」",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認（トヨタ社内で提供後、2026-06-29に吸収分割で承継。サービスの有料提供開始日は未確認）",
+   "target_customer_problem": "荷主・倉庫会社・輸送(ドレージ)会社・港湾関係者。電話/メール/紙/個別システムに情報が分断され、トラック荷待ち・空車回送・倉庫作業負荷が生じている",
+   "offering_value": "貨物準備〜トラック輸送〜港湾受付・予約までの情報を関係者間で共有するクラウド基盤（コンテナ追跡、配車、バース予約、搬入票自動作成等）と現場改善の伴走",
+   "revenue_model": "未確認（サイトは『お見積り』問い合わせのみ。料金体系の記載なし）",
+   "origin_assets": "トヨタ生産方式(TPS/JIT)・現場改善ノウハウ、トヨタ社内新事業制度『BE creation』",
+   "paid_evidence": "未確認。公式サイトに『資料請求、お見積り』の問い合わせ導線と『調査・トライアル→導入』の手順はあるが、料金・有料契約数の記載は本文で確認できず[2][3]",
+   "scalability": "国際戦略港湾6港対応、2025年度に国内主要港へ展開完了と記載、部分導入可能な導入手順あり[2][4]。コンテナ輸送取扱量累計約5万本[2]",
+   "ingenuity": "システム導入でなく現場改善とデジタル化を一体で提供し、企業・工程間で分断された物流情報を荷主〜港湾で共有（会社発表の効果: コンテナ車両滞在時間70%低減、輸送回転数最大101%向上）[1][4]",
+   "A": {
+    "judgement": "参考実績あり",
+    "viewpoint": "利用実績",
+    "evidence": "コンテナ輸送取扱量 累計約5万本（2026-11-05時点、有料内訳不明）[2]",
+    "period": "〜2026-11"
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用／取引・提供構造の変更",
+    "comparison": "電話・FAX・紙・個別システムによる情報伝達",
+    "difference": "荷主・倉庫・輸送・港湾が同じ情報を見て進める共通基盤＋TPS型の現場改善",
+    "effect": "滞在時間70%低減等（会社発表、導入先の範囲不明）"
+   },
+   "reason": "2026年情報・展開性は確認できたが、有料提供（料金・有料契約）の根拠を本文で確認できないため保留",
+   "facts_confirmed": "BE creation発の初の分社会社。2026-04設立、2026-06-29トヨタから事業承継、上組・フジトランス・NEインベストメントが出資。2026-11-02搬入票自動作成機能を提供開始",
+   "todo": "料金体系・有料契約社数、導入事例の顧客名と契約形態",
+   "current_status": "提供中",
+   "service_url": "https://onestream.co.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.toyota/jp/newsroom/corporate/44655993.html",
+     "title": "トヨタ自動車の新事業創出の仕組み「BE creation」から生まれた初の事業会社、OneStream社が始動",
+     "published": "2026-07-16",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "設立・事業承継・出資・サービス内容"
+    },
+    {
+     "id": 2,
+     "url": "https://onestream.co.jp/",
+     "title": "One Stream 公式サイト（ニュース一覧）",
+     "published": "2026-11-18更新（各ニュース日付付き）",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "6港対応、累計約5万本、主要港展開完了、新機能提供、問い合わせ導線"
+    },
+    {
+     "id": 3,
+     "url": "https://onestream.co.jp/procedure/",
+     "title": "導入ステップ | One Stream",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "調査・トライアル→導入→アフターサポートの手順、部分導入可"
+    },
+    {
+     "id": 4,
+     "url": "https://onestream.co.jp/assets/pdf/news/2026/20260716.pdf",
+     "title": "「OneStream」独立・資本体制確立のお知らせ",
+     "published": "2026-07-16",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "吸収分割日2026-06-29、導入効果（70%低減・101%向上）"
+    }
+   ],
+   "fact_vs_inference_note": "効果数値は会社発表。有料性は未確認のため推定しない"
+  },
+  {
+   "company_code": "7203",
+   "entity": "株式会社KINTO",
+   "parent": "トヨタ自動車(7203)（トヨタファイナンシャルサービス経由の子会社）",
+   "entity_type": "子会社",
+   "business_name": "クルマのサブスクリプション「KINTO（KINTO ONE）」",
+   "verdict": "収録",
+   "region": "日本",
+   "launch_date": "2019年7月全国展開開始（2025年記事による）。商用車の取扱いは2026-09-04開始",
+   "target_customer_problem": "車を持つ際の税金・保険・車検・メンテナンスなど諸費用と手続きの煩雑さ、若年層の高額な任意保険料、法人・個人事業主の車両管理負担",
+   "offering_value": "車両代・任意保険・自動車税・メンテナンス・ロードサービスを月額に含めWEBで契約できる定額利用。任意保険は年齢・等級に影響されず、事故で保険を使っても月額不変",
+   "revenue_model": "月額定額利用料（例: プロボックス月額2万5080円(税込)〜、7年契約）＋基準走行距離超過料金（1km11円）",
+   "origin_assets": "トヨタ/レクサス車両と販売店網（正規店メンテナンス）、トヨタファイナンシャルサービスの金融機能",
+   "paid_evidence": "商品ページに月額利用料に含まれる内容と申込の流れを記載[3]。2026-09の商用車取扱開始報道で月額2万5080円(税込)〜と料金明記[2]",
+   "scalability": "全国でWEB/販売店から申込可能な共通の商品・手続き[3]。乗用車に加え2026-09に商用車へ対象拡大、個人・法人とも提供[2]。累計申込13万7000件(2024年12月末、2025年記事)[4]",
+   "ingenuity": "車両購入・通常ローン/リースでは別払いの任意保険・税・整備を月額に一本化し、保険を年齢・等級非連動にした（若年層や法人の費用変動リスクをKINTO側が負う）[3]",
+   "A": {
+    "judgement": "該当",
+    "viewpoint": "売上拡大・収益性確立",
+    "evidence": "KINTO社の官報決算（catr.jp掲載）: 売上高 587億700万円（2025年3月期）→773億6700万円（2026年3月期, +31.78%）、当期純利益 7億9500万円→30億2200万円。2025年3月期に創業以来初の黒字（日刊工業 2025-06-21）。※KINTO社単体の数値でありサブスク以外（中古車販売等）も含む",
+    "period": "2024年3月期〜2026年3月期"
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "収益モデルの変更",
+    "comparison": "車両購入・ローン＋任意保険等を個別契約",
+    "difference": "保険・税・整備を月額定額に含め、任意保険を年齢・等級非連動、事故時も月額不変",
+    "effect": "利用者の費用変動・手続き負担を解消、法人は経費一括計上が可能（日刊工業記事）"
+   },
+   "reason": "基本条件（グループ創出・具体的商品・有料・全国共通提供・保険込み定額という工夫）を満たし、A（KINTO社売上・利益の2期比較、黒字化）とBを確認。2026年情報は商用車取扱開始報道とFY2026/3決算。大企業が金融子会社で支払い形態を変えて新顧客層を獲得した参考例",
+   "facts_confirmed": "上記",
+   "todo": "FY2026/3決算公告の官報原本確認、事業別内訳",
+   "current_status": "提供中",
+   "service_url": "https://kinto-jp.com/kinto_one/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://catr.jp/companies/2c2d3/60863",
+     "title": "株式会社KINTOの会社情報・決算公告 | 官報決算データベース",
+     "published": "不明（2026年3月期決算を掲載）",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "売上高・純利益の推移（2023/3〜2026/3）、親会社トヨタ自動車"
+    },
+    {
+     "id": 2,
+     "url": "https://www.logi-today.com/996737",
+     "title": "KINTO、月5000キロ基準で商用車サブスク",
+     "published": "2026-09-07",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "2026-09-04商用車取扱開始、月額料金・含まれる費用・法人向け専任サポート"
+    },
+    {
+     "id": 3,
+     "url": "https://kinto-jp.com/kinto_one/",
+     "title": "KINTO ONE 商品ページ",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "月額に含まれる内容、年齢・等級非連動の任意保険、WEB申込"
+    },
+    {
+     "id": 4,
+     "url": "https://newswitch.jp/p/46078",
+     "title": "トヨタのサブスク「キント」、創業初の当期黒字を達成",
+     "published": "2025-06-21",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "2025年3月期初の黒字、売上587億円、累計申込13万7000件(2024年12月末)、法人契約好調（2025年以前の補足）"
+    },
+    {
+     "id": 5,
+     "url": "https://bestcarweb.jp/news/1246612",
+     "title": "KINTOが50億円の赤字から初の黒字達成！",
+     "published": "2025-06-16",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "2019年7月全国展開開始、2020〜2023年赤字（補足）"
+    }
+   ],
+   "fact_vs_inference_note": "財務数値は官報決算DBという集計サイト経由（官報原本は未閲覧）。KINTO社単体数値をサブスク事業の代理指標とみなす点、Bの『費用変動リスクを負う』は評価"
+  },
+  {
+   "company_code": "7272",
+   "entity": "ヤマハ発動機（経営戦略本部 新事業開発統括部）",
+   "parent": "ヤマハ発動機(7272)",
+   "entity_type": "自社",
+   "business_name": "森林情報デジタル化サービス「RINTO」（無人ヘリLiDAR森林計測・解析・クラウド）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "林野庁・自治体・森林組合・林業事業体等。広範囲の森林内部（幹・地表面）の現況把握、境界確認・防災マップ作成の手間",
+   "offering_value": "産業用無人ヘリに高性能LiDARを搭載し自動航行・低空低速で計測、森林全域を3次元点群で再現し解析・クラウドで提供",
+   "revenue_model": "未確認（計測・解析・クラウドのサービスラインナップ。料金記載なし）",
+   "origin_assets": "農薬散布用産業用無人ヘリの機体・飛行制御技術",
+   "paid_evidence": "未確認。『主な事業実績（納入先）』として林野庁・森林整備センター・複数県市町・森林組合連合会・民間企業を列挙[2]が、料金・契約形態の明示なし",
+   "scalability": "計測・解析・クラウドの共通ラインナップで多数の公的機関・民間に納入実績[1][2]",
+   "ingenuity": "散布用無人ヘリの機動性・飛行制御を森林計測に転用し、上空からの計測だけで幹・地表面まで高密度点群を取得（会社説明）。導入例: 豊田市で反射板によるUAVレーザ境界測量、磐田市で防災マップ[2]",
+   "A": {
+    "judgement": "参考実績あり",
+    "viewpoint": "納入先の広がり",
+    "evidence": "納入先 国・県・市町村・団体・民間20超（時点・件数推移不明）[2]",
+    "period": "不明"
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用",
+    "comparison": "未確認（従来の森林調査手法との定量比較は本文に無し）",
+    "difference": "無人ヘリ＋LiDARで林内まで計測",
+    "effect": "境界測量の大幅な効率化（豊田市事例、定量値なし）"
+   },
+   "reason": "多数の納入実績と2026年の日付付き情報（サイトのニュース 2026-04〜09）はあるが、有料提供の明示（料金・契約）と従来比の具体的差・効果を本文で確認できず保留",
+   "facts_confirmed": "新事業開発統括部が運営。2026年は徳島大学等とのネイチャークレジット創出プロジェクト(2026-07-14)、遺跡地形計測協力など",
+   "todo": "料金・受注件数/売上推移、開始時期",
+   "current_status": "提供中",
+   "service_url": "https://www.yamaha-motor.co.jp/ums/forest/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.yamaha-motor.co.jp/ums/forest/services/survey/",
+     "title": "RINTO 森林計測サービス",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "サービス内容、計測技術、運営部署"
+    },
+    {
+     "id": 2,
+     "url": "https://www.yamaha-motor.co.jp/ums/forest/solution/",
+     "title": "RINTO ソリューション（導入事例・主な事業実績）",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "導入事例（磐田市・豊田市）、納入先一覧"
+    },
+    {
+     "id": 3,
+     "url": "https://www.yamaha-motor.co.jp/ums/forest/",
+     "title": "森林計測サービス トップ（お知らせ）",
+     "published": "お知らせ最新 2026-09-24",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "2026年の活動（プロジェクト・出展）"
+    }
+   ],
+   "fact_vs_inference_note": "『納入』を有料取引とみなすのは推論のため保留"
+  },
+  {
+   "company_code": "7272",
+   "entity": "ENYRING GmbH",
+   "parent": "ヤマハ発動機(7272)",
+   "entity_type": "子会社",
+   "business_name": "電動アシスト自転車＋交換式バッテリーのモビリティサービス（ベルリン）",
+   "verdict": "除外",
+   "region": "ドイツ",
+   "launch_date": "2026年10月末 試験導入開始",
+   "target_customer_problem": "配送・従業員移動・レンタルバイク事業者の充電手間と待ち時間、車両運用効率",
+   "offering_value": "電動アシスト自転車・交換式バッテリー・交換ステーション・アプリの一体提供",
+   "revenue_model": "未確認",
+   "origin_assets": "電動アシスト自転車(PAS)・バッテリー技術",
+   "paid_evidence": "なし（試験導入）",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "非該当",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2026-11-10発表は『試験導入』で、事業展開に向けた検証段階（実証段階のため除外）",
+   "facts_confirmed": "2023年12月設立のベルリン子会社。複数パートナーと配送・従業員モビリティ・レンタルで試験導入",
+   "todo": "本格有料提供開始の有無",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.yamaha-motor.com/jp/news/2026/1110/enyring.html",
+     "title": "欧州の子会社で電動アシスト自転車・交換式バッテリーを活用したサービスを試験導入",
+     "published": "2026-11-10",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "試験導入、サービス構成、子会社設立時期"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "7272",
+   "entity": "ヤマハ発動機",
+   "parent": "ヤマハ発動機(7272)",
+   "entity_type": "自社",
+   "business_name": "マウンテンバイクフィールド運営・運営支援事業（Forecha、キタカルバイクパーク100）",
+   "verdict": "保留",
+   "region": "日本（静岡県森町、群馬県北軽井沢）",
+   "launch_date": "Forecha 2026年5月開設、キタカルバイクパーク100 2026-07-17開設",
+   "target_customer_problem": "MTBの走行環境・体験機会が少ない利用者、遊休山林を活用したい施設・山林保有者",
+   "offering_value": "フィールド作り、施設・予約管理、初心者講習、広報、ツアー造成の運営ノウハウとe-MTB(YPJ-MT Pro等)の提供",
+   "revenue_model": "未確認（協業は覚書。運営支援の対価・入場料金は本文に記載なし）",
+   "origin_assets": "電動アシスト付MTBの開発製造、自社運営パークForechaで蓄積した運営知見",
+   "paid_evidence": "未確認",
+   "scalability": "自社パークの知見を他施設の運営支援へ展開（2拠点目）[1]。3拠点目以降・共通メニューは未確認",
+   "ingenuity": "製品販売に加え、遊休山林のコース化と運営支援でe-MTBの利用場所・機会そのものを作る（会社説明）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2026年開始の新事業だが、有料の運営支援契約・料金、複数顧客向け共通提供の根拠を確認できず保留（協業は覚書段階）",
+   "facts_confirmed": "2026-07-17 きたもっくと協業覚書、運営支援とe-MTB提供。2026年5月Forecha開設",
+   "todo": "運営支援の有償性、Forechaの利用料金・利用者数",
+   "current_status": "提供中",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://global.yamaha-motor.com/jp/news/2026/0717/ebike.html",
+     "title": "群馬のマウンテンバイクフィールド運営に関する協業を開始",
+     "published": "2026-07-17",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "協業内容、Forecha開設、事業創出の狙い"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  }
+ ]
+}

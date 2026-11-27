@@ -1,0 +1,433 @@
+{
+  "batch": "07",
+  "companies": [
+    {
+      "code": "9064",
+      "name": "ヤマトホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026/提供開始、軽貨物安全管理アプリ、SST共同輸配送、MY MEDICA）。本文確認: 共同通信PRワイヤー掲載のヤマトHDリリース（e-TranSpot 2026-06、MY MEDICA fem 2026-09、MY MEDICA後払い 2026-08）、e-TranSpotサービスページ、SST公式サイト（トップ・サービス紹介・導入事例2件・ニュース2026-11-20）、LOGISTICS TODAY（2026-03-18、2026-05-07、2026-10-02）、LNEWS（2026-08）。CVC（KURONEKO Innovation Fund）出資案件は対象外として未深掘り",
+      "remaining": "e-TranSpotの料金額・契約数、MY MEDICAの法人契約料金・有料契約数、SSTの連結関係（出資比率）とSST便の利用社数推移、統合レポート2026の新規事業記載",
+      "official_site": "https://www.yamato-hd.co.jp/"
+    },
+    {
+      "code": "9202",
+      "name": "ANAホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、社内起業/ドローン、ANAモバイル、PR TIMES法人向け新サービス、統合報告書2026）。本文確認: ケータイWatch（ANAモバイル 2026-03-24）、avatarin公式リリース（2026-08-21）、共同通信PRワイヤー（BLUE SKY LIFE 2026-07）、LOGISTICS TODAY（ドローン測量覚書 2026-03-16）。ANAグループ法人ソリューションページ（ana.co.jp/group/solution/）は取得タイムアウトで未読。統合報告書2026 PDFは未読",
+      "remaining": "統合報告書2026・決算説明資料の新規事業（ANA X、ANAあきんど、ANAビジネスソリューション等）記載、avatarinの外部顧客向け有料実績、ANAグループ法人ソリューションの2026年新商品",
+      "official_site": "https://www.ana.co.jp/group/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "9064",
+      "entity": "Sustainable Shared Transport株式会社（SST）",
+      "parent": "ヤマトホールディングス（9064）が2024年に設立。ヤマトグループが大株主（出資比率・連結区分は未確認。富士通・国交省も出資）",
+      "entity_type": "子会社",
+      "business_name": "共同輸配送サービス「SST便」（パレット単位混載）および鉄道混載「パレットレール便」",
+      "verdict": "収録",
+      "region": "日本（宮城〜熊本の幹線、首都圏域内、2026年11月から北海道⇔関東の鉄道区間）",
+      "launch_date": "SST便: 2025年2月1日（検索結果記載・本文では2025年開始記事は未読）／首都圏域内輸送: 2026年3月／パレットレール便: 2026年5月",
+      "target_customer_problem": "中ロット（数パレット）の荷物を持つ荷主・物流事業者。トラック貸切は少量だと割高、単価一律の発送は数が増えると割高、ドライバー不足（2024年問題）・改正物効法/CLO対応・CO2削減の要請。鉄道はコンテナ単位貸切が前提で中小ロットには使いづらい",
+      "offering_value": "標準パレットスペース単位で必要な分だけ事前予約できる混載の共同輸配送（定時運行・中継/リレー輸送）。パレットレール便は既存貨物列車の空きスペースにパレット1枚から混載し、着駅からSST手配トラックで指定納品先まで配送。鉄道手配はSSTが一元管理、一般トラックで積替ステーションへ持込可",
+      "revenue_model": "荷主の従量課金（パレットスペース単位、事前予約・単価変動制）。パレットレール便標準価格: 新潟エリア向け1パレット12,000円（税別）、長野エリア向け11,500円（税別）、着駅50km圏配達込み",
+      "origin_assets": "ヤマトグループの宅配で培った標準化ノウハウ・サステナビリティ関連ノウハウ（記事記載）。データ基盤はSIPで富士通主導で構築したものを活用",
+      "paid_evidence": "SST公式サービス紹介に『事前予約と単価変動制の価格体系でサービスを提供』と明記[4]。パレットレール便の標準価格（1パレット12,000円/11,500円、税別）と予約締切が公表[2][3]。導入企業事例（ダイキン工業、富士通）で実運用・効果を確認[5][6]",
+      "scalability": "共通の規格（1.1m×1.1m×2.0mのパレットスペース）・予約方式・価格体系で複数荷主に提供。約40社の地域物流事業者とパートナー契約、約1600社加盟の日本ローカルネットワークシステム協同組合連合会と連携協定[1]。エリアを首都圏域内（2026/3）、北海道（2026/11）へ拡大[7][8]",
+      "ingenuity": "従来はトラック貸切か単価一律の路線便、鉄道はコンテナ単位貸切の二択だった中ロット輸送を、パレット単位のスペース予約・混載に置き換え、荷主・物流事業者が参加できるオープンな共同輸配送基盤として供給（空きスペース・空回送コンテナ）と需要（中ロット荷物）をつないだ。顧客効果として、富士通は臨時チャーター不要でトラック台数削減・積載率向上、公式例示ではチャーター便比37.5%（指標の文言は本文で一部欠落）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入事例・ネットワーク規模",
+        "evidence": "導入事例2社（ダイキン工業: 大阪夕方出荷→翌日午前仙台着の部品輸送、富士通: トラック台数削減・積載率向上の発言）。地域パートナー約40社（2026-10時点、記事）。売上・有料顧客数の時系列は未確認",
+        "period": "2025-09〜2026-11"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "取引・提供構造の変更／利用障壁の解消",
+        "comparison": "トラック貸切輸送、単価一律の発送、コンテナ単位貸切が前提の鉄道輸送",
+        "difference": "複数荷主の貨物をパレット単位で混載し必要スペースのみ予約。既存貨物列車の空きスペース（回送コンテナ等）をパレット1枚から販売し、積替ステーションで一般トラックから積替え、鉄道手配をSSTが一元管理",
+        "effect": "少量でも貸切コストを抑えて輸送力を確保（公式）、中小ロットでも鉄道へモーダルシフト可能、出荷当日12時までの予約で翌日午前配送（新潟・長野向け）、顧客評価『荷崩れや破損もなく指定時間どおり』（SST公表）"
+      },
+      "reason": "ヤマトHD設立会社による共同輸配送サービスで、価格体系・標準価格が公開され複数荷主に有料提供、共通規格で地域展開中。供給と需要をつなぐ取引構造の変更（B）を本文で確認。他社への示唆: 自社の標準化ノウハウを競合含むオープン基盤として外販し、遊休輸送力をパレット単位に小分けして販売する設計",
+      "facts_confirmed": "2026年の情報: 首都圏域内輸送開始（2026-03-18記事）、パレットレール便開始と価格（2026-05-07記事）、北海道拡大（2026-11-20公式）、富士通導入事例（2026-02-04公式）",
+      "todo": "ヤマトHDの出資比率・連結子会社か否か、SST便利用社数・売上の推移、37.5%が何の削減率か（コスト/CO2）、2026-10記事でパレットレール便を『トライアル段階』とした表現と公式の『2026年5月からサービス開始』の関係",
+      "current_status": "提供中",
+      "service_url": "https://sst-green.co.jp/service/service_information/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.logi-today.com/1006919",
+          "title": "SST、パレットレール便は鉄道共同配送の解となるか（LOGISTICS TODAY）",
+          "published": "2026-10-02",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ヤマトグループが大株主、2024年5月設立、宮城〜熊本で運用、地域パートナー約40社、組合連合会と連携、ダイキン事例、パレットレール便は記事中で『トライアル段階』との表現"
+        },
+        {
+          "id": 2,
+          "url": "https://www.logi-today.com/947748",
+          "title": "SSTとJR貨物、パレット単位の鉄道混載輸送開始（LOGISTICS TODAY）",
+          "published": "2026-05-07",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "パレットレール便の開始、料金（新潟1.2万円/長野1.15万円）、空きスペース活用"
+        },
+        {
+          "id": 3,
+          "url": "https://www.lnews.jp/2026/08/s0827801.html",
+          "title": "SST／JR貨物と1パレットから利用可能な鉄道・トラック混載輸送「パレットレール便」開始（LNEWS）",
+          "published": "2026-08（URLより。本文の正確な日付は未確認）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "コンテナ単位→パレット単位、積替ステーション、税別標準価格、全国展開方針"
+        },
+        {
+          "id": 4,
+          "url": "https://sst-green.co.jp/service/service_information/",
+          "title": "SST便 サービス紹介（SST公式）",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "事前予約と単価変動制の価格体系、パレットスペース規格、解決する課題、チャーター便比37.5%例示"
+        },
+        {
+          "id": 5,
+          "url": "https://sst-green.co.jp/voice/20250918/",
+          "title": "導入事例 ダイキン工業（SST公式）",
+          "published": "2025-09-18",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "ダイキンの東北パーツセンター向け輸送でSST便利用（2025年資料、補足）"
+        },
+        {
+          "id": 6,
+          "url": "https://sst-green.co.jp/voice/20260204/",
+          "title": "導入事例 富士通（SST公式）",
+          "published": "2026-02-04（URLより）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "臨時チャーター不要化、トラック台数削減・積載率向上（顧客発言）"
+        },
+        {
+          "id": 7,
+          "url": "https://www.logi-today.com/926145",
+          "title": "首都圏パレット即日配送へ、SST便が域内輸送開始（LOGISTICS TODAY）",
+          "published": "2026-03-18",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "首都圏域内輸送開始、必要スペースのみ予約、宅配で培った標準化ノウハウ活用"
+        },
+        {
+          "id": 8,
+          "url": "https://sst-green.co.jp/news/202611201/",
+          "title": "「パレットレール便」の提供エリアを北海道へ拡大（SST公式）",
+          "published": "2026-11-20",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "北海道区間追加、2026年5月サービス開始、顧客評価"
+        }
+      ],
+      "fact_vs_inference_note": "B該当・示唆は公式/記事の記載を基にした評価。37.5%の指標は本文抽出で語句欠落があり何の削減かは未確認。連結子会社かは未確認（『ヤマトHDが設立』『ヤマトグループが大株主』は事実）"
+    },
+    {
+      "company_code": "9064",
+      "entity": "ヤマト運輸株式会社",
+      "parent": "ヤマトホールディングス（9064）",
+      "entity_type": "子会社",
+      "business_name": "貨物軽自動車・白ナンバー事業者向け安全管理支援サービス「e-TranSpot」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年6月9日（2026年10月1日機能拡充）",
+      "target_customer_problem": "貨物軽自動車運送事業者（黒ナンバー）、白ナンバー使用の自治体・民間企業。2024年4月の貨物軽自動車安全管理者制度等で義務化された記録・点呼・アルコールチェック等がアナログで負担",
+      "offering_value": "専用車載機（OBD）＋スマホ/Webアプリで運行日報自動作成、点呼・アルコールチェック記録の一元管理、危険運転検知、GHG排出量自動算出、2026年10月から法令13事項の安全対策に対応",
+      "revenue_model": "利用料あり（金額は非公開、ウェビナーで案内）",
+      "origin_assets": "未確認（基盤はスマートバリュー社の協力で構築、NEDOグリーンイノベーション基金補助事業の成果を背景に開発）",
+      "paid_evidence": "サービスページに『e-TranSpotのご利用には、以下の費用が発生』『契約者』の記載[2]。金額・有料契約数は未確認",
+      "scalability": "共通の車載機＋アプリを黒・白・緑ナンバー事業者向けに提供（ページ記載）。利用実績数は未確認",
+      "ingenuity": "紙中心の法定記録を車載機データで自動化（事実）。ヤマト自社の運行管理ノウハウの転用か否かは本文で未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "契約数・売上の記載なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "紙・アナログの安全管理記録",
+        "difference": "車載機データによる自動記録・一元管理（一般的な運行管理SaaSとの違いは未確認）",
+        "effect": "業務負担軽減（会社記載）"
+      },
+      "reason": "有料提供は確認できるが、料金・契約実績（A）や、同種の運行管理/点呼システムと比べた仕組みの独自性（B）を本文で確認できず保留。単なるアプリ化に近い可能性もある（推論）",
+      "facts_confirmed": "2026-06-09提供開始、2026-02から実証、スマートバリュー協力、NEDO補助事業の成果背景、2026-10-01に13事項対応",
+      "todo": "料金、導入事業者数、ヤマト自社資産（自社ドライバー管理ノウハウ・車載機データ等）の活用有無",
+      "current_status": "提供中",
+      "service_url": "https://business.kuronekoyamato.co.jp/promotion/driverfirst_ets/ets-service.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://kyodonewsprwire.jp/release/202606080491",
+          "title": "スマホアプリで貨物軽自動車運送事業者の安全管理業務を支援する新サービスを提供開始（ヤマトHDリリース）",
+          "published": "2026-06（配信、提供開始2026-06-09）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、開始日、実証、開発協力・NEDO"
+        },
+        {
+          "id": 2,
+          "url": "https://business.kuronekoyamato.co.jp/promotion/driverfirst_ets/ets-service.html",
+          "title": "e-TranSpot サービスページ",
+          "published": "不明（2026年10月バージョンアップの記載あり）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "費用発生・契約者の記載、10月バージョンアップ"
+        }
+      ],
+      "fact_vs_inference_note": "『単なるアプリ化に近い可能性』は推論"
+    },
+    {
+      "company_code": "9064",
+      "entity": "株式会社MY MEDICA",
+      "parent": "ヤマトホールディングス（9064）傘下（アルフレッサHDも出資、出資比率未確認）",
+      "entity_type": "子会社",
+      "business_name": "企業向けオンライン医療サービス「MY MEDICA」（2026年9月 女性向け『MY MEDICA fem』追加）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "MY MEDICA: 2025年2月／MY MEDICA fem: 2026年9月25日",
+      "target_customer_problem": "長時間労働・シフト勤務で受診しにくい自動車運送事業者等の従業員の健康管理・重症化予防、企業の健康経営",
+      "offering_value": "アプリで予約・オンライン診療・服薬指導・薬配送・会計まで完結、企業向けに健診結果入力による再検査自動判定・受診勧奨・受診状況管理画面",
+      "revenue_model": "受診者の診療費等はアプリ内決済（カード・後払い）。契約企業からの利用料の有無・金額は未確認",
+      "origin_assets": "未確認（ヤマトの運送事業者ネットワーク・知見の活用は推論）",
+      "paid_evidence": "受診決済機能（2026-08に後払い追加）の事実のみ。法人契約の有料性は本文未確認",
+      "scalability": "導入企業数: 2025年2月開始→2026年7月に100社突破（参考実績、有料内訳不明）",
+      "ingenuity": "広告で需要を作らず契約企業経由で提供、保険診療中心という方針（会社記載）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入社数",
+        "evidence": "導入企業数100社突破（2026年7月時点）。有料内訳・比較時点の数値は未確認",
+        "period": "2025-02〜2026-07"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "法人向け有料契約の根拠と、一般的なオンライン診療との仕組みの違い（ヤマト資産の活用）を本文で確認できず保留",
+      "facts_confirmed": "ヤマトHD傘下、100社突破（2026-07）、fem開始（2026-09-25）、後払い追加（2026-08-28）",
+      "todo": "法人料金体系、有料契約社数、ヤマト側資産の活用内容（2024年設立時資料）",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://kyodonewsprwire.jp/release/202609186217",
+          "title": "働く女性の健康課題に対応する女性向け診療メニュー「MY MEDICA fem」の提供を開始（ヤマトHDリリース）",
+          "published": "2026-09（配信）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "傘下企業、サービス内容、契約企業経由提供方針"
+        },
+        {
+          "id": 2,
+          "url": "https://kyodonewsprwire.jp/release/202608053718",
+          "title": "MY MEDICA、決済方法に「後払い決済」を追加（ヤマトHDリリース）",
+          "published": "2026-08（配信）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2025年2月開始、2026年7月導入企業100社突破、決済手段"
+        }
+      ],
+      "fact_vs_inference_note": "ヤマト資産活用は推論のため記載せず"
+    },
+    {
+      "company_code": "9202",
+      "entity": "ANA X株式会社",
+      "parent": "ANAホールディングス（9202）",
+      "entity_type": "子会社",
+      "business_name": "MVNO型携帯電話サービス「ANAモバイル」",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026年3月24日",
+      "target_customer_problem": "ANAマイレージクラブ会員の個人（携帯料金でマイルを貯めたい層）",
+      "offering_value": "NTTドコモ/au回線のMVNO通信サービス。月額基本料金・通話オプション・データチャージの20%をマイル還元",
+      "revenue_model": "個人の月額利用料（音声1GB 750円〜100GB 6,900円等）、初期費用3,300円",
+      "origin_assets": "ANAマイレージクラブ会員基盤・マイル",
+      "paid_evidence": "料金プランが公表され2026-03-24に開始[1]",
+      "scalability": "個人向け全国オンライン申込",
+      "ingenuity": "通信料のマイル還元（ポイント付与）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "契約数等の記載なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "一般的なMVNO",
+        "difference": "マイル還元の付与のみ（回線は他社）",
+        "effect": ""
+      },
+      "reason": "他社回線を用いるMVNOにマイル還元を加えた形で、基準の『単なる再販』『異業種進出』『機能（特典）追加』に該当すると判断し除外",
+      "facts_confirmed": "2026-03-24開始、ドコモ/au回線、料金、20%マイル還元",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2095710.html",
+          "title": "「ANAモバイル」登場、月額料金の20％をマイルで還元（ケータイWatch）",
+          "published": "2026-03-24",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始日・回線・料金・マイル還元"
+        }
+      ],
+      "fact_vs_inference_note": "『単なる再販』該当は評価"
+    },
+    {
+      "company_code": "9202",
+      "entity": "全日本空輸（ANA）／avatarin株式会社（ANAHD発スピンアウト。創出元関係は2026年本文では未確認）",
+      "parent": "ANAホールディングス（9202）",
+      "entity_type": "自社",
+      "business_name": "newmeロボットによる空港間遠隔旅客サポート",
+      "verdict": "除外",
+      "region": "日本（広島空港から地方空港へ順次）",
+      "launch_date": "2026年8月21日",
+      "target_customer_problem": "地方空港の旅客案内（便間の人員が薄い時間帯の対応）",
+      "offering_value": "関西空港に集約したスタッフが地方空港のnewmeロボット経由で旅客対応",
+      "revenue_model": "未確認（ANA社内の運用施策）",
+      "origin_assets": "ANAの旅客サービス人員、avatarinのロボット",
+      "paid_evidence": "外部顧客への有料提供の記載なし[1]",
+      "scalability": "ANA社内の空港展開",
+      "ingenuity": "空港間の遠隔集約対応（羽田検証で解決率98.4%）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "ANA自社の空港オペレーション改善であり『社内業務改善のみ』に該当するため除外。avatarin社の外部向け事業は本件とは別に未調査",
+      "facts_confirmed": "2026-08-21開始、関空集中運用、羽田で25,000件超の対応分析、解決率98.4%",
+      "todo": "avatarin（ANAHD発スピンアウト）の外販事業の有料実績を別途確認",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://about.avatarin.com/info-news-e/news-release-e/10389/",
+          "title": "ANA and avatarin Launch Inter-Airport Remote Passenger Support（avatarin公式）",
+          "published": "2026-08-21",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始日・仕組み・羽田検証結果、ANA中期戦略の一環"
+        }
+      ],
+      "fact_vs_inference_note": "avatarinがANAHD発スピンアウトである点は一般知識で、今回閲覧した本文では未確認"
+    },
+    {
+      "company_code": "9202",
+      "entity": "ANAホールディングス（ドローン事業チーム）",
+      "parent": "ANAホールディングス（9202）",
+      "entity_type": "自社",
+      "business_name": "ドローンによる広域測量・インフラ点検／医療物流",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未確認（2027年商用サービス開始を目標）",
+      "target_customer_problem": "広域インフラ点検・災害時状況把握、離島医療物流",
+      "offering_value": "VTOL固定翼機による広域測量（検討中）",
+      "revenue_model": "未確認",
+      "origin_assets": "有人機運航ノウハウ（2026年本文では未確認）",
+      "paid_evidence": "なし。ウイングトラと検討に向けた覚書、長崎県補助事業での実証[1]",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "覚書・実証段階で2027年商用化目標のため除外（実証段階）",
+      "facts_confirmed": "2026-03-16発表の覚書、雲仙・普賢岳実証で30分150ha測量",
+      "todo": "2027年以降の商用化確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.logi-today.com/924528",
+          "title": "ANAHD、スイス企業とドローン測量協業（LOGISTICS TODAY）",
+          "published": "2026-03-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "覚書締結、2027年商用サービス開始目標、実証結果"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9202",
+      "entity": "全日本空輸／ANAあきんど株式会社",
+      "parent": "ANAホールディングス（9202）",
+      "entity_type": "子会社",
+      "business_name": "二地域居住支援ポータル「ANAの二地域居住 BLUE SKY LIFE」お試し二地域プラン",
+      "verdict": "保留",
+      "region": "日本（2026年度 1道8県20自治体）",
+      "launch_date": "2026年度プラン: 2026年7月15日（2025年度に3県9自治体で開始）",
+      "target_customer_problem": "二地域居住を検討する個人の移動費負担、人口減少自治体の関係人口創出",
+      "offering_value": "地域独自体験メニュー参加者にANA SKYコイン（航空券支払い用）を付与し航空移動費を支援",
+      "revenue_model": "未確認（航空サポートの一部に参画自治体の助成金を適用と記載。自治体からの受託料等の有無は未確認）",
+      "origin_assets": "航空ネットワーク、ANAあきんどの地域創生事業",
+      "paid_evidence": "未確認",
+      "scalability": "対象自治体数 2025年度3県9自治体→2026年度1道8県20自治体（参考実績、有料内訳不明）",
+      "ingenuity": "定額割引スキーム（ANA SKYコイン）で移動費を支援（記載事実）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "参画自治体数",
+        "evidence": "9自治体（2025年度）→20自治体（2026年度）。有料契約か否かは未確認",
+        "period": "2025年度〜2026年度"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "『お試し』プログラムで自治体助成を含み、誰がどの対価を払う事業かが本文で確認できないため保留（実証/販促的性格の可能性あり＝推論）",
+      "facts_confirmed": "2026-07-15開始、対象拡大、ANA SKYコイン付与、自治体助成金の一部適用",
+      "todo": "自治体との契約形態（有償受託か）、参加者数",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://kyodonewsprwire.jp/release/202607152562",
+          "title": "二地域居住支援サイト「ANAの二地域居住 BLUE SKY LIFE」にてお試し二地域プラン募集開始",
+          "published": "2026-07（配信）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "プラン内容・対象拡大・助成金適用"
+        }
+      ],
+      "fact_vs_inference_note": "実証/販促的性格は推論"
+    }
+  ]
+}

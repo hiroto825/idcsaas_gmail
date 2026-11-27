@@ -1,0 +1,268 @@
+{
+  "batch": "10",
+  "companies": [
+    {
+      "code": "2432",
+      "name": "ディー・エヌ・エー",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026、AI事業 法人向け）、dena.com/jp/news 2026年ニュース一覧（1〜11月、全ページのタイトル走査）、個別リリース本文（リーダーズAI 4/21、AI粟田さん 9/1、ONSEI Pro 4/14、Vポイント×カジュゲータウン 7/7、DAAQ 10/23、SIRUS 10/15、スタートアップ・スピンオフ・プログラム 10/27、AI社員 11/20）、GameBusiness.jp DAAQ記事。DAAQ・リーダーズAIのサービスサイトはJS描画のため本文取得不可",
+      "remaining": "DAAQ・リーダーズAI・ONSEI Proの料金/有料契約数（サービスサイトや決算説明資料で確認）、2026年11月決算説明資料での新規事業KPI、DeSCヘルスケアのデータ事業（2026年の有料顧客推移）、カジュゲータウンの収益モデル",
+      "official_site": "https://dena.com/jp/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "2432",
+      "entity": "株式会社ディー・エヌ・エー（品質管理部）",
+      "parent": "ディー・エヌ・エー（2432）",
+      "entity_type": "自社",
+      "business_name": "DAAQ（AI×QA専門家によるソフトウェア検証サービス）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-10-23（外部向け正式提供開始と記載）",
+      "target_customer_problem": "ソフトウェア開発企業：生成AIで開発速度が上がる一方、テスト作成が手作業・属人化し検証工程がボトルネック化",
+      "offering_value": "社内開発のAIテストツールとQA専門スタッフをパッケージで提供（テスト作成・テスト自動化・倫理審査・ストア審査）。顧客はツール操作の習得不要",
+      "revenue_model": "未確認（料金記載なし）。デジタルハーツとパートナー契約し、同社がDAAQ活用の検証サービスを提供",
+      "origin_assets": "DeNA品質管理部がゲーム・ライブ配信・スポーツ等で培った検証ノウハウと内製AIテストツール（社内でテスト作成工数最大90%削減と記載）",
+      "paid_evidence": "未確認。リリースは「外部向けに正式提供を開始」とのみ記載し、料金・有料契約の記載なし[1]。サービスサイト(dena-daaq.com)は本文取得不可",
+      "scalability": "サービスサイトを持つ外部向けパッケージ、検証会社デジタルハーツとのパートナー契約による販売チャネル[1][2]。外部顧客実績は未確認",
+      "ingenuity": "（記載事実）社内QA部門のツールとノウハウを人のレビュー付きパッケージで外販し、顧客側のツール習熟を不要にした[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "社外の売上・契約数の記載なし。社内実績の工数最大90%削減は顧客実績ではない",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（社内QAノウハウ・内製ツールの外販）",
+        "comparison": "従来の社内向けQA業務／手作業のテスト作成",
+        "difference": "内製AIツール＋QA専門家のパッケージで外部提供",
+        "effect": "社外顧客での効果は未確認（社内での削減率のみ）"
+      },
+      "reason": "有料提供（料金・有料契約）の根拠と外部顧客実績が本文で確認できないため保留",
+      "facts_confirmed": "2026-10-23に外部向け正式提供開始、デジタルハーツとパートナー契約[1][2]",
+      "todo": "料金体系・有料導入社数、デジタルハーツ経由の受注実績",
+      "current_status": "提供中",
+      "service_url": "https://dena-daaq.com/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dena.com/jp/news/5459/",
+          "title": "テスト作成工数を最大90%削減するAI×QA専門家のサービス「DAAQ」提供開始",
+          "published": "2026-10-23",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "正式提供開始、サービス内容、社内実績、デジタルハーツとのパートナー契約"
+        },
+        {
+          "id": 2,
+          "url": "https://www.gamebusiness.jp/article/2026/10/23/28428.html",
+          "title": "DeNA社内でテスト設計工数を最大90％削減―内製AI「DAAQ」をデジタルハーツが活用、新サービス提供へ",
+          "published": "2026-10-23",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "デジタルハーツが「AIテストソリューション powered by DAAQ」の提供開始"
+        }
+      ],
+      "fact_vs_inference_note": "外販が自社資産転用に当たるという評価は推論。顧客効果は社内実績のみで社外未確認"
+    },
+    {
+      "company_code": "2432",
+      "entity": "株式会社DeNA AI Link",
+      "parent": "ディー・エヌ・エー（2432）",
+      "entity_type": "子会社",
+      "business_name": "リーダーズAI（経営者・ベテラン等の判断基準を組織専用AIにするサービス）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-04-21（正式リリース）",
+      "target_customer_problem": "企業：リーダー個人に閉じた判断基準・知見が組織で活用できず、汎用生成AIは自社特有の文脈に沿わない",
+      "offering_value": "導入前3カ月のヒアリング・インタビューでリーダーの判断基準を言語化し、自社専用AIを構築してSlack/Teams等に組み込む",
+      "revenue_model": "未確認（料金記載なし）",
+      "origin_assets": "DeNA社内で先行導入した「AI住吉」の運用知見、THA社「AI社長」（中小企業向け、50社以上導入）の技術基盤（共同開発・提供の基本合意）",
+      "paid_evidence": "未確認。導入企業2社（第一三共ヘルスケア[1]、トリドールHD[2]）は確認したが有償契約・料金の記載なし",
+      "scalability": "共通の導入プロセス（3カ月の擦り合わせ→インタビュー→初期版構築→調整）を明記し、2社に導入[1][2]",
+      "ingenuity": "（記載事実）マニュアルではなくインタビューで背景や考え方を引き出しAIに反映、相談内容を組織チャンネルで共有[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入社数",
+        "evidence": "公表導入企業：第一三共ヘルスケア（2026-04）、トリドールHD（2026-09、マネージャー以上約90名対象）。有料内訳・推移は不明",
+        "period": "2026年4〜9月"
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "汎用生成AI",
+        "difference": "自社専用AI化（AI導入支援の範疇）",
+        "effect": "定量効果は未記載"
+      },
+      "reason": "有料提供の根拠が本文で確認できず保留。仕組みは生成AI導入支援の範囲で、B該当とする根拠は見当たらない。また基盤技術は他社（THA）由来",
+      "facts_confirmed": "2026-04-21正式リリース、2社導入を公表[1][2]",
+      "todo": "料金・有料契約数、サービスサイト本文（JS描画で取得不可）",
+      "current_status": "提供中",
+      "service_url": "https://dena-ailink.com/service/leaders-ai",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dena.com/jp/news/5378/",
+          "title": "「あの人に聞かないとわからない」が解消する『リーダーズAI』提供開始 第一三共ヘルスケアで初導入開始",
+          "published": "2026-04-21",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "正式リリース、導入プロセス、第一三共ヘルスケア導入、THAとの基本合意"
+        },
+        {
+          "id": 2,
+          "url": "https://dena.com/jp/news/5427/",
+          "title": "トリドールHD、創業者の“判断基準”をAI化した『AI粟田さん』を導入",
+          "published": "2026-09-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "トリドールHDへの導入（約90名対象）"
+        }
+      ],
+      "fact_vs_inference_note": "B非該当は記載内容に基づく評価"
+    },
+    {
+      "company_code": "2432",
+      "entity": "日本テクトシステムズ株式会社",
+      "parent": "ディー・エヌ・エー（2432）",
+      "entity_type": "子会社",
+      "business_name": "ONSEI Pro（音声AIによる認知機能セルフチェック、B2B/B2G）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-04（提供開始と記載）",
+      "target_customer_problem": "自治体・企業・高齢者住宅：従来の認知機能検査は心理的・時間的ハードルが高く、低下の早期把握が難しい",
+      "offering_value": "質問に声で答えるだけで最短3分、5段階で認知機能状態を評価、経時変化をグラフ化、医師監修フィードバック",
+      "revenue_model": "未確認（B to B／B to Gソリューションとして提供と記載、料金記載なし）",
+      "origin_assets": "既存アプリ「ONSEI」、AMED支援下の東京慈恵会医科大学・昭和医科大学との共同研究成果",
+      "paid_evidence": "未確認",
+      "scalability": "自治体・福利厚生・高齢者住宅等に向けた共通基盤と記載[1]。ハイメディック横浜ベイコース導入予定、姫路市の取組（ニュース一覧タイトルのみ確認、本文未読）",
+      "ingenuity": "既存ONSEIの上位版（より微細な低下を検知）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "従来の対面認知機能検査",
+        "difference": "音声回答のみで短時間",
+        "effect": "未確認"
+      },
+      "reason": "有料提供の根拠・導入実績の数値が未確認。既存ONSEIの上位版で機能追加の性格も強い。共同研究由来の技術であり、創出主体の評価も要確認",
+      "facts_confirmed": "2026年4月提供開始（リリース本文）",
+      "todo": "料金、自治体・企業の有料導入数、姫路市・ハイメディック等の契約形態",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dena.com/jp/news/5376/",
+          "title": "声で認知機能の状態を可視化するAIによる認知機能セルフチェックアプリ「ONSEI Pro」提供開始",
+          "published": "2026-04-14",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、機能、提供形態、研究由来"
+        }
+      ],
+      "fact_vs_inference_note": "機能追加の性格が強いという点は評価"
+    },
+    {
+      "company_code": "2432",
+      "entity": "株式会社ディー・エヌ・エー",
+      "parent": "ディー・エヌ・エー（2432）",
+      "entity_type": "自社",
+      "business_name": "AI社員 by DeNA（組織に配属するAIエージェントサービス）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未提供（2026年11月より事前登録開始）",
+      "target_customer_problem": "企業：生成AIが個人の道具に留まり、権限分離・ログ追跡・知見の組織蓄積ができない",
+      "offering_value": "個人に紐づかない固有アカウントを持つAIを部署に配属し、チャットツール上で業務を担当させる",
+      "revenue_model": "初期費用＋月額費用（従量課金含む、個別見積り）と記載。稼働量（トークン）を勤務時間、上限を残業上限として管理",
+      "origin_assets": "DeNA社内で30人のAI社員を運用した知見",
+      "paid_evidence": "料金体系の記載はあるが、提供は事前登録段階で開始前[1]",
+      "scalability": "外部企業向け提供を決定（将来計画）",
+      "ingenuity": "（記載事実）AIを人事・権限管理の既存ルールに乗せ、トークン使用量を勤務時間として扱う管理設計[1]",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "社外提供前",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026-11時点で事前登録受付のみ。販売予定のみのため基準外（除外）。正式提供・有料契約開始後に再確認の価値あり",
+      "facts_confirmed": "2026-11-20に外部提供を決定し事前登録開始、料金体系を記載[1]",
+      "todo": "正式提供開始時期、有料導入社数",
+      "current_status": "未確認",
+      "service_url": "https://ai-shain.dena.com/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dena.com/jp/news/5481/",
+          "title": "AIが「同僚」として働く「AI社員 by DeNA」、外部企業に提供開始へ",
+          "published": "2026-11-20",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事前登録開始、料金体系、社内30人稼働"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "2432",
+      "entity": "株式会社ディー・エヌ・エー（BAKERU株式会社 インキュベーション第一グループ）",
+      "parent": "ディー・エヌ・エー（2432）",
+      "entity_type": "自社",
+      "business_name": "SIRUS（大学受験数学の記述答案AI採点・添削アプリ）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-10-15（本格提供開始）",
+      "target_customer_problem": "大学受験生：記述答案を客観的に評価してもらう機会が地域・家庭環境に左右される",
+      "offering_value": "撮影した手書き答案を30秒以内に部分点まで採点、志望校から逆算した毎日3問を出題",
+      "revenue_model": "料金：無料（2026年10月時点）と明記",
+      "origin_assets": "社員の企画提案から事業化（新規事業創出の取り組み）",
+      "paid_evidence": "無料と明記[1]",
+      "scalability": "アプリ配信（App Store/Google Play）",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026年10月時点で無料提供のため、有料提供の基本条件を満たさない（除外）",
+      "facts_confirmed": "社内提案から事業化、無料提供[1]",
+      "todo": "有料化の有無",
+      "current_status": "提供中",
+      "service_url": "https://lp.sirus.jp",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dena.com/jp/news/5454/",
+          "title": "大学受験の数学記述答案を30秒で採点・添削するAIアプリ「SIRUS」を提供開始",
+          "published": "2026-10-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "本格提供開始、無料、社内提案から事業化"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    }
+  ]
+}

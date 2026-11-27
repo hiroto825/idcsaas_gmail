@@ -1,0 +1,759 @@
+{
+  "batch": "09",
+  "companies": [
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026・Spark X）、三菱UFJ銀行2026年リリース（BizSaaFin 6/18、チャレンジドバンク 5/13、MUFG ARK 10/1、Omakase AI 9/7）、MUFG INNOVATION HUB記事一覧（〜2026-10）と2026-08-27記事",
+      "remaining": "BizSaaFin・チャレンジドバンクの料金/有償根拠（サービスサイト403/404）、Spark X他案件、Bank Ads等既存デジタル子会社の2026年実績、決算説明資料",
+      "official_site": "https://www.mufg.jp/"
+    },
+    {
+      "code": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "status": "一部調査",
+      "checked_scope": "WebSearch、SMFGニュース一覧（2026年1-11月、グループ各社含む）、DX-link #社内起業タグ記事（2026-03-19、06-25、05-28、08-27）、Trunkリリース（7/28、11/19）、SMBCリーガルX PR TIMES（10/27）、日本総研リリース（6/17）",
+      "remaining": "デジタル子会社10社（プラリタウン、SMBC Wevox等）の2026年有償実績、SMBCリーガルX・サイバーフロントの料金/顧客数",
+      "official_site": "https://www.smfg.co.jp/"
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch、東京海上日動ニュースリリース一覧（2026年提供開始案件7件）、水門ソリューション（6/8）とAIロボット保険（10/26）本文",
+      "remaining": "移動支援ソリューション（9/17）・サプライチェーンサイバー（6/8）リリースはPDF取得400エラーで未読、東京海上レジリエンス等ソリューション事業会社の2026年情報、決算説明資料のソリューション事業内訳。ケアラケアはNTTデータ主体（東京海上は資本参加）のため対象外と判断（本文未読）",
+      "official_site": "https://www.tokiomarinehd.com/"
+    },
+    {
+      "code": "4503",
+      "name": "アステラス製薬",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（Rx+、デジタルヘルス、Fit-eNce）、Rx+事業創成ページ（日付不明）、DIGITIVA 2024年リリース",
+      "remaining": "2026年のRx+関連発表（ニュースルームの日付付き情報）、Fit-eNce等国内サービスの現状、2026年決算説明資料",
+      "official_site": "https://www.astellas.com/jp/"
+    },
+    {
+      "code": "5108",
+      "name": "ブリヂストン",
+      "status": "一部調査",
+      "checked_scope": "WebSearch、統合報告書2026（探索事業部分）、2026年リリース（航空機用タイヤ10/27、航空CM 8/24）、B-SLC記事（2026-04-06）、TETOTE記事（2026-01-29）",
+      "remaining": "ソフトロボティクスの販売実績・料金、ソリューション事業（リトレッド・モビリティ）の新規事業性ある案件、決算説明資料",
+      "official_site": "https://www.bridgestone.co.jp/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "8306",
+      "entity": "株式会社三菱UFJ銀行",
+      "parent": "三菱UFJフィナンシャル・グループ（8306）",
+      "entity_type": "子会社",
+      "business_name": "BizSaaFin 早払い（SaaS連携型 請求書買取サービス）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-06-18発表時点で「提供を開始します」（正確な開始日は未確認）",
+      "target_customer_problem": "中小企業（第一弾は建設業）。掛払いで請求から入金まで期間があり、材料費・人件費の先行支出により資金繰りが課題",
+      "offering_value": "業務SaaS（エニワン「AnyONE」、ダイテック）の画面から申込・契約・資金化までオンライン完結で売掛債権を銀行が買取。決算書不要、SaaS上の受発注データとMoneytree LINKの口座データで審査、最短1営業日審査・最短当日資金化",
+      "revenue_model": "請求書（売掛債権）買取。手数料水準・料金体系は本文で未確認",
+      "origin_assets": "銀行の与信・資金供給機能、子会社マネーツリーの口座連携データ基盤。MUFG社内新規事業創出プログラム「Spark X」発",
+      "paid_evidence": "本文に料金・手数料の記載なし。サービスサイト(saafin.bk.mufg.jp)は403で閲覧不可→有料提供の根拠は未確認[1]",
+      "scalability": "SaaS事業者との提携モデル（第一弾2社）。他業界展開は「視野」＝将来計画[1]",
+      "ingenuity": "決算書ベースの審査から、業務SaaS上の取引データ＋口座データによる審査へ変更し、普段使う業務画面に資金調達を組み込んだ（Embedded Finance）。効果は審査最短1営業日・最短当日資金化（リリース上の仕様）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "利用社数・買取額の開示なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "取引・提供構造の変更／利用障壁の解消（候補）",
+        "comparison": "従来の銀行融資・決算書ベースのファクタリング",
+        "difference": "SaaS内で申込完結、取引データ審査で決算書不要",
+        "effect": "申込負担軽減・迅速な資金化（仕様上の記載で、実績未確認）"
+      },
+      "reason": "保留：社内起業発・具体的サービスは確認できるが、料金/手数料・有料契約の根拠が本文で確認できず、展開も提携2社段階。サービスサイト閲覧不可",
+      "facts_confirmed": "2026-06-18リリースでSpark X発の事業化案件として提供開始を発表、建設SaaS2社と提携",
+      "todo": "手数料体系、利用企業数、連携SaaS拡大状況の確認",
+      "current_status": "未確認",
+      "service_url": "https://saafin.bk.mufg.jp（403で未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.bk.mufg.jp/news/news2026/pdf/news0618.pdf",
+          "title": "SaaSと連携した請求書買取サービス「BizSaaFin 早払い」を提供開始",
+          "published": "2026-06-18",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、Spark X発、提携先、審査仕様"
+        }
+      ],
+      "fact_vs_inference_note": "Embedded Financeとしての工夫の評価は推論。factoring手数料が発生する性質だがリリースに料金記載なく有料根拠として扱わない"
+    },
+    {
+      "company_code": "8306",
+      "entity": "株式会社三菱UFJ銀行",
+      "parent": "三菱UFJフィナンシャル・グループ（8306）",
+      "entity_type": "子会社",
+      "business_name": "障がい者雇用共創事業「チャレンジドバンク」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "実証提供2024年11月、正式サービス2026年4月",
+      "target_customer_problem": "障がい者雇用を始める/強化する企業。法定雇用率引上げ(2026年7月2.7%)に対し、業務マッチング・定着支援の人員/ノウハウ・執務スペースが不足",
+      "offering_value": "障がい者従業員に配慮したオフィスに専門人材が常駐し、就労定着・スキルアップを支援する伴走型サービス＋採用・受入れコンサルティング",
+      "revenue_model": "未確認（料金記載なし）",
+      "origin_assets": "特例子会社(三菱UFJビジネスパートナー)等で培った障がい者雇用ノウハウ、銀行のインフラ（拠点）。Spark X 2023グランプリ発",
+      "paid_evidence": "「正式なサービスとして提供」の記載のみで料金・有償の明示なし[1]。利用社数は約1年半で6社（実証期間含む）[2]",
+      "scalability": "複数企業向けの共通サービス（6社利用、約20名の活躍サポート、約30名の採用支援）[2]",
+      "ingenuity": "自社の障がい者雇用ノウハウ・拠点を外部企業向けサービスに転用し、採用支援だけでなく雇用後の定着支援まで伴走（推論を含む）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "利用社数",
+        "evidence": "約1年半で6社利用、約20名の就労・業務習得支援、約30名の新規採用支援（2026-08-27記事時点、実証期間含む。有料内訳不明）",
+        "period": "2024年11月〜2026年8月頃"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "一般的な障がい者雇用コンサル／就労支援",
+        "difference": "常駐スタッフ付き執務拠点と雇用後の定着支援を一体提供",
+        "effect": "利用企業の声として雇用推進ができたとのコメントのみ"
+      },
+      "reason": "保留：社内起業発で正式サービス化（2026年4月）・複数社利用は確認できたが、有料提供の根拠（料金・有償契約）が未確認。サービス詳細ページは404",
+      "facts_confirmed": "2026-05-13リリースで2026年4月より正式サービス化、2026-08-27記事で6社利用",
+      "todo": "料金体系・有償契約の確認、正式化後の利用社数",
+      "current_status": "提供中",
+      "service_url": "https://sparkx.bk.mufg.jp/challengedbank（404で未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.bk.mufg.jp/info/pdf/20260513_inclusionhub.pdf",
+          "title": "障がい者活躍の新たな取り組みについて",
+          "published": "2026-05-13",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2026年4月より正式サービス化、サービス内容"
+        },
+        {
+          "id": 2,
+          "url": "https://www.mufg.jp/profile/strategy/dx/articles/0142/",
+          "title": "共生社会の実現へ 障がい者活躍を支える新たな挑戦",
+          "published": "2026-08-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "6社利用・約20名支援・約30名採用支援"
+        },
+        {
+          "id": 3,
+          "url": "https://www.bk.mufg.jp/info/pdf/sparkx_challenged_bank.pdf",
+          "title": "Spark-Xにおける障がい者雇用共創事業（チャレンジドバンク）のサービス実証開始について",
+          "published": "2025-03-10",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2024年11月から実証提供、常駐型サービス内容（補足）"
+        }
+      ],
+      "fact_vs_inference_note": "自社資産転用の評価は推論"
+    },
+    {
+      "company_code": "8306",
+      "entity": "株式会社三菱UFJ銀行",
+      "parent": "三菱UFJフィナンシャル・グループ（8306）",
+      "entity_type": "子会社",
+      "business_name": "契約データベースサービス「MUFG ARK」（市場性取引契約管理の外部提供）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-10-01発表時点で明治安田生命へ提供開始",
+      "target_customer_problem": "デリバティブ等市場性取引を行う金融機関。ISDA/CSA等の契約条件が複雑で分散管理され、確認・横比較に時間と専門性が必要",
+      "offering_value": "契約情報を標準化・データ化し一元的な閲覧・検索・出力を可能にするDB。専門人材育成・DB構築を一から行う負担を抑える",
+      "revenue_model": "未確認",
+      "origin_assets": "三菱UFJ銀行の市場性取引契約管理の知見・システム・運用ノウハウ",
+      "paid_evidence": "料金・有償の記載なし[1]",
+      "scalability": "グループ外提供は明治安田生命1社が初事例。他社展開は今後の方針のみ[1]",
+      "ingenuity": "社内業務基盤（契約管理）を外部金融機関向けサービスに転用（推論を含む）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "各社が自前で契約DB・人材を整備",
+        "difference": "銀行の業務基盤を外部利用",
+        "effect": "効果の実績記載なし"
+      },
+      "reason": "保留：自社資産の外部提供だが、顧客1社のみ・有料根拠未確認で基本条件3・4を確認できない",
+      "facts_confirmed": "2026-10-01に明治安田生命へ提供開始（グループ外初）",
+      "todo": "料金、2社目以降の顧客",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.bk.mufg.jp/info/pdf/20261001_mufg_ark.pdf",
+          "title": "三菱UFJ銀行、明治安田生命へ契約データベースサービス「MUFG ARK」を提供開始",
+          "published": "2026-10-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、グループ外初提供"
+        }
+      ],
+      "fact_vs_inference_note": "資産転用の評価は推論"
+    },
+    {
+      "company_code": "8306",
+      "entity": "株式会社三菱UFJ銀行",
+      "parent": "三菱UFJフィナンシャル・グループ（8306）",
+      "entity_type": "子会社",
+      "business_name": "音声AIエージェント「Omakase AI」（自行Web接客）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-09-07",
+      "target_customer_problem": "自行Webサイト閲覧者の口座開設等の疑問",
+      "offering_value": "音声・テキストで回答するAI接客",
+      "revenue_model": "無し（自行顧客向け接客機能）",
+      "origin_assets": "株式会社ZEALSの製品を導入",
+      "paid_evidence": "無し",
+      "scalability": "-",
+      "ingenuity": "-",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "除外：他社（ZEALS）製品の自行サイトへのAI導入で、新規事業ではない（単なるAI導入・自社接客改善）",
+      "facts_confirmed": "2026-09-07リリースで自行Webに導入",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.bk.mufg.jp/info/pdf/20260907_omakase_ai.pdf",
+          "title": "お客さま向け音声AIエージェント「Omakase AI」の提供開始について",
+          "published": "2026-09-07",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ZEALS製品の自行サイト導入"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8316",
+      "entity": "株式会社三井住友銀行・三井住友カード株式会社",
+      "parent": "三井住友フィナンシャルグループ（8316）",
+      "entity_type": "子会社",
+      "business_name": "法人向けデジタル総合金融サービス「Trunk」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2025年5月（サービス開始）",
+      "target_customer_problem": "中小企業・新設法人。口座・カード・支払・資金調達の経理/資金繰り業務負担",
+      "offering_value": "法人ネット口座と法人カードを起点に、請求書カード払い、保証協会付融資（オンライン）、税金・公共料金支払等を一つのプラットフォームで提供。2027年1月からファクタリング（手数料率0.5%〜予定）・Trunkリワード予定",
+      "revenue_model": "振込手数料（他行宛145円→2026-07-28より実質100円）、カード決済、融資・ファクタリング手数料等",
+      "origin_assets": "銀行口座・融資・カード事業（SMBC・三井住友カード）",
+      "paid_evidence": "他行宛振込手数料の明示（有料取引あり）[1]。ただし口座数に占める有料利用の内訳は不明",
+      "scalability": "オンライン完結の共通サービス。累計口座数 9万超（2026-07-28時点）[1]→11万超（2026-11-19時点、開始約1年半）[2]",
+      "ingenuity": "銀行口座・法人カード・資金調達を単一プラットフォームに統合し来店不要化（推論を含む評価）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "契約数拡大（参考）",
+        "evidence": "累計口座数 9万口座超（2026-07-28発表）→11万口座超（2026-11-19発表）。口座開設は有料契約ではなく有料利用内訳不明のためA該当とせず",
+        "period": "2025年5月〜2026年11月"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（候補）",
+        "comparison": "従来の店舗型法人口座・個別申込の融資/カード",
+        "difference": "オンライン完結・各機能の一体提供",
+        "effect": "顧客効果の定量根拠なし"
+      },
+      "reason": "保留：有料の手数料体系と口座数推移は確認できたが、既存銀行・カード事業のデジタル統合（単なるアプリ化・機能追加の側面）であり新規事業性とB（従来比の構造変化と効果）の根拠が不足。口座数は有料顧客数ではない",
+      "facts_confirmed": "2025年5月開始、2026年7月に9万口座、同11月に11万口座超、振込手数料改定",
+      "todo": "事業単体の収益・有料利用者数、新規事業としての位置づけ確認",
+      "current_status": "提供中",
+      "service_url": "https://www.smbc.co.jp/hojin/kouza/campaign/1st-anniversary_202607/（リリース記載、未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.smbc.co.jp/news/pdf/j20260728_02.pdf",
+          "title": "法人向けデジタル総合金融サービス「Trunk」における新機能のリリース、およびサービス内容の一部改定について",
+          "published": "2026-07-28",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "9万口座突破、振込手数料改定、保証協会付融資追加"
+        },
+        {
+          "id": 2,
+          "url": "https://www.smfg.co.jp/news/pdf/j20261119_01.pdf",
+          "title": "法人向けデジタル総合金融サービス「Trunk」のサービス拡充について",
+          "published": "2026-11-19",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "累計11万口座超、ファクタリング（0.5%〜予定）等の拡充計画"
+        }
+      ],
+      "fact_vs_inference_note": "新規事業性・独自性の評価は推論"
+    },
+    {
+      "company_code": "8316",
+      "entity": "SMBCリーガルX株式会社",
+      "parent": "三井住友フィナンシャルグループ（8316）100%",
+      "entity_type": "子会社",
+      "business_name": "契約管理プラットフォーム「LegalXross」（AI契約書レビュー等）",
+      "verdict": "保留",
+      "region": "日本（インドVolodyと協業）",
+      "launch_date": "会社設立2025年8月（社内ベンチャー）。AI契約書レビューは2026-10-27提供開始",
+      "target_customer_problem": "契約審査・管理の属人化、契約プロセス全体のデジタル化の遅れ",
+      "offering_value": "作成・締結・管理・分析・コンプライアンスの5領域をカバーするCLMプラットフォーム。AI契約書レビューは自社基準を「プレイブック」化してレビュー",
+      "revenue_model": "未確認（料金記載なし）",
+      "origin_assets": "SMBCクラウドサインでの電子契約事業ノウハウ、三井住友銀行法務部門の知見、アンダーソン・毛利・友常法律事務所監修",
+      "paid_evidence": "料金・有料契約数の記載なし[1]",
+      "scalability": "クラウド型サービス（顧客数未確認）",
+      "ingenuity": "未確認（AI契約書レビュー自体は生成AIによる機能追加）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "導入社数・売上の開示なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "保留：社内ベンチャー発のSaaSだが有料提供根拠・顧客数・独自性の根拠が確認できず。2026年情報はAI機能追加の発表と採用・協業記事のみ",
+      "facts_confirmed": "2025年8月設立の社内ベンチャー[2]、2026-10-27にAI契約書レビュー提供開始[1]",
+      "todo": "料金体系・導入社数",
+      "current_status": "提供中",
+      "service_url": "https://www.smbc-legalx.co.jp（未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000007.000168690.html",
+          "title": "自社独自の審査基準に基づく「AI契約書レビュー」を提供開始",
+          "published": "2026-10-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、株主構成100%SMFG"
+        },
+        {
+          "id": 2,
+          "url": "https://www.smfg.co.jp/dx_link/article/0245.html",
+          "title": "3カ月で「法務×AI」を形にする。SMBCリーガルXエンジニアチームの流儀",
+          "published": "2026-06-25",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2025年8月設立の社内ベンチャー"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8316",
+      "entity": "SMBCサイバーフロント株式会社",
+      "parent": "三井住友フィナンシャルグループ（8316）ほか（三井住友海上、サイリーグHD、イー・ガーディアンとの合弁）",
+      "entity_type": "子会社",
+      "business_name": "中堅・中小企業向けサイバーセキュリティアドバイザリー／「サイバー攻撃対応ナビ」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "会社設立2025年2月（検索情報、未確認）。サイバー攻撃対応ナビは2026年10月提供開始予定（記事時点）",
+      "target_customer_problem": "セキュリティ専門人材を確保できない中堅・中小企業",
+      "offering_value": "製品販売を目的としないアドバイザリー、AIと運用知見を組み合わせた攻撃対応ナビ（環境情報を事前設定し状況に応じた助言）",
+      "revenue_model": "未確認",
+      "origin_assets": "SMBCグループのセキュリティ運用知見、サイリーグとの共同開発",
+      "paid_evidence": "未確認（料金記載なし、2026-08-27記事時点で提供予定）[1]",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "保留：対象期間内記事では提供予定段階、有料提供・顧客実績の根拠なし。共同開発品で自社創出部分の切り分けも必要",
+      "facts_confirmed": "デジタル子会社として社長がIPOを目指す旨（2026-03-19記事）、攻撃対応ナビ2026年10月提供予定（2026-08-27記事）",
+      "todo": "提供開始の事実、料金、顧客数",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.smfg.co.jp/dx_link/article/0256.html",
+          "title": "「製品を入れただけ」では守れない。SMBCサイバーフロントとサイリーグが挑む、AI時代のセキュリティ運用改革",
+          "published": "2026-08-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サイバー攻撃対応ナビの概要・2026年10月提供予定"
+        },
+        {
+          "id": 2,
+          "url": "https://www.smfg.co.jp/dx_link/article/0230.html",
+          "title": "グレード制とストックオプションで挑戦を支える。SMBCグループがデジタル子会社に託す成長戦略",
+          "published": "2026-03-19",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "デジタル子会社制度、サイバーフロント社長のIPO志向"
+        }
+      ],
+      "fact_vs_inference_note": "設立日・株主は検索スニペット情報で本文未確認"
+    },
+    {
+      "company_code": "8316",
+      "entity": "株式会社日本総合研究所",
+      "parent": "三井住友フィナンシャルグループ（8316）",
+      "entity_type": "子会社",
+      "business_name": "将来の炭素価格予測サービス",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-06-17発表（提供開始）",
+      "target_customer_problem": "GX-ETS・化石燃料賦課金によるCO2コスト増に備えたICP設定・脱炭素投資判断",
+      "offering_value": "2050年頃までの排出枠価格・賦課金・業種別標準炭素価格の予測レポート",
+      "revenue_model": "未確認",
+      "origin_assets": "日本総研の電力市場シミュレーションサービス（卸電力価格・容量市場等）の知見",
+      "paid_evidence": "料金記載なし[1]",
+      "scalability": "レポート型商品",
+      "ingenuity": "既存シミュレーションサービスの対象拡張",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "除外：シンクタンク/コンサル既存事業（電力市場シミュレーション）の商品ラインアップ追加であり新規事業に当たらない（既存事業の延長）",
+      "facts_confirmed": "2026-06-17に提供開始を発表",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.jri.co.jp/company/release/2026/0617/",
+          "title": "改正GX推進法を踏まえた将来の炭素価格予測サービスの提供を開始",
+          "published": "2026-06-17",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、既存シミュレーションサービスの知見活用"
+        }
+      ],
+      "fact_vs_inference_note": "「既存事業の延長」は本文の記述に基づく評価"
+    },
+    {
+      "company_code": "8766",
+      "entity": "東京海上日動火災保険株式会社",
+      "parent": "東京海上ホールディングス（8766）",
+      "entity_type": "子会社",
+      "business_name": "水門の後付け電動化・遠隔化による水害防止ソリューション（自治体向け）",
+      "verdict": "保留",
+      "region": "日本（九州で実証）",
+      "launch_date": "2026-06-08「提供を開始」と発表（ただし本文上は実証中）",
+      "target_customer_problem": "自治体。手動水門の豪雨時操作の危険・負担、設備更新の高コスト・長工期",
+      "offering_value": "事前リスク分析（東京海上日動の水害データ・日本工営の流域治水知見）→オートマイズ・ラボ「水門ボット」で後付け電動化→日本工営の防災プラットフォームでリアルタイムモニタリングを一気通貫提供",
+      "revenue_model": "未確認",
+      "origin_assets": "東京海上日動の水害データ・リスク把握ノウハウ、グループ入りした日本工営の流域治水技術、地方創生包括協定網",
+      "paid_evidence": "料金・有償契約の記載なし。宮崎県・佐賀県等で実証開始と記載[1]",
+      "scalability": "包括協定を活用した展開は今後の計画",
+      "ingenuity": "設備全面更新に比べ後付けで導入負担を抑える（リリース記載）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用／利用障壁の解消（候補）",
+        "comparison": "水門の建替え・全面更新",
+        "difference": "後付け装置＋リスク分析＋監視の一体提供",
+        "effect": "導入負担軽減（定量なし）"
+      },
+      "reason": "保留：提供開始の発表はあるが本文で確認できるのは実証段階のみで有料提供・展開実績が未確認。主要装置は提携先製品",
+      "facts_confirmed": "2026-06-08発表、九州で実証開始",
+      "todo": "有償受注の有無、導入自治体数",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/260608_02.pdf",
+          "title": "オートマイズ・ラボ社との業務提携を通じた、水門操作の電動化・遠隔化による河川・農業水路での水害防止ソリューションの提供開始",
+          "published": "2026-06-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス構成、実証段階"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8766",
+      "entity": "東京海上日動火災保険株式会社",
+      "parent": "東京海上ホールディングス（8766）",
+      "entity_type": "子会社",
+      "business_name": "AIロボット保険",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026年11月",
+      "target_customer_problem": "自律移動型AIロボット導入企業の機体損害・賠償・稼働停止リスク",
+      "offering_value": "機体補償・賠償責任補償・事業継続費用補償の包括保険",
+      "revenue_model": "保険料（個別設定）",
+      "origin_assets": "損害保険事業",
+      "paid_evidence": "保険料を個別設定と記載[1]",
+      "scalability": "-",
+      "ingenuity": "-",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "除外：中核の損害保険事業における新商品であり新規事業に当たらない",
+      "facts_confirmed": "2026-10-26発表、11月提供開始",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261026_01.pdf",
+          "title": "AIロボット導入を支援する「AIロボット保険」の提供開始",
+          "published": "2026-10-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "補償内容、提供開始時期"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "4503",
+      "entity": "アステラス製薬株式会社（米国展開）",
+      "parent": "アステラス製薬（4503）",
+      "entity_type": "自社",
+      "business_name": "心不全管理デジタルヘルスソリューション「DIGITIVA」",
+      "verdict": "保留",
+      "region": "米国",
+      "launch_date": "2024年9月FDAリスティング（提供開始時期・有償提供は未確認）",
+      "target_customer_problem": "心不全患者と主治医。在宅での病態把握・早期介入",
+      "offering_value": "Eko Health製デジタル聴診器＋Welldoc基盤のアプリ＋臨床レビューチームが心音バイオマーカー等を解析し医師に通知",
+      "revenue_model": "未確認",
+      "origin_assets": "Rx+事業創成（Rx+ Business Accelerator）。医薬品事業の疾患・医療者ネットワーク（推論）",
+      "paid_evidence": "未確認",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "保留：対象期間（2026年）の日付付き情報が見つからず、有償提供・顧客数も未確認（検索スニペットでは医療機関とのパイロット言及のみ）",
+      "facts_confirmed": "Rx+で開発、2024年9月FDAリスティング、構成要素は他社製品の組合せ",
+      "todo": "2026年の提供状況・有償契約・保険償還の確認",
+      "current_status": "未確認",
+      "service_url": "www.DIGITIVA.net（未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.prnewswire.com/news-releases/astellas-announces-fda-listing-of-digitiva-for-the-management-of-heart-failure-302252127.html",
+          "title": "Astellas Announces FDA Listing of DIGITIVA for the Management of Heart Failure",
+          "published": "2024-09-18",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "製品構成、Rx+発、FDAリスティング（補足）"
+        },
+        {
+          "id": 2,
+          "url": "https://www.astellas.com/jp/science/digital-health-solutions/rx-business-accelerator",
+          "title": "Rx+事業創成 | アステラス製薬",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "主要プログラム（DIGITIVA、BlueStar Japanは開発中）"
+        }
+      ],
+      "fact_vs_inference_note": "資産活用の評価は推論"
+    },
+    {
+      "company_code": "5108",
+      "entity": "ブリヂストン ソフトロボティクス ベンチャーズ（ブリヂストン社内ベンチャー）",
+      "parent": "ブリヂストン（5108）",
+      "entity_type": "自社",
+      "business_name": "ゴム人工筋肉ソフトロボットハンド「TETOTE」シリーズ",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（2026年1月にストロングモデル-6/-12を披露）",
+      "target_customer_problem": "物流のピースピッキング、自動車部品工場等の人手不足・重量物ハンドリング",
+      "offering_value": "ゴムチューブと繊維の人工筋肉による柔らかく安定した把持。ストロングモデル-6（可搬約6kg）、-12（約12kg）",
+      "revenue_model": "未確認",
+      "origin_assets": "タイヤ事業で培ったゴム技術（油圧ホース由来の人工筋肉）",
+      "paid_evidence": "未確認（販売価格・受注の記載なし。検索スニペットでは試験導入段階の言及）",
+      "scalability": "未確認",
+      "ingenuity": "タイヤのゴム技術を別用途に転用（スタッドレスの原理でアーム表面に凹凸、3人作業を1人に削減との発言）[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "従来の剛体ロボットハンド",
+        "difference": "ゴム人工筋肉で力を吸収しつつ把持",
+        "effect": "3人作業を1人に（同社CEOの発言で定量検証なし）"
+      },
+      "reason": "保留：社内ベンチャー・資産転用は確認できるが、正式な有料販売開始と複数顧客展開の根拠が未確認",
+      "facts_confirmed": "2023年1月発足の社内ベンチャー、2026年1月ロボデックスで新製品披露",
+      "todo": "販売開始・価格・顧客数の公式確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://monoist.itmedia.co.jp/mn/spv/2601/29/news049.html",
+          "title": "重い自動車部品も“安定把持” ソフトロボットハンド「TETOTE」の新製品を披露",
+          "published": "2026-01-29",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "新製品仕様、社内ベンチャー、ゴム技術転用"
+        }
+      ],
+      "fact_vs_inference_note": "効果はCEO発言の引用"
+    },
+    {
+      "company_code": "5108",
+      "entity": "株式会社ブリヂストン",
+      "parent": "ブリヂストン（5108）",
+      "entity_type": "自社",
+      "business_name": "空気充填不要タイヤ「AirFree」（探索事業）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未確認",
+      "target_customer_problem": "地域交通（グリーンスローモビリティ）",
+      "offering_value": "パンクしないスポーク構造タイヤ",
+      "revenue_model": "未確認",
+      "origin_assets": "タイヤ技術",
+      "paid_evidence": "なし（実証）",
+      "scalability": "-",
+      "ingenuity": "-",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "除外：統合報告書2026で自治体と公道実証段階と記載（実証段階）",
+      "facts_confirmed": "東近江市・富山市・久留米市・杉並区と共創、実証実験",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.bridgestone.co.jp/ir/library/integrated_report/pdf/2026/ir2026_spread.pdf",
+          "title": "ブリヂストン 統合報告書2026",
+          "published": "不明（2026年版）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "探索事業（AirFree実証、リサイクルはパイロットプラント2027年稼働予定）"
+        }
+      ],
+      "fact_vs_inference_note": "統合報告書の発行日はページ上で未確認だが2026年版と表記"
+    },
+    {
+      "company_code": "5108",
+      "entity": "株式会社ブリヂストン",
+      "parent": "ブリヂストン（5108）",
+      "entity_type": "自社",
+      "business_name": "航空機用次世代タイヤ（Boeing 737用）＋摩耗予測ソリューション",
+      "verdict": "除外",
+      "region": "グローバル",
+      "launch_date": "2026-10-27発表時点で供給開始",
+      "target_customer_problem": "航空会社のタイヤ交換頻度・運航効率",
+      "offering_value": "フライトデータとシミュレーションで最適設計した高耐摩耗タイヤ、摩耗予測ソリューション・リトレッドとの組合せ",
+      "revenue_model": "タイヤ販売",
+      "origin_assets": "航空機用タイヤ事業",
+      "paid_evidence": "供給開始（販売）[1]",
+      "scalability": "国内外航空会社へ拡大予定",
+      "ingenuity": "-",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "除外：既存の航空機用タイヤ事業の新商品（性能向上）であり新規事業に当たらない。摩耗予測ソリューション単体の有償性は未確認",
+      "facts_confirmed": "2026-10-27に供給開始を発表",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://digitalpr.jp/pdf.php?r=146668",
+          "title": "航空機の安定運航・運用を足元から支える航空機用次世代タイヤを供給開始",
+          "published": "2026-10-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "新商品概要"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    }
+  ]
+}

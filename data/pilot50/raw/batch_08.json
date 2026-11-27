@@ -1,0 +1,555 @@
+{
+  "batch": "08",
+  "companies": [
+    {
+      "code": "9532",
+      "name": "大阪瓦斯(大阪ガス)/Daigasグループ",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、社内起業/社内ベンチャー、PR TIMES Daigasグループ2026、Daigasエナジー新サービス2026、月額新サービス2026、FitDish 2026）、PR TIMES 2026年リリース本文3件（スマイSelection 4/23、SMASとのEV共創 6/16、スマイ電池EX向け蓄電池販売 7/10）、統合報告書2026 p17-19・p40（DX戦略）本文",
+      "remaining": "大阪ガス公式ニュースリリース一覧（2026年1-11月）の網羅確認、OGIS-RI・KRI・大阪ガスケミカル等子会社の新サービス、FitDish（2023年開始）の2026年時点の事業実績、スマイ電池（初期費用ゼロ蓄電池）の開始時期・料金・契約数",
+      "official_site": "https://www.daigasgroup.com/"
+    },
+    {
+      "code": "8001",
+      "name": "伊藤忠商事",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026有料、第8カンパニー新規事業2026、そだキャリ＋導入企業、ファミリーマート リテールメディア2026）、伊藤忠ニュース資料 news_260305.pdf（そだキャリ＋ローンチ）本文、そだキャリ＋サービスサイト、Business Insider 2026-06-30（バーチャルオフィス制度・ERI Japan）本文、ファミリーマート2026-01-19・2026-09-29リリース本文、ゲート・ワン公式サイト",
+      "remaining": "伊藤忠ニュースリリース一覧2026年の網羅確認、CTC（SCS評価支援サービス 2026年3月）・ベルシステム24・伊藤忠テクノ等子会社の新サービス本文確認、ゲート・ワン/データ・ワンの料金・広告収入推移、ERI Japanの事業開始状況",
+      "official_site": "https://www.itochu.co.jp/"
+    },
+    {
+      "code": "8031",
+      "name": "三井物産",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026サービス提供開始、社内起業・子会社新サービス、ALTERNA実績、Moon Creative Lab 2026、子会社SaaS 2026、AIDeeD）、三井物産2026年リリース本文（Oncoshot 9/11、e-メタノール 8/20）、トピックス本文（個人向けデジタル社債 2026-11-19、AIDeeD 2025-12-17）、MDMのPR TIMES 2026年リリース本文2件、VOIX money 2026-04-21/2026-09-30記事本文、CoinPost 2025-12-04記事本文",
+      "remaining": "MDM公式リリース原文（500億円・1,000億円突破）、MDMの収益（手数料）・損益、AIDeeDの2026年本格提供の有無と料金、Moon Creative Lab発スタートアップ、MBKデジタル等子会社の2026年新サービス、三井物産リリース一覧2026年の網羅確認",
+      "official_site": "https://www.mitsui.com/jp/ja/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "9532",
+      "entity": "大阪ガス株式会社・大阪ガスマーケティング株式会社",
+      "parent": "大阪瓦斯 9532",
+      "entity_type": "自社",
+      "business_name": "スマイ電池EX（家庭用蓄電池の需給調整市場・容量市場供出エネルギーマネジメントサービス）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未提供（最短2026年内の提供開始を目指し検討中）。前提となる京セラ製蓄電池の販売開始は2026-07-01",
+      "target_customer_problem": "新築太陽光設置住宅の住宅事業者・入居者：GX ZEH対応で蓄電池導入が求められるが導入コスト負担が課題",
+      "offering_value": "販売した蓄電池を契約に基づき遠隔制御・アグリゲーションし需給調整市場・容量市場へ供出、対価の一部を顧客に還元",
+      "revenue_model": "蓄電池販売＋市場供出対価の一部還元（詳細未確認）",
+      "origin_assets": "Daigasグループの蓄電池運用・アグリゲーション事業、電力小売",
+      "paid_evidence": "蓄電池（京セラ製）の販売開始は確認[1]。スマイ電池EX自体は検討段階で有料提供は未開始[1]",
+      "scalability": "住友林業と販売スキームを共同検討中（計画段階）[1]",
+      "ingenuity": "機器個別計測によりFITに依存しない収益機会を目指す（構想）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（構想）",
+        "comparison": "受電点参入・FIT",
+        "difference": "機器個別計測で蓄電池単体の充放電実績で評価（構想段階）",
+        "effect": "未確認"
+      },
+      "reason": "サービス本体は『最短で2026年内の提供開始を目指し検討』とされ、販売予定・検討段階のため除外。発表済みの販売開始は他社製蓄電池の販売（再販）",
+      "facts_confirmed": "2026-07-10リリースで京セラ製蓄電池を7/1販売開始。スマイ電池EXは課題解決を目指し検討中、最短2026年内提供開始目標",
+      "todo": "2026年内に提供開始された場合、料金・契約数を再確認",
+      "current_status": "未確認",
+      "service_url": "https://prtimes.jp/main/html/rd/p/000000252.000139670.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000252.000139670.html",
+          "title": "大阪ガス、日本初、新築の太陽光発電設置住宅を対象に、家庭用蓄電池を電力取引市場で活用する「スマイ電池EX」の実現に向け、京セラ製家庭用蓄電システム「Enerezza® PlusⅡ」を販売開始",
+          "published": "2026-07-10",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "販売開始日、サービス構想、提供開始目標時期、住友林業との検討"
+        }
+      ],
+      "fact_vs_inference_note": "『再販』『検討段階』の判断は本文記載（京セラ製造・大阪ガス販売、最短2026年内提供開始を目指し検討）に基づく"
+    },
+    {
+      "company_code": "9532",
+      "entity": "大阪ガス株式会社・株式会社KRI",
+      "parent": "大阪瓦斯 9532",
+      "entity_type": "自社",
+      "business_name": "EV車両運用・電力コスト最適化／EVバッテリー劣化診断サービス（SMASとの共創）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未提供（2026年6月に覚書締結・本格検討開始）",
+      "target_customer_problem": "EV導入企業の電力コスト抑制、リユースEVのバッテリー劣化評価の難しさ",
+      "offering_value": "車両予約情報と連動した充電マネジメント、短時間充電データによるバッテリー劣化診断",
+      "revenue_model": "未確認",
+      "origin_assets": "エネルギーマネジメント知見、KRIのバッテリー劣化診断技術",
+      "paid_evidence": "なし（検討段階）[1]",
+      "scalability": "未確認",
+      "ingenuity": "未確認（構想段階）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "覚書締結と本格検討開始の段階で、サービス提供・有料化が未開始のため除外",
+      "facts_confirmed": "2026-06-16発表、覚書締結し2026年6月から本格検討開始。サービスの『実現を目指す』段階",
+      "todo": "サービス化時に再確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000247.000139670.html",
+          "title": "Daigasグループと住友三井オートサービス、EV活用の新たな価値創出に向けた共創を開始",
+          "published": "2026-06-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "覚書締結・検討段階であること、役割分担"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9532",
+      "entity": "大阪ガスマーケティング株式会社",
+      "parent": "大阪瓦斯 9532",
+      "entity_type": "子会社",
+      "business_name": "スマイ Selection（住宅事業者向けエネルギー・通信・IoTワンストップソリューションブランド）",
+      "verdict": "保留",
+      "region": "日本（全国の住宅事業者向け）",
+      "launch_date": "2026-04-23ブランド立ち上げ・展開開始（構成サービス個別の開始時期は未確認）",
+      "target_customer_problem": "ハウスメーカー・ビルダー・分譲デベロッパー・管理会社：GX-ZEH対応や差別化が必要だが、太陽光・通信・スマートロック等を個別手配する営業リソース・手間が負担",
+      "offering_value": "スマイルーフ（初期費用なし太陽光、期間終了後無償譲渡）、スマイ電池（初期費用ゼロ蓄電池）、スマイManagement、スマイReady、スマイミカタ、スマイLock、一括受電等を窓口一本化で提供",
+      "revenue_model": "各サービスの電気料金・利用料等（個別料金は未確認）",
+      "origin_assets": "大阪ガスマーケティングの電力・ガス小売、機器保守、通信事業の運用実績",
+      "paid_evidence": "ブランド立ち上げのみ確認。構成サービスの料金表・有料契約は本文で未確認[1]",
+      "scalability": "全国の住宅事業者向けに直接提案活動を行う計画[1]（実績未確認）",
+      "ingenuity": "複数サービスの手配窓口を一本化し住宅事業者の手配負担を削減（リリース記載）。ただし既存サービスの束ね・ブランド化が中心",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（初期費用ゼロ型の太陽光・蓄電池）",
+        "comparison": "住宅事業者による各設備・サービスの個別手配",
+        "difference": "窓口一本化、初期費用ゼロモデル",
+        "effect": "手配の手間削減（定量効果未確認）"
+      },
+      "reason": "既存サービスを束ねたブランド立ち上げで、新規事業としての独自性・有料提供の根拠（料金・契約）・実績が本文で確認できないため保留。既存サービスの再パッケージに留まる可能性あり（推論）",
+      "facts_confirmed": "2026-04-23、大阪ガスマーケティングが住宅事業者向けブランド『スマイ Selection』を立ち上げ、全国展開開始。サービスラインナップ9種を列挙",
+      "todo": "スマイ電池・スマイReady等の新規性と開始時期、料金、採用事業者数",
+      "current_status": "提供中",
+      "service_url": "https://oghp.jp/sumaiselection/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000231.000139670.html",
+          "title": "住宅事業者向けソリューションブランド「スマイ Selection」を立ち上げ",
+          "published": "2026-04-23",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ブランド概要、サービスラインナップ、窓口一本化"
+        }
+      ],
+      "fact_vs_inference_note": "『既存サービスの再パッケージの可能性』は推論"
+    },
+    {
+      "company_code": "8001",
+      "entity": "伊藤忠商事株式会社（第8カンパニー）",
+      "parent": "伊藤忠商事 8001",
+      "entity_type": "自社",
+      "business_name": "そだキャリ＋（育児期社員向け伴走型キャリアサポートサービス、企業向け）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年3月ローンチ発表（資料表記『MAR 2026』。具体的な有料提供開始日は未確認）",
+      "target_customer_problem": "共働き子育て社員を抱える企業：制度だけでは届かない育児期社員の両立不安・キャリア不安、上司・人事の支援方法不明",
+      "offering_value": "トラストコーチングスクール認定コーチ（育児経験者）による4か月9回のオンライン1on1・ペア（家族同席）・グループセッションで『キャリアの地図』を作成",
+      "revenue_model": "企業向け、1人あたり料金（10万円〜/人と資料に記載）",
+      "origin_assets": "第8カンパニーの社内発案（伊藤忠社内アンケートを起点）、トラストコーチングとの共同開発",
+      "paid_evidence": "ローンチ資料に料金『10万円~/人』を記載[1]。有料契約・受注実績は未確認",
+      "scalability": "共通プログラム（4か月9回・全オンライン）[1]。実証では企業8社・50名（2025年11月〜2026年1月、こども家庭庁事業採択の下）[1]。有料導入企業数は未確認",
+      "ingenuity": "キャリア研修（約30万円/回）・コーチング（数百万円/年）と比較し、1on1＋家族巻き込み＋グループを組み合わせ1人10万円〜で提供（資料の比較表）[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "参考：実証結果",
+        "evidence": "実証（n=50、2026年2月集計）で継続利用意向80%、行動変容率84%、満足度91%。有料実績ではないためAに該当しない",
+        "period": "2025年11月〜2026年1月（実証）"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（費用）",
+        "comparison": "キャリア研修・エグゼクティブコーチング",
+        "difference": "1人単位の価格設定で家族同席セッションを含む（自社資料の比較）",
+        "effect": "実証では将来不安の軽減割合76%等（自社集計）。有料顧客での効果は未確認"
+      },
+      "reason": "料金は提示されているが、有料契約・導入企業の存在、正式提供開始日が本文で確認できない。成果は公的事業採択下の実証データのみで、A・Bを根拠付きで確定できないため保留",
+      "facts_confirmed": "伊藤忠第8カンパニーが2026年3月に企業向けキャリアサポートサービス『そだキャリ＋』のローンチを発表。料金10万円〜/人。実証は8社50名",
+      "todo": "有料導入企業数・契約開始時期、運営体制（社内事業か子会社化か）",
+      "current_status": "提供中",
+      "service_url": "https://sodacari.com",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.itochu.co.jp/ja/news/files/news_260305.pdf",
+          "title": "サービスローンチ発表 MAR 2026 伊藤忠発の企業向けキャリアサポートサービス（そだキャリ＋）",
+          "published": "2026-03（ファイル名から2026-03-05と推定されるが資料内表記は『MAR 2026』）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、料金、実証概要・結果、比較表"
+        },
+        {
+          "id": 2,
+          "url": "https://sodacari.com",
+          "title": "そだキャリ+",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "運営会社が伊藤忠商事であること、利用者の声（金融・メーカー・商社の30代）"
+        }
+      ],
+      "fact_vs_inference_note": "比較表の効果は伊藤忠自社資料の主張。利用者の声の業種から複数社利用が示唆されるが、有料か実証参加かは未確認"
+    },
+    {
+      "company_code": "8001",
+      "entity": "株式会社ファミリーマート／株式会社ゲート・ワン",
+      "parent": "伊藤忠商事 8001（ファミリーマートは伊藤忠の子会社）",
+      "entity_type": "子会社",
+      "business_name": "FAMIMA CAFÉ 液晶広告（コーヒーマシン液晶画面のリテールメディア）",
+      "verdict": "保留",
+      "region": "日本（沖縄・ファミマ!!除く全国約16,000店）",
+      "launch_date": "2026年10月本格展開（2026-09-29発表）",
+      "target_customer_problem": "広告主：店頭で1対1接点を持ち購買につながる広告枠が欲しい（店頭で取扱いのない商品も出稿可）",
+      "offering_value": "新型コーヒーマシン抽出待ち30〜120秒超の間に15秒広告を放映、ファミマTVとの組合せも可",
+      "revenue_model": "広告主からの出稿料（料金は未確認）",
+      "origin_assets": "店舗網・新型コーヒーマシン（既存設備）、ファミマTV運営ノウハウ、ID-POSによる効果測定",
+      "paid_evidence": "『ご出稿いただけます』『お問い合わせください』との記載のみ[1]。料金・受注実績は未確認",
+      "scalability": "約16,000店に設置済みのマシンで共通の広告枠を販売[1]",
+      "ingenuity": "既存設備（コーヒーマシン液晶）を広告枠に転用。実証で接触者の購買率1.39倍、ファミマTV併用で2.59倍（ID-POS、2026/5/12-6/15）[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "実証の購買リフトのみ（事業売上・出稿社数は未確認）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "従来のファミマTV（天井サイネージ）",
+        "difference": "抽出待ちの個人に1対1で放映、購買データで効果検証",
+        "effect": "実証で購買率1.39倍・併用2.59倍"
+      },
+      "reason": "既存リテールメディア（ファミマTV）の媒体追加にあたり『機能追加』に近い可能性があり、有料出稿の根拠（料金・受注）も本文で未確認のため保留",
+      "facts_confirmed": "2026-09-29リリースで10月から本格展開、設置約16,000店、実証効果数値を公表",
+      "todo": "媒体資料の料金、出稿社数、ゲート・ワンの株主構成（伊藤忠グループ持分）",
+      "current_status": "提供中",
+      "service_url": "https://gate-one.co.jp",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20260929_newsrelease_01.pdf",
+          "title": "カウンターコーヒー「FAMIMA CAFÉ 液晶広告」本格展開",
+          "published": "2026-09-29",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始時期、設置店舗数、実証効果、出稿可能対象"
+        },
+        {
+          "id": 2,
+          "url": "https://gate-one.co.jp",
+          "title": "ファミマTV 日本最大級のリテールサイネージネットワーク（ゲート・ワン）",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "媒体運営者、料金記載なし"
+        }
+      ],
+      "fact_vs_inference_note": "『機能追加に近い』は評価"
+    },
+    {
+      "company_code": "8001",
+      "entity": "株式会社ファミリーマート／ゲート・ワン／データ・ワン",
+      "parent": "伊藤忠商事 8001",
+      "entity_type": "子会社",
+      "business_name": "ファミマ まるごとメディア（サイネージ＋駐車場・イートインのリアル体験を組み合わせた体験型広告）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年1月提供開始（2026-01-19発表）",
+      "target_customer_problem": "全国に販売拠点を持たない企業が、必要な時期・エリアで体験型販促を行いたい",
+      "offering_value": "FamilyMartVisionでの認知獲得＋店舗駐車場・イートインでのサンプリング・体験、データ・ワンの購買データ付広告ID（5,000万ID）によるエリア配信",
+      "revenue_model": "広告主向けパッケージ（料金未確認）",
+      "origin_assets": "店舗網（駐車場・イートイン）、サイネージ、購買データ",
+      "paid_evidence": "料金・受注実績は本文で未確認[1]",
+      "scalability": "全国店舗で展開可能とされる[1]（実績未確認）",
+      "ingenuity": "店舗の物理空間を広告主の体験販促拠点として貸し出し、認知〜体験をワンストップ化（リリース記載）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "従来のサイネージ広告単体",
+        "difference": "駐車場・イートインを体験の場として組み合わせ",
+        "effect": "未確認"
+      },
+      "reason": "有料契約・料金・実績が本文で確認できないため保留。既存媒体の組合せパッケージ（機能追加）にとどまる可能性あり",
+      "facts_confirmed": "2026年1月からファミマ まるごとメディアの提供開始を発表",
+      "todo": "料金・実施社数",
+      "current_status": "未確認",
+      "service_url": "https://www.family.co.jp/company/news_releases/2026/20260119_01.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.family.co.jp/company/news_releases/2026/20260119_01.html",
+          "title": "ファミリーマートが業界初の“体験型”広告ソリューション「ファミマ まるごとメディア」を始動",
+          "published": "2026-01-19",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始時期と内容"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8001",
+      "entity": "Belong（伊藤忠100%子会社）／ERI Japan",
+      "parent": "伊藤忠商事 8001",
+      "entity_type": "子会社",
+      "business_name": "ERI Japan（IT機器リサイクル、米ERIとの共同出資会社）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未確認（2026年に共同出資会社設立を発表）",
+      "target_customer_problem": "IT機器の回収・リサイクル（詳細未確認）",
+      "offering_value": "IT機器を破砕し金属資源をリサイクル",
+      "revenue_model": "未確認",
+      "origin_assets": "Belongの中古スマホ・タブレット回収ノウハウ、社内制度『バーチャルオフィス』",
+      "paid_evidence": "未確認",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "確認できたのは共同出資会社の設立発表（会社設立のみ）で、サービス提供・有料化の情報がないため除外（将来再確認）",
+      "facts_confirmed": "Business Insider（2026-06-30）で、Belongと米ERIが共同出資会社ERI Japan設立を発表、社内制度バーチャルオフィスが寄与と報道",
+      "todo": "ERI Japanの事業開始・料金",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.businessinsider.jp/article/2606-itochu-virtual-office/",
+          "title": "伊藤忠、成果求める「社内兼業」で組織の壁を壊す。商品開発から米大手と合弁設立まで生む仕掛け",
+          "published": "2026-06-30",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ERI Japan設立発表、バーチャルオフィス制度（2025年度11案件約50人）"
+        }
+      ],
+      "fact_vs_inference_note": "記事は1ページ目のみ閲覧"
+    },
+    {
+      "company_code": "8031",
+      "entity": "三井物産デジタル・アセットマネジメント株式会社（MDM）",
+      "parent": "三井物産 8031（連結子会社。2020年にLayerX等と合同設立、三井物産過半出資と報道）",
+      "entity_type": "子会社",
+      "business_name": "ALTERNA（オルタナ）：不動産・インフラ等を裏付けとするデジタル証券の個人向けオンライン資産運用サービス",
+      "verdict": "収録",
+      "region": "日本",
+      "launch_date": "2023年5月（ALTERNA提供開始）。MDM設立は2020年4月1日",
+      "target_customer_problem": "個人投資家：都心大型不動産や物流施設等の安定資産は従来機関投資家向けで、個人はアクセスが難しかった",
+      "offering_value": "デジタル証券（ST）化した実物資産に10万円からの小口単位でスマートフォンで個別投資できる。2026年には三井物産自身の個人向けデジタル社債の募集にも拡張",
+      "revenue_model": "個人投資家がデジタル証券を購入（10万円/口〜）。MDMの手数料体系は未確認",
+      "origin_assets": "三井物産のアセットマネジメント・不動産/インフラの資産組成力、LayerXとのブロックチェーン技術協業",
+      "paid_evidence": "ALTERNAを通じた累計発行額500億円超（17本、2026年4月10日時点）[1]、600億円（21本）[2]。投資家が出資して購入する金融商品であり、累計利益分配金も発生[1][2]",
+      "scalability": "共通のオンライン販売基盤で複数ファンドを継続組成（ALTERNA 14本：2025年12月[3]→17本：2026年4月10日[1]→21本：2026年9月頃[2]）。三井物産の社債発行にも横展開（2026年11月）[4]",
+      "ingenuity": "従来は機関投資家に限られた実物資産投資を、STで10万円単位・スマホ完結の個人向け商品に変え、個人の投資機会を拡大[1][3]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "取扱規模の拡大（累計発行額・ファンド本数）",
+        "evidence": "ALTERNA経由累計発行額：500億円超（2026年4月10日時点、17本）[1]→600億円（2026年9月30日付記事、21本）[2]。他社経由含む累計：750億円超→1,000億円超。累計利益分配金：25億円超（2025年12月、19本）[3]→30億円超（2026年4月）[1]→40億円超（2026年9月）[2]。累計値であり売上・有料顧客数・事業損益ではないため『参考実績』とした",
+        "period": "2025年12月〜2026年9月"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "利用障壁の解消（費用・アクセス）",
+        "comparison": "従来の機関投資家向け不動産・インフラ投資（私募ファンド等）",
+        "difference": "デジタル証券化により1口10万円の小口化、オンライン販売、購入特典・優待の付与を可能にした[1][4]",
+        "effect": "個人投資家が実物資産に個別投資可能に。早期償還事例では1口10万円に対し11万1,763円（税引前）の分配・償還（想定4.0%に対し年6.6%）[3]"
+      },
+      "reason": "既存グループ（三井物産過半出資の子会社）が創出し、個人向けに有料（投資家が出資）で提供、共通基盤で複数ファンドを継続販売し2026年も拡大。B（利用障壁の解消）を根拠付きで確認。示唆：大企業の資産組成力をSTで小口化し新たな顧客層（個人）へ届ける構造",
+      "facts_confirmed": "上記",
+      "todo": "MDM公式リリース原文での数値・日付確認、手数料収益・黒字化の有無（Aの確定）、口座数推移",
+      "current_status": "提供中",
+      "service_url": "https://alterna-z.com/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://voix.jp/money/?p=31918",
+          "title": "三井物産デジタル・アセットマネジメント、オルタナのデジタル証券発行額500億円達成 - VOIX money",
+          "published": "2026-04-21",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ALTERNA累計発行額500億円超・17本・累計分配金30億円超（2026/4/10時点）、10万円小口"
+        },
+        {
+          "id": 2,
+          "url": "https://voix.jp/money/?p=33893",
+          "title": "三井物産デジタル・アセットマネジメント、デジタル証券発行額が1,000億円を達成 - VOIX money",
+          "published": "2026-09-30",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "累計発行額1,000億円超、うちALTERNA600億円・21本、累計分配金40億円超"
+        },
+        {
+          "id": 3,
+          "url": "https://coinpost.jp/?p=671309",
+          "title": "三井物産デジタルAM、デジタル証券ファンドを早期償還（CoinPost）",
+          "published": "2025-12-04",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2025年12月時点ALTERNA14本・計19本、累計分配金25億円超、早期償還の投資成果、機関投資家限定機会を個人に提供（補足資料）"
+        },
+        {
+          "id": 4,
+          "url": "https://www.mitsui.com/jp/ja/topics/2026/1254592_15334.html",
+          "title": "三井物産、初の個人向けデジタル社債を発行",
+          "published": "2026-11-19",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "MDMが三井物産の連結子会社であること、ALTERNAを社債へ拡張、オンライン販売・優待"
+        },
+        {
+          "id": 5,
+          "url": "https://prtimes.jp/main/html/rd/p/000000117.000056997.html",
+          "title": "【日本橋エリア】地域の移動を支える無料巡回シャトルで「オルタナバス」運行開始",
+          "published": "2026-05-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "ALTERNAのサービス概要（10万円から小口・スマホで個別投資）、MDM設立2020年4月1日"
+        }
+      ],
+      "fact_vs_inference_note": "出資構成（三井物産約53-54%、LayerX約35-36%等）は検索要約の報道情報で本文未確認。A判定は累計値のため参考実績扱い（評価）。VOIX記事はMDM発表の転載・要約で、公式原文は未閲覧"
+    },
+    {
+      "company_code": "8031",
+      "entity": "三井物産株式会社",
+      "parent": "三井物産 8031",
+      "entity_type": "自社",
+      "business_name": "AIDeeD（生成AIによる不動産取引・運用業務プラットフォーム）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年春から本格提供予定（2025-12-17発表）。実際の提供開始は未確認",
+      "target_customer_problem": "アセットマネジメント会社・ディベロッパー：事業用不動産取引の書類整理・管理業務の負荷と専門人材不足",
+      "offering_value": "設計図書・行政確認書類・点検報告書等を自動で命名・分類・整理、抜け漏れ確認・リスク抽出、売却資料作成",
+      "revenue_model": "未確認",
+      "origin_assets": "三井物産グループの不動産取引業務、社内制度『戦略的DX支援制度』での実証",
+      "paid_evidence": "未確認（本格提供予定の記載のみ）",
+      "scalability": "未確認",
+      "ingenuity": "グループ会社での先行利用で約200ファイル物件の整理作業（従来約400分）の90%超削減",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補：社内業務ノウハウの外販）",
+        "comparison": "手作業の書類整理",
+        "difference": "",
+        "effect": "社内先行利用で作業90%超削減（2025年）"
+      },
+      "reason": "2026年の対象期間内に提供開始・料金を示す情報を確認できず、2025年発表の予定情報のみのため保留",
+      "facts_confirmed": "2025-12-17、三井物産がAIDeeDを開発・特許出願完了、2026年春から本格提供予定と発表",
+      "todo": "2026年の提供開始リリース、料金、導入社数",
+      "current_status": "未確認",
+      "service_url": "https://www.mitsui.com/jp/ja/topics/2025/1252545_14877.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.mitsui.com/jp/ja/topics/2025/1252545_14877.html",
+          "title": "三井物産 トピックス AIDeeD",
+          "published": "2025-12-17",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "開発・実証・本格提供予定・効率化効果"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8031",
+      "entity": "三井物産株式会社（出資先IHH、委託先Oncoshot）",
+      "parent": "三井物産 8031",
+      "entity_type": "自社",
+      "business_name": "IHHの臨床データを起点とするアジア・米国連携（Oncoshotとの業務委託）",
+      "verdict": "除外",
+      "region": "アジア太平洋・米国",
+      "launch_date": "未確認（2026-09-11業務委託契約締結）",
+      "target_customer_problem": "臨床データの分散・規制による利活用の困難",
+      "offering_value": "Oncoshotの技術による臨床データの匿名化・構造化（Oncoshotの技術）",
+      "revenue_model": "未確認",
+      "origin_assets": "出資先IHH",
+      "paid_evidence": "なし",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "外部企業との業務委託契約締結と出資先IHHの価値向上を目的とする取組みで、自社の有料サービス提供ではない（出資先・他社技術の紹介）ため除外",
+      "facts_confirmed": "2026-09-11、三井物産がOncoshotと業務委託契約を締結",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.mitsui.com/jp/ja/release/2026/1254110_15330.html",
+          "title": "IHHの臨床データを起点とするアジア・米国連携",
+          "published": "2026-09-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "契約内容・目的"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    }
+  ]
+}

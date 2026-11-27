@@ -1,0 +1,728 @@
+{
+  "batch": "01",
+  "companies": [
+    {
+      "code": "9432",
+      "name": "NTT（日本電信電話）",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（NTT 新規事業 2026／docomo STARTUP／tsuzumi受注）; NTTドコモ docomo STARTUP紹介ページ（スピンアウト・スピンオフ一覧）本文; ドコモ報道発表 2026/05/12（HUD SONiC）・2026/07/15（ROBOTS）・2026/09/01（RebateX）・2024/07/01（ReCute）本文; ReCute PR TIMES 2026/05/11・06/08・08/18 本文。tsuzumiは検索スニペットで2025年度の生成AI関連受注（tsuzumi単体でない集計）のみ確認し候補化せず。teketは2026年11月に不正アクセスでサービス全面停止との報道スニペットのみ（本文未読、候補化せず）",
+      "remaining": "NTT東西・NTTドコモビジネス・NTTデータ等の社内起業／技術事業化（例: tsuzumi単体の売上・契約数、Comunii・もじソナ等ほかのdocomo STARTUP出身事業の有料実績）、NTT 2026年決算説明資料での新規事業言及は未確認",
+      "official_site": "https://group.ntt/jp/"
+    },
+    {
+      "code": "9433",
+      "name": "KDDI",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（KDDI 新規事業 2026／社員発 事業化／KDDIスマートドローン）; BUSINESS NETWORK 2026/11/04・マイナビTECH+ 2026/09/29・2026/11/10 記事本文; LogisticsToday 2025/05/29 記事本文",
+      "remaining": "KDDIスマートドローンの料金表・有料契約数・事業単体業績; KDDI社内の新規事業制度（旧KDDI∞Labo/社内公募）出身事業; 2026-2028中計の新規事業個別KPI は未確認",
+      "official_site": "https://www.kddi.com/"
+    },
+    {
+      "code": "9434",
+      "name": "ソフトバンク",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（社内起業 SBイノベンチャー 2026／AGENTIC STAR 料金／HELPO）; ソフトバンクニュース 2026/03/27・2026/04/27 本文; ソフトバンク プレスリリース 2025/12/11・法人ニュース 2026/10/26（AGENTIC STAR 3.0）本文; ヘルスケアテクノロジーズ ニュース一覧・2026/05/26リリース本文; ソフトバンク サステナビリティ（健康・医療）ページ本文",
+      "remaining": "AGENTIC STARの料金表・有料契約社数; HELPOの有料契約数・事業単体業績; SBイノベンチャー出身事業の2026年情報（検索で個別事業を特定できず）は未確認",
+      "official_site": "https://www.softbank.jp/"
+    },
+    {
+      "code": "6752",
+      "name": "パナソニック ホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026／Game Changer Catapult／社内起業 スピンアウト／サブスク／EV充電／純水素型燃料電池）; Panasonic Newsroom 2026/03/16（Resi-Charge）・2026/11/06（foodable）本文。Game Changer Catapultは2016年発表記事（更新日表示のみ2026）で2026年の事業化事例を見つけられず。純水素型燃料電池RE100ソリューションは2021-2023年資料のスニペットのみで2026年情報を確認できず候補化せず",
+      "remaining": "統合報告書2026・決算説明資料の新規事業言及、事業開発本部（2026/10改称）関連の事業化事例、Resi-Charge／foodableの契約数・売上は未確認",
+      "official_site": "https://holdings.panasonic/jp/"
+    },
+    {
+      "code": "6758",
+      "name": "ソニーグループ",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026／SSAP／REON POCKET／wena X）; Forbes JAPAN 2026/06/22（STTI）p1-4 本文; ケータイWatch 2026/05/12（REON POCKET 6）本文; AV Watch 2026/03/17（wena X）本文; Ubergizmo 2026/10/15（CEATEC 2026 ソニー出展）本文",
+      "remaining": "ソニー公式のREON POCKET/STTI 2026年発表本文、REON BIZの有料契約数、Sony Acceleration Platform（外部向け新規事業支援）の有料実績、ソニー発スタートアップ（Qoly等）の今後は未確認",
+      "official_site": "https://www.sony.com/ja/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "9432",
+      "entity": "株式会社ReCute",
+      "parent": "株式会社NTTドコモ（日本電信電話 9432 グループ）",
+      "entity_type": "スピンアウト",
+      "business_name": "ヘアアイロンのレンタルスポット「ReCute」",
+      "verdict": "収録",
+      "region": "日本",
+      "launch_date": "2024年秋ごろサービスリリース予定（2024/07/01発表時点）。正式提供開始日は未確認（2024年8月下旬に実証開始と記載）",
+      "target_customer_problem": "外出先で髪を巻き直したい女性（ポータブルヘアアイロンは重くかさばる、メイクラウンジやプリクラ店への移動に手間）と、来館動機・付加価値を求める商業施設・駅ビル・ホテル等の運営者",
+      "offering_value": "化粧室・パウダールームに専用ボックスを設置し、アプリでヘアアイロンを時間単位でレンタル、その場で返却し自動決済。設置・メンテナンス・衛生管理・ユーザーサポートはReCuteが一括（一部施設・エリア除く）",
+      "revenue_model": "利用者課金：都度払い 税込385円/10分（以降税込33円/分の従量）、月額サブスク 税込1,650円/月（以降税込55円/分）。施設側の初期費用・運用費用は施設規模・設置条件により個別相談 [2][1]",
+      "origin_assets": "NTTドコモグループの新規事業創出プログラム「docomo STARTUP」で社員（NTTコミュニケーションズ社員）が発案。ドコモ・ポーラ・オルビスHD・Connecteteが出資してスピンアウト [1]。通信事業の資産転用ではない（推論）",
+      "paid_evidence": "2026/05/11付リリースに利用料金（都度350円/回=税込385円/10分、月額1,500円=税込1,650円）を明記 [2]。2024/07/01ドコモ発表で都度払い税込385円/回 [1]。アプリへの決済情報登録が前提 [1]",
+      "scalability": "同一の専用ボックス＋アプリ＋運用一括の標準パッケージで、商業施設・百貨店（大丸東京店 2026/06/01導入）・ホテル（グランドニッコー東京ベイ舞浜 2026/08/07導入）・コンビニ・教育機関等へ展開。2026/08/18時点で全国100施設・170台以上 [2][3][4]",
+      "ingenuity": "従来は利用者がポータブルアイロンを持ち歩くか専用店舗へ移動していた（ドコモ発表の調査・記載）[1]。ReCuteは街中の化粧室に貸出拠点を置き、運用をReCuteが担うことで施設側の工数を増やさずに設備価値を追加する形に変えた [2]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "有料顧客・利用拡大（参考）",
+        "evidence": "設置規模：2026/05/11『130台以上』→2026/06/08『全国70施設・130台以上』→2026/08/18『全国100施設・170台以上』。アプリ累計DL：2026/05/11 10万→2026/08/18 14万 [2][3][4]。有料利用者数・売上・施設側の有料契約内訳は未確認のためA該当とはしない",
+        "period": "2026年5月〜8月"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "利用障壁の解消（設備・場所）",
+        "comparison": "利用者がポータブルヘアアイロンを持参する／メイクラウンジ・プリクラ店へ移動して借りる（ドコモ2024/07/01発表の記載）[1]",
+        "difference": "外出先の化粧室に貸出スポットを設置し、アプリで借りてその場で返却・自動決済。施設側は設置・メンテ・衛生管理・CSをReCuteに任せられる（一部除く）[2]",
+        "effect": "利用者は持ち歩き・移動なしにその場で巻き直し可能 [1][2]。施設側は運用負荷を増やさず化粧室の付加価値化、利用のついでに購買に至るユーザー5割以上（当社調べ、調査時期・母数未記載）[2]"
+      },
+      "reason": "基本条件1（docomo STARTUP発スピンアウト）、2（対象・課題・提供内容明確）、3（利用料金を公表した有料提供）、4（共通パッケージで100施設以上に展開）、5（運用一括型の貸出拠点）を確認。Bは利用障壁の解消として比較対象・違い・効果を出典で確認。他社示唆：通信会社の社員発でも自社資産に依らないBtoBtoCシェアリングを、施設側の運用負担ゼロ化で拡大した例",
+      "facts_confirmed": "2024/07/01ドコモがスピンアウト発表。2026年に百貨店・ホテルへ初導入、100施設・170台以上、14万DL",
+      "todo": "正式な有料サービス開始日、利用回数・売上・施設契約数（有料内訳）、黒字化状況、施設側課金の有無の確認",
+      "current_status": "提供中",
+      "service_url": "https://inc.recute.jp/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.docomo.ne.jp/info/news_release/2024/07/01_01.html",
+          "title": "“可愛いを巻き戻す”ヘアアイロンのシェアリングサービス「ReCute」をスピンアウト（NTTドコモ）",
+          "published": "2024-07-01",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "スピンアウトの経緯・出資者・従来の課題・都度料金（補足資料、2025年以前）"
+        },
+        {
+          "id": 2,
+          "url": "https://prtimes.jp/main/html/rd/p/000000031.000144287.html",
+          "title": "ヘアアイロンのレンタルスポット『ReCute』が累計10万ダウンロードを突破！（PR TIMES）",
+          "published": "2026-05-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "料金体系、運用一括、130台以上、購買5割以上（当社調べ）、施設費用は個別相談"
+        },
+        {
+          "id": 3,
+          "url": "https://prtimes.jp/main/html/rd/p/000000032.000144287.html",
+          "title": "【百貨店初導入】東京駅直結「大丸東京店」にReCuteを導入（PR TIMES）",
+          "published": "2026-06-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2026/06/01導入、全国70施設・130台以上"
+        },
+        {
+          "id": 4,
+          "url": "https://prtimes.jp/main/html/rd/p/000000033.000144287.html",
+          "title": "【ホテル初導入！】グランドニッコー東京ベイ 舞浜にReCuteを設置（PR TIMES）",
+          "published": "2026-08-18",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2026/08/07導入、全国100施設・170台以上、14万DL、業態展開"
+        },
+        {
+          "id": 5,
+          "url": "https://www.docomo.ne.jp/corporate/technology_safety/startup/",
+          "title": "ドコモのイノベーション創発施策（docomo STARTUP）",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "ReCuteがdocomo STARTUPのスピンアウト（STARTUPコース）として掲載"
+        }
+      ],
+      "fact_vs_inference_note": "料金・設置数・導入先は出典の事実。B該当の判断と『通信資産の転用ではない』は調査者の評価。購買5割以上は同社調べで条件不明。ドコモはマイナー出資（スピンアウトの定義上）でありグループ帰属は創出元としての関係"
+    },
+    {
+      "company_code": "9432",
+      "entity": "株式会社Aeromuse",
+      "parent": "株式会社NTTドコモ（日本電信電話 9432 グループ）",
+      "entity_type": "スピンアウト",
+      "business_name": "エアライン向け採用プラットフォーム「HUD SONiC」",
+      "verdict": "保留",
+      "region": "グローバル（国・地域限定なしと記載）",
+      "launch_date": "Aeromuseの事業開始 2026/05/01。採用プラットフォームの有料提供開始日は未確認",
+      "target_customer_problem": "パイロット不足で中途採用に依存するエアライン（転職潜在層へのリーチ、飛行時間・ライセンス確認に時間）と、紙のログブック記録・集計に手間がかかるパイロット",
+      "offering_value": "パイロットには飛行記録を効率化する電子ログブックアプリを無料提供、蓄積データを用いエアラインに採用要件に合うパイロットへのアプローチ機能を提供",
+      "revenue_model": "エアライン向け採用支援機能の利用料（料金は問い合わせ）。パイロット向けアプリは無料（支払者をエアライン側に置く構造：推論）",
+      "origin_assets": "docomo STARTUPで社員が発案、千葉道場・ドコモ出資でスピンアウト（docomo STARTUP発10社目）",
+      "paid_evidence": "未確認（料金・申込は問い合わせと記載のみ）[1]",
+      "scalability": "未確認（2025年の事前検証で70か国のパイロットから関心との記載のみ）",
+      "ingenuity": "ログブックの電子化データを採用データベースにつなぐ構造（取引・提供構造の変更の可能性）。顧客効果の実績は未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "取引・提供構造の変更（候補）",
+        "comparison": "既存の求人方法・紙のログブック",
+        "difference": "ログブックデータと採用DBの結合",
+        "effect": "実績未確認"
+      },
+      "reason": "有料提供・複数顧客実績を本文で確認できないため保留（会社設立・事業開始の段階）",
+      "facts_confirmed": "2026/05/12ドコモ発表：2026/05/01事業開始、アプリ無料、エアライン向け料金は問い合わせ",
+      "todo": "有料契約エアライン数、料金体系、正式提供開始日",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/05/12_00.html",
+          "title": "世界中のパイロットとエアラインをつなぐ採用プラットフォーム「HUD SONiC」をスピンアウト（NTTドコモ）",
+          "published": "2026-05-12",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事業開始日・サービス内容・料金は問い合わせ"
+        }
+      ],
+      "fact_vs_inference_note": "支払者構造の評価は推論"
+    },
+    {
+      "company_code": "9432",
+      "entity": "株式会社Transmute Technologies",
+      "parent": "株式会社NTTドコモ（日本電信電話 9432 グループ）",
+      "entity_type": "スピンアウト",
+      "business_name": "リベート照合計算支援Webアプリ「RebateX」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "Transmute Technologiesの事業開始 2026/09/01。有料提供開始日は未確認",
+      "target_customer_problem": "消費財メーカー・卸売企業の営業現場で、取引先ごとに条件・データ形式が異なるリベート請求の照合計算を目視・表計算で行う負担",
+      "offering_value": "請求書・見積書・納品書データをアップロードするとAIが照合し、請求金額・単価・納品数の差分を可視化",
+      "revenue_model": "未確認",
+      "origin_assets": "docomo STARTUPで社員が発案（ドコモ社内の流通DX経験）、New Commerce Ventures・ドコモ出資でスピンアウト",
+      "paid_evidence": "未確認（消費財メーカー3社との事前検証のみ記載）[1]",
+      "scalability": "未確認",
+      "ingenuity": "事前検証で月最大1週間の照合計算を9割以上削減（3社、事前検証）[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "有料提供・複数顧客への本提供が本文で確認できない（事前検証段階の記載）ため保留。AI導入型ツールでありB該当性も未確認",
+      "facts_confirmed": "2026/09/01ドコモ発表：スピンアウト、事前検証3社で照合計算9割以上削減",
+      "todo": "料金、有料契約社数",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/09/01_00.html",
+          "title": "AIを活用しリベート予算の最適化をめざす「RebateX」をスピンアウト（NTTドコモ）",
+          "published": "2026-09-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事業開始・サービス内容・事前検証結果"
+        }
+      ],
+      "fact_vs_inference_note": "なし（事実のみ）"
+    },
+    {
+      "company_code": "9432",
+      "entity": "株式会社ROBOTS",
+      "parent": "株式会社NTTドコモ（日本電信電話 9432 グループ）",
+      "entity_type": "スピンアウト",
+      "business_name": "ロボット統合制御基盤（警備現場向け）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "会社の事業開始 2026/07/15。商用化は2027年度中を目指す",
+      "target_customer_problem": "人手不足・高齢化が深刻な警備現場",
+      "offering_value": "メーカー・機種の異なるロボット・アーム・センサーを一つの基盤で統合制御",
+      "revenue_model": "未確認",
+      "origin_assets": "docomo STARTUPで社員が発案、インキュベイトファンド・ドコモ出資",
+      "paid_evidence": "なし：『今年度はパートナー企業との実証実験を行い、27年度中の商用化をめざす』[1]",
+      "scalability": "将来計画のみ",
+      "ingenuity": "既製ロボットの組合せ統合制御（構想段階）",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "実証段階で商用化は2027年度予定と本文で確認したため除外（基本条件3を満たさない）",
+      "facts_confirmed": "2026/07/15ドコモ発表：スピンアウト、2026年度は実証、2027年度中商用化目標",
+      "todo": "商用化後に再確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.docomo.ne.jp/info/news_release/2026/07/15_00.html",
+          "title": "ロボット統合制御技術の社会実装をめざすスタートアップ「ROBOTS」をスピンアウト（NTTドコモ）",
+          "published": "2026-07-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "実証段階・2027年度商用化目標"
+        }
+      ],
+      "fact_vs_inference_note": "なし"
+    },
+    {
+      "company_code": "9433",
+      "entity": "KDDIスマートドローン株式会社",
+      "parent": "KDDI株式会社（9433）",
+      "entity_type": "子会社",
+      "business_name": "常設ドローンポートによる遠隔運航サービス／Drone as a Service（DaaS）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "Skydio Dock for X10の注文受付 2025/05/29発表 [3]。DaaS（共有型サブスク）の正式提供開始日は未確認。UTMサービスは2026年12月から提供予定 [2]",
+      "target_customer_problem": "インフラ点検・巡視、鳥獣害対策、災害時の初動確認などで人手不足・危険作業を抱える自治体・企業",
+      "offering_value": "常設ドローンポート・機体・通信・遠隔運航（JAL知見を取り入れた365日体制）を組み合わせ、現場へ人を派遣せず遠隔でドローンを運用。複数利用者でポートを共有するDaaS構想",
+      "revenue_model": "DaaSは『サブスクリプション型にすることで導入や運用の負担を軽減』と社長発言 [1]。具体的料金は未確認",
+      "origin_assets": "KDDIのモバイル通信（上空利用）、au Starlink Direct等の衛星直接通信、出資先Skydioの機体、JALとの提携による運航知見 [2][4]",
+      "paid_evidence": "2025/05/29 自動充電ポートの注文受付開始と5種類の支援サービス提供（LogisticsToday）[3]。DaaS・遠隔運航の料金表、有料契約数は未確認",
+      "scalability": "8都道府県33カ所の常設ポート、累計2万1000回超の遠隔飛行 [1][4]。新十津川町（2026/09〜クマパトロール）、志賀町（2026/08大雨時に4日間12回飛行）など複数自治体での運用 [1]。ただし日本郵便との連携は2026/09-10に実証段階 [2]",
+      "ingenuity": "ポート・機体・通信・遠隔運航を個別保有させず共有し、平時と災害時で同一設備を使う『フェーズフリー』運用 [1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "利用拡大（参考）",
+        "evidence": "常設ポート33カ所（8都道府県）、累計遠隔飛行2万1000回超（2026/09〜11時点）[1][2][4]。有料契約数・売上は未確認",
+        "period": "2026年"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用／利用障壁の解消（候補）",
+        "comparison": "自治体・企業が個別に機体購入・操縦者派遣する従来型運用",
+        "difference": "常設ポート共有＋遠隔運航のサブスク型",
+        "effect": "初動短縮・導入負担軽減は社長発言・事例レベルで、定量的な顧客効果・有料契約の根拠を未確認"
+      },
+      "reason": "有料提供（注文受付）は2025年記事で一部確認できるが、DaaSの料金・有料契約・事業単体実績を本文で確認できず、構想・実証部分も混在するため保留",
+      "facts_confirmed": "33拠点・2万1000回超・自治体での平時/有事運用事例、UTMサービスプロバイダ認定（2026/09/16）",
+      "todo": "KDDIスマートドローン公式の料金・プラン、有料契約自治体・企業数、事業売上",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://businessnetwork.jp/article/38314/",
+          "title": "KDDI、8都道府県33拠点をドローン共有基盤に 郵便局網で全国展開へ（BUSINESS NETWORK）",
+          "published": "2026-11-04",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "DaaS構想、サブスク型発言、33拠点・2.1万回、新十津川町・志賀町事例（有料記事部分は未読）"
+        },
+        {
+          "id": 2,
+          "url": "https://news.mynavi.jp/techplus/article/20260929-5046711/",
+          "title": "郵便局がドローンの基地に？KDDI×日本郵便が目指す新たな社会インフラ（TECH+）",
+          "published": "2026-09-29",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "日本郵便との連携は実証、UTM認定、12月からUTMサービス提供予定"
+        },
+        {
+          "id": 3,
+          "url": "https://www.logi-today.com/783794",
+          "title": "KDDIスマート、ドローン充電ポートを展開（LogisticsToday）",
+          "published": "2025-05-29",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "Skydio Dock for X10の注文受付と5種の支援サービス（補足、2025年）"
+        },
+        {
+          "id": 4,
+          "url": "https://news.mynavi.jp/techplus/article/20261110-5288785/",
+          "title": "ドローンが全国どこでも10分以内に到着？ KDDIスマートドローン社長が語る1000拠点構想（TECH+）",
+          "published": "2026-11-10",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "子会社設立2022年1月、通信の強み、シェアリングモデル予定、33拠点"
+        }
+      ],
+      "fact_vs_inference_note": "通信資産転用の評価は記事中の社長発言に基づくが、Bの顧客効果は未立証"
+    },
+    {
+      "company_code": "9434",
+      "entity": "ソフトバンク株式会社",
+      "parent": "ソフトバンク株式会社（9434）",
+      "entity_type": "自社",
+      "business_name": "法人向けAIエージェントプラットフォーム「AGENTIC STAR」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2025-12-11（SaaS型提供開始）[1]。3.0は2026-10-26提供開始 [2]",
+      "target_customer_problem": "AIエージェントを業務に実装したいがガバナンス・セキュリティ整備や組織知の蓄積に課題を持つ企業",
+      "offering_value": "自律的にタスクを遂行するAIエージェントをSaaSで提供。指示ごとの専用仮想環境、長期記憶、MCP対応、3.0で人の確認工程を含むワークフロー管理",
+      "revenue_model": "SaaS（料金体系あり：3.0は従来版と異なる料金体系と記載）[2]。具体的金額は未確認",
+      "origin_assets": "ソフトバンク法人事業（AX事業本部）。社内500人超で先行利用 [1][3]",
+      "paid_evidence": "『AGENTIC STAR 3.0は従来のチャット機能のAGENTIC STARと異なる料金体系で提供』[2]。日本新規事業大賞の審査評価として『既に一定規模の売り上げを確立』[4]。料金表・有料契約数は未確認",
+      "scalability": "SaaS・外部接続・開発基盤提供の複数モデル [1]。『サービス開始から3カ月半で400社近くから引き合い』（受賞プレゼン発言）[4]",
+      "ingenuity": "指示ごとの専用仮想環境で安全性を確保、組織ナレッジを長期記憶として蓄積 [1][3]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "引き合い数（参考）",
+        "evidence": "引き合い約400社（2026/04時点、開始3.5カ月、プレゼン発言）[4]。有料契約数・売上額は未確認",
+        "period": "2025/12〜2026/04"
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "—",
+        "comparison": "汎用生成AIツール",
+        "difference": "AIエージェント基盤・機能",
+        "effect": "ブリーフ上『AI活用』『単なるプラットフォーム』はB不可。自社資産転用等の比較根拠を確認できず"
+      },
+      "reason": "有料提供は料金体系の言及から示唆されるが料金・有料契約数を本文で確認できず、Aは引き合い数のみ、Bはブリーフ除外類型（AI活用・プラットフォーム）に近いため保留",
+      "facts_confirmed": "2025/12提供開始、2026/04日本新規事業大賞 大賞、2026/10 3.0提供開始",
+      "todo": "料金表、有料導入社数・売上の公表値",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2025/20251211_01/",
+          "title": "法人向けAIエージェントプラットフォームサービス「AGENTIC STAR」を提供開始（ソフトバンク）",
+          "published": "2025-12-11",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "提供開始・機能・提供モデル・社内利用（補足）"
+        },
+        {
+          "id": 2,
+          "url": "https://www.softbank.jp/business/news/2026/1026-01",
+          "title": "「AGENTIC STAR 3.0」を提供開始（ソフトバンク）",
+          "published": "2026-10-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "3.0提供開始、異なる料金体系"
+        },
+        {
+          "id": 3,
+          "url": "https://www.softbank.jp/sbnews/entry/20260327_02",
+          "title": "AI変革は構想から実装へ。「AGENTIC STAR」が実現する企業の競争力（ソフトバンクニュース）",
+          "published": "2026-03-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "特長・社内でのコード生成約11倍"
+        },
+        {
+          "id": 4,
+          "url": "https://www.softbank.jp/sbnews/entry/20260427_01",
+          "title": "「AGENTIC STAR」が「第三回 日本新規事業大賞」で大賞に（ソフトバンクニュース）",
+          "published": "2026-04-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "引き合い400社近く（発言）、審査評価『一定規模の売り上げを確立』"
+        }
+      ],
+      "fact_vs_inference_note": "『一定規模の売上』は第三者審査の評価文で数値なし"
+    },
+    {
+      "company_code": "9434",
+      "entity": "ヘルスケアテクノロジーズ株式会社",
+      "parent": "ソフトバンク株式会社（9434）",
+      "entity_type": "子会社",
+      "business_name": "ヘルスケアアプリ「HELPO」（法人・健保・自治体向け）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（会社創業2019/05/01）",
+      "target_customer_problem": "多拠点・多様な勤務形態で健康支援施策が浸透しにくい企業、健保、自治体",
+      "offering_value": "24時間365日医師・看護師・薬剤師へのチャット健康医療相談、オンライン診療（提携医療機関）、健康経営伴走支援",
+      "revenue_model": "未確認（法人・自治体・生活者へ提供と記載）",
+      "origin_assets": "ソフトバンクが医療課題解決のため設立した子会社",
+      "paid_evidence": "未確認（ヤマダHDへの提供・伴走支援実施の発表はあるが料金・契約形態の記載なし）[1]",
+      "scalability": "法人（ヤマダHD 2026/05）、自治体、健保等へ提供 [1][2]",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "有料提供の根拠・事業単体数値・B根拠を本文で確認できず保留",
+      "facts_confirmed": "2026/05/26 ヤマダHD向け提供と健康経営伴走支援を発表",
+      "todo": "料金体系、契約法人数・利用者数推移、事業損益",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://healthcare-tech.co.jp/news/20260526",
+          "title": "ヘルスケアテクノロジーズ、ヤマダホールディングス向けに「HELPO」の提供と健康経営伴走支援を実施",
+          "published": "2026-05-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "法人導入事例・サービス内容"
+        },
+        {
+          "id": 2,
+          "url": "https://www.softbank.jp/corp/sustainability/esg/social/health-care/",
+          "title": "健康・医療サポート（ソフトバンク）",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "子会社設立目的、法人・自治体・生活者へ提供"
+        }
+      ],
+      "fact_vs_inference_note": "なし"
+    },
+    {
+      "company_code": "6752",
+      "entity": "パナソニック株式会社 エレクトリックワークス社",
+      "parent": "パナソニック ホールディングス株式会社（6752）",
+      "entity_type": "子会社",
+      "business_name": "集合住宅向けEV充電サービス「Resi-Charge（レジチャージ）」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（2026/03/23に複数充電器制御機能を追加）",
+      "target_customer_problem": "EV充電器を複数設置する集合住宅で受電設備増強・契約電力変更・電気料金上昇が課題",
+      "offering_value": "設定電力上限内で複数充電器を制御（共用は予約台数制限、専用は輪番制御）、専用充電器は予約操作・QR読取不要に",
+      "revenue_model": "未確認（料金体系は問い合わせ）",
+      "origin_assets": "ELSEEV等の電気自動車用充電設備（普通充電器 国内累計出荷台数ベースの記載あり）",
+      "paid_evidence": "未確認（『料金体系などのお問い合わせ』とあるのみ）[1]",
+      "scalability": "未確認",
+      "ingenuity": "受電設備増強なしで複数台導入できる電力制御（機能追加）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（候補）",
+        "comparison": "受電設備増強が必要な従来の複数台設置",
+        "difference": "電力上限内での輪番・予約制御",
+        "effect": "導入コスト抑制（定量値なし）。今回の発表は機能追加であり、サービス本体の新規性の根拠は未確認"
+      },
+      "reason": "2026年の発表は既存サービスへの機能追加で、有料提供の根拠・導入件数・事業実績を本文で確認できず保留",
+      "facts_confirmed": "2026/03/16発表、2026/03/23アップデート",
+      "todo": "サービス開始時期・料金・導入物件数",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://news.panasonic.com/jp/press/jn260316-1",
+          "title": "集合住宅向けEV充電サービス「Resi-Charge」、限られた電力で複数の充電器が制御可能に（パナソニック）",
+          "published": "2026-03-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "機能追加内容、料金は問い合わせ"
+        }
+      ],
+      "fact_vs_inference_note": "なし"
+    },
+    {
+      "company_code": "6752",
+      "entity": "パナソニック株式会社",
+      "parent": "パナソニック ホールディングス株式会社（6752）",
+      "entity_type": "子会社",
+      "business_name": "家電と食のサブスクリプション「foodable」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2021年6月提供開始 [1]。新コース『麹ウェルネス85DAYS』は2026-11-06",
+      "target_customer_problem": "家庭での食生活を楽しみたい生活者（家電と食材・学びの組合せ）",
+      "offering_value": "家電と食材を組み合わせた体験の提供。2026/11から特定家電を前提としない食材＋学びのコースを追加",
+      "revenue_model": "サブスク／コース課金：新コース税込3,980円（送料込）[1]",
+      "origin_assets": "パナソニックの調理家電（推論：家電と食のサブスクと記載）",
+      "paid_evidence": "新コース料金 税込3,980円を明記 [1]",
+      "scalability": "未確認（利用者数・継続率の記載なし）",
+      "ingenuity": "未確認（2026年の新コースは家電前提をやめた商品追加）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（候補）",
+        "comparison": "家電の購入",
+        "difference": "家電と食材の定額組合せ",
+        "effect": "2026年資料では従来比の顧客効果を確認できず"
+      },
+      "reason": "有料提供は確認できるが、A（会員数・売上）とB（従来比の違い・効果）の根拠を本文で確認できず保留",
+      "facts_confirmed": "2021/06開始、5周年、2026/11新コース3,980円",
+      "todo": "会員数推移・継続率・事業損益、家電サブスク部分の料金体系",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://news.panasonic.com/jp/topics/206944",
+          "title": "パナソニックの家電と食のサブスクfoodable、食材と学びを合わせた新コース開始（パナソニック）",
+          "published": "2026-11-06",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始時期・新コース内容・料金"
+        }
+      ],
+      "fact_vs_inference_note": "調理家電が起点資産という点は推論"
+    },
+    {
+      "company_code": "6758",
+      "entity": "ソニーサーモテクノロジー株式会社（STTI）",
+      "parent": "ソニーグループ株式会社（6758）",
+      "entity_type": "スピンアウト",
+      "business_name": "ウェアラブルサーモデバイス「REON POCKET」シリーズ（法人向けIoT『REON BIZ』含む）",
+      "verdict": "収録",
+      "region": "日本・海外（世界20カ国以上）",
+      "launch_date": "2019年夏にソニーのクラウドファンディング『First Flight』で初代を販売 [1]。最新『REON POCKET 6』は2026-05-12発売 [2]",
+      "target_customer_problem": "猛暑下で通勤・外回りをする都市圏ビジネスパーソン等（屋外の暑さと屋内の過剰冷房のギャップ、空調への依存）",
+      "offering_value": "首元に装着しペルチェ素子で体表面を直接冷却・加温する衣服に隠れるデバイス。法人向けにはTAGで温湿度を可視化するIoTクラウド『REON BIZ』（2024年4月提供開始）[1]",
+      "revenue_model": "機器の売り切り販売（REON POCKET 6 センシングキット 2万7500円前後、デバイスキット 2万5300円前後の市場推定価格）[2]。REON BIZの料金は未確認",
+      "origin_assets": "ソニーのカメラ設計で培ったイメージセンサー放熱設計技術、モバイル機器の高密度実装・センシング技術。Sony Acceleration Program発（2019年）、2024年にソニーからスピンアウト [1]",
+      "paid_evidence": "2026/05/12 REON POCKET 6発売・市場推定価格 [2]。2019年クラウドファンディングで4,200台完売（目標7,000万円を6日で達成）[1]",
+      "scalability": "同一の量産製品を一般流通・海外で販売、世界20カ国以上で展開、技術規格を世界共通化しローカライズを最小化 [1]",
+      "ingenuity": "従来は空調・ハンディファン等で環境を冷やすのに対し、ペルチェ素子で人の首元を直接冷やす発想へ転換。個人向け販売台数増によるTAGのコスト低下を法人向け空調最適化サービスに転用 [1]",
+      "A": {
+        "judgement": "該当",
+        "viewpoint": "収益性確立／売上拡大",
+        "evidence": "『事業開始初年度で黒字化を達成し、その後も一貫して黒字経営を継続。売上は2020年比で約7倍、利益は約10倍（2025年度見込）』（STTI社長インタビュー記事）[1]",
+        "period": "2020年度→2025年度（見込）。黒字化は事業開始初年度以降継続"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "自社資産の転用",
+        "comparison": "カメラ筐体内部のイメージセンサーを冷却するペルチェ素子モジュールの放熱技術（ソニーの既存用途）[1]",
+        "difference": "同技術を人の身体（首元）を直接冷やす/温めるウェアラブル用途に転用し、カメラ設計の放熱設計・モバイル機器の高密度実装を製品品質の土台に活用 [1]",
+        "effect": "屋外の暑さ対策と空調依存の軽減。衣服に隠れる形状で通勤・プレゼン時に使用可能。首元の冷感効果は横浜国立大学研究者の助言を得て検証 [1]"
+      },
+      "reason": "基本条件1（Sony Acceleration Program発・2024スピンアウト）、2、3（市販・価格あり）、4（量産品を20カ国以上で販売）、5を確認。Aは事業単体の黒字化継続と売上約7倍（2025年度は見込値）、Bは放熱技術の別用途転用で該当。他社示唆：社内プログラム→クラウドファンディングで需要検証→黒字化後にスピンアウトして意思決定を高速化",
+      "facts_confirmed": "2019 First Flightで4,200台完売、2024スピンアウト、2026/05 REON POCKET 6発売、20カ国以上展開",
+      "todo": "ソニー/STTI公式の2026年発表本文、確定実績ベースの売上推移（2025年度は見込）、REON BIZの料金・契約数",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://forbesjapan.com/articles/detail/98682",
+          "title": "ソニー発スタートアップの現在──欧州でも完売続出「着るクーラー」の好調が続く理由（Forbes JAPAN）",
+          "published": "2026-06-22",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "出自・技術転用・黒字化・売上7倍（見込）・20カ国展開・REON BIZ（p1-4を閲覧）"
+        },
+        {
+          "id": 2,
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2107719.html",
+          "title": "ソニーから「REON POCKET 6」、冷温部が2度低下・本体ボタンでスマホなし操作も（ケータイWatch）",
+          "published": "2026-05-12",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "REON POCKET 6発売・市場推定価格"
+        },
+        {
+          "id": 3,
+          "url": "https://www.ubergizmo.com/2026/10/sony-spotlights-7-startups-at-ceatec-2026-from-ai-characters-to-microsurgery-robots/",
+          "title": "Sony Spotlights 7 Startups at CEATEC 2026（Ubergizmo）",
+          "published": "2026-10-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "REON POCKET PROが社内スタートアッププログラム発と紹介（補足）"
+        }
+      ],
+      "fact_vs_inference_note": "業績数値は社長インタビューに基づくメディア記事で、2025年度は見込値。A該当は『黒字化継続』を主根拠とした調査者判断"
+    },
+    {
+      "company_code": "6758",
+      "entity": "augment AI株式会社",
+      "parent": "ソニーグループ株式会社（6758）",
+      "entity_type": "スピンアウト",
+      "business_name": "スマートウォッチ「wena X」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026/03/20 GREEN FUNDINGでクラウドファンディング開始、製品は12月末から順次発送予定 [1]",
+      "target_customer_problem": "アナログ腕時計を使いながらスマート機能を使いたい人",
+      "offering_value": "腕時計のバンドに取り付けるスマートウォッチ。腕時計スタイルとスマートバンドスタイルをワンタッチで切替",
+      "revenue_model": "機器販売（CF価格 46,800〜64,800円）[1]",
+      "origin_assets": "ソニーでwena事業をリードしたチームが商標・特許を継承して独立 [1]",
+      "paid_evidence": "クラウドファンディング（予約購入）開始のみ。一般販売・出荷は未確認 [1]",
+      "scalability": "未確認",
+      "ingenuity": "2ウェイ構造（機能・製品改良）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026年はクラウドファンディング段階で正式な一般販売・出荷を確認できず保留。旧wenaはソニー製品で2026/02にサポート終了との報道（スニペットのみ、本文未読）",
+      "facts_confirmed": "2026/03/17発表、CF開始、12月末発送予定",
+      "todo": "一般販売開始・出荷実績",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://av.watch.impress.co.jp/docs/news/2094089.html",
+          "title": "ソニーから商標・特許を継承して独立。日本発・世界最小スマートウォッチ「wena X」（AV Watch）",
+          "published": "2026-03-17",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "CF開始・価格・発送予定・独立経緯"
+        }
+      ],
+      "fact_vs_inference_note": "なし"
+    },
+    {
+      "company_code": "6758",
+      "entity": "Qoly Corporation",
+      "parent": "ソニーグループ株式会社（6758）",
+      "entity_type": "スピンアウト",
+      "business_name": "マイクロサージャリー支援ロボット",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未提供（試作・医師との試験段階）",
+      "target_customer_problem": "微細血管・神経などのマイクロサージャリーを行う外科医",
+      "offering_value": "術者の手の動きを最大1/10に縮小する術者操作型ロボット",
+      "revenue_model": "未確認",
+      "origin_assets": "ソニー社内インキュベーションプログラムからのスピンオフ [1]",
+      "paid_evidence": "なし：ヒト臨床試験の規制承認未取得と記載 [1]",
+      "scalability": "未確認",
+      "ingenuity": "低遅延伝送と精密制御（開発段階）",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "試作・試験段階で有料提供前と本文で確認したため除外",
+      "facts_confirmed": "CEATEC 2026で展示、規制承認未取得",
+      "todo": "承認・上市後に再確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.ubergizmo.com/2026/10/sony-spotlights-7-startups-at-ceatec-2026-from-ai-characters-to-microsurgery-robots/",
+          "title": "Sony Spotlights 7 Startups at CEATEC 2026（Ubergizmo）",
+          "published": "2026-10-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "Qolyがソニー社内インキュベーション発、規制承認未取得"
+        }
+      ],
+      "fact_vs_inference_note": "なし"
+    }
+  ]
+}

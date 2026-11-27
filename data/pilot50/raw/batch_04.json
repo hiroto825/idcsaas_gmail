@@ -1,0 +1,423 @@
+{
+  "batch": "04",
+  "companies": [
+    {
+      "code": "2503",
+      "name": "キリンホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、社内ベンチャー/ヘルスサイエンス新サービス、エレキソルト2026/海外、ホームタップ会員数、法人向け新事業）；本文確認: MONOist 2026-09-16 Lumen記事、キリンHD 2025-09-09エレキソルトリリース、DXマガジン記事、PR TIMES 2026-10-26ホームタップ、グルメWatch 2026-01-16/2026-02-12、ホームタップ公式サイト。ニュースルーム一覧は動的ページで取得不可",
+      "remaining": "エレキソルトの2026年アジア販売開始の実施有無と2026年の販売実績、ホームタップの2026年時点会員数・事業損益、統合レポート2026の新規事業記載、キリンHD 2026年ニュースリリース一覧の網羅確認",
+      "official_site": "https://www.kirinholdings.com/"
+    },
+    {
+      "code": "2802",
+      "name": "味の素",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、アミノインデックス2026、A-STARTERS/INNOSEED、LaboMe 2026、site:prtimes.jp 味の素 2026、あえて、2026）；本文確認: PR TIMES 2026-05-11 AI献立プランナー、DXマガジン、エーザイPR 2026-06-08(INNOSEED)、味の素 新規事業開発プロジェクトページ、ASVレポート2026(006-013/020-031/074-081 PDF キーワード検索)、PR TIMES 2026-07-01/2026-07-30、Business Insider 2024-02-14、日本食糧新聞2026記事(会員限定で本文一部のみ)",
+      "remaining": "LaboMe・ReTabellの2026年状況と有料性、アミノインデックスの2026年実績、あえて、の2026年会員数・売上、AI献立プランナーの導入施設数、味の素ニュースリリース一覧2026の網羅確認、バイオスティミュラント＋土壌改質ソリューションの事業化状況",
+      "official_site": "https://www.ajinomoto.co.jp/company/jp/"
+    },
+    {
+      "code": "6301",
+      "name": "小松製作所(コマツ)",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（EARTHBRAIN スマコン2026実績、コマツ新規事業2026、スマコン累計導入現場2026、AHS累計1000台、Retrofit価格）；本文確認: コマツ newsroom 2026-07-08(シンガポール)、2024-03-14(AHS700台)、MONOist 2026-05-12(AHS1000台)、EARTHBRAIN 2023-08-23(3DMG Flex)・2024-03-26(名称変更)。WebSearch上限到達によりKomatsu Report 2026本文、EARTHBRAIN『工事書類AI』(2026-04)・自律施工(AIM社)は未確認",
+      "remaining": "スマコン3Dマシンガイダンスの価格/有料契約根拠、Komatsu Report 2026のソリューション事業数値、EARTHBRAIN工事書類AI(2026-04-01提供開始とされる)の料金・実績、AHSの事業単体売上",
+      "official_site": "https://www.komatsu.jp/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "2503",
+      "entity": "キリンホールディングス",
+      "parent": "キリンホールディングス(2503)",
+      "entity_type": "自社",
+      "business_name": "減塩サポート食器「エレキソルト」（スプーン・カップ）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2024-05-20 スプーン(初代)を公式オンラインストアで数量限定販売開始；2025-09-09 カップ新発売・スプーン改良版販売開始",
+      "target_customer_problem": "減塩が必要な生活者（高齢者・生活習慣病予防層など）が、減塩食をおいしく感じにくく減塩を続けにくい課題",
+      "offering_value": "食器から微弱電流(0.1〜0.5mA)を流し減塩食品の塩味を約1.5倍に感じさせる。3段階強度・食洗機対応",
+      "revenue_model": "機器の売り切り販売（カップ26,950円、スプーン24,750円 税込）。公式オンラインストア、2025年11月以降ハンズ・ビックカメラ等小売",
+      "origin_assets": "キリンの食・味覚研究と明治大学宮下研究室との共同研究による電流波形技術（特許第7704793号）、ヤーマンの通電技術を設計に採用",
+      "paid_evidence": "2025-09-09キリンHDリリースに価格・販売チャネル記載[1]。DXマガジン記事にも価格記載[2]",
+      "scalability": "共通製品を公式EC・量販店で販売。2026年アジア展開は『目指す』計画段階[1]で実施は未確認",
+      "ingenuity": "食品側の塩分を変えず食器側の電気刺激で塩味知覚を補う（推論：減塩食品メーカーとは異なる、食器による減塩支援）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "受注数（計画比）",
+        "evidence": "初代スプーン(ES-S001)は2024年5月の販売開始から約7カ月で予定台数の7倍を上回る注文数[1]。計画比であり実数・推移は未確認",
+        "period": "2024年5月〜2024年12月頃"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "減塩食品・調味料",
+        "difference": "食器の電気刺激で塩味を増強",
+        "effect": "塩味約1.5倍の知覚（研究結果）。継続利用など顧客効果の実績は未確認"
+      },
+      "reason": "有料販売は確認できたが、2026年の対象期間内に公開された本事業の一次情報（日付付き）を確認できず、2026年アジア販売開始の実施も未確認のため保留",
+      "facts_confirmed": "2024年5月販売開始、2025年9月カップ追加・価格26,950/24,750円、7カ月で予定台数7倍超の注文（2025年リリース記載）",
+      "todo": "2026年の販売状況・アジア販売開始の有無、販売台数推移の確認",
+      "current_status": "提供中（2025年9月時点。2026年時点は未確認）",
+      "service_url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0909_01.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.kirinholdings.com/jp/newsroom/release/2025/0909_01.html",
+          "title": "エレキソルト カップ新発売・スプーンリニューアル販売開始",
+          "published": "2025-09-09",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "価格、販売チャネル、7カ月で予定台数7倍の注文、2026年アジア展開目標"
+        },
+        {
+          "id": 2,
+          "url": "https://dxmagazine.jp/news/it-technology/2548ko20/",
+          "title": "なぜ想定7倍の売上？キリンのエレキソルトが2026年アジア展開へ",
+          "published": "不明（2025年9月頃の内容）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "価格・技術仕様の二次情報"
+        }
+      ],
+      "fact_vs_inference_note": "従来解決策との比較（食器による減塩支援）は推論。7倍は計画比で実数不明"
+    },
+    {
+      "company_code": "2503",
+      "entity": "キリンビール",
+      "parent": "キリンホールディングス(2503)",
+      "entity_type": "子会社",
+      "business_name": "会員制生ビールサービス「キリン ホームタップ」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2021-03 本格展開（PR TIMES 2026-10-26記載）",
+      "target_customer_problem": "自宅で工場出来たての本格的な生ビールを楽しみたい家庭のビール愛飲者",
+      "offering_value": "専用ビールサーバーと工場からのビールを月2回配送、会員限定の体験イベント（2026年8月遠野ホップ収穫・商品開発体験）",
+      "revenue_model": "月額会員制（月4Lコース/月8Lコース、送料・消耗品込み）[2]。具体的月額は本文で未確認",
+      "origin_assets": "ビール醸造・品質管理、ホップ産地(遠野)との63年の契約栽培関係",
+      "paid_evidence": "公式サイトに月額料金・コース記載（月4L/8L、送料・消耗品は月額に含む）[2]。日付不明ページ",
+      "scalability": "全国会員募集の共通サービス（先着順の会員枠）[2]",
+      "ingenuity": "缶・瓶の小売販売からサーバー付き定期配送の会員モデルへ（推論）。2026年は会員参加型商品開発へ拡張[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "会員数",
+        "evidence": "2026年時点の会員数・売上は本文で確認できず（2021年10万人は検索要約のみで本文未読）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（候補）",
+        "comparison": "量販店での缶ビール販売",
+        "difference": "サーバー貸与＋月額定期配送",
+        "effect": "顧客効果の定量根拠は未確認"
+      },
+      "reason": "有料の継続提供と2026年情報（2026-10-26リリース）は確認。ただし事業単体の成功実績(A)と独自性(B)の根拠を本文で確認できず保留",
+      "facts_confirmed": "2021年3月本格展開、月4L/8Lコース月2回配送、2026年8月会員20名の遠野体験イベント・11月GOOD HOPSで共同開発ビール数量限定発売",
+      "todo": "2026年時点会員数・継続率、月額料金、事業損益",
+      "current_status": "提供中",
+      "service_url": "https://hometap.kirin.co.jp/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000192185.html",
+          "title": "「キリン ホームタップ」会員が“飲み手”から“つくり手”へ",
+          "published": "2026-10-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2021年3月本格展開、2026年8月会員イベント、サービス概要"
+        },
+        {
+          "id": 2,
+          "url": "https://hometap.kirin.co.jp/",
+          "title": "キリン ホームタップ ブランドサイト",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "月4L/8Lコース、送料・消耗品込みの月額制"
+        }
+      ],
+      "fact_vs_inference_note": "従来比の工夫は推論"
+    },
+    {
+      "company_code": "2503",
+      "entity": "キリンホールディングス（ヘルスサイエンス経営企画部 新事業開拓室）",
+      "parent": "キリンホールディングス(2503)",
+      "entity_type": "自社",
+      "business_name": "呼気代謝測定デバイス「Lumen」の日本展開",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-09-30 Makuakeで先行販売開始（〜2026-11-13）。一般販売は早ければ2027年内",
+      "target_customer_problem": "健康行動の手応えを感じられず続かない生活者",
+      "offering_value": "約30秒の呼気測定で糖質/脂質燃焼状態を5段階表示し食事・運動を提案",
+      "revenue_model": "先行販売: 本体＋1年アプリ利用料 34,800〜49,800円（税込）。一般販売想定: 本体45,800円＋月額1,180円",
+      "origin_assets": "CVC（KIRIN VENTURES）の出資先Meta Flow社製品。キリンは国内独占販売権を取得",
+      "paid_evidence": "Makuake先行販売の価格[1]",
+      "scalability": "一般販売は2027年以降の予定[1]",
+      "ingenuity": "CVC投資先との協業から事業化した初の事例[1]",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "発売1年で5000台の販売目標のみ（計画）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "デバイス・アルゴリズムは出資先Meta Flow社の開発で、キリンは国内独占販売権による販売（単なる再販／出資先事業）に該当し、一般販売前のクラウドファンディング先行販売段階のため除外",
+      "facts_confirmed": "2026-09-15発表、Makuake先行販売、1年5000台目標、CVC発事業化第1号",
+      "todo": "",
+      "current_status": "提供中（先行販売）",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2609/16/news041.html",
+          "title": "息を吹いて“代謝の状態”を計測、キリンのヘルスケア端末「Lumen」とは",
+          "published": "2026-09-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開発元・独占販売権・価格・販売目標"
+        }
+      ],
+      "fact_vs_inference_note": "除外理由の『再販』判断は記事記載の開発元・独占販売権に基づく評価"
+    },
+    {
+      "company_code": "2802",
+      "entity": "味の素（カイテクノロジーと協働開発）",
+      "parent": "味の素(2802)",
+      "entity_type": "自社",
+      "business_name": "給食向けAI献立自動生成SaaS「AI献立プランナー powered by Ajinomoto Co.」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-05-11 商用版販売開始（β版実証は2025年7月〜、給食事業会社5社）",
+      "target_customer_problem": "人手不足の給食業界（高齢者施設・幼稚園・保育所）で、手作業中心の献立作成が管理栄養士の大きな業務負荷になっている",
+      "offering_value": "施設ごとのルールに合う献立を1日1〜3食・最大数カ月分自動生成。栄養素・原価の平準化を支援",
+      "revenue_model": "SaaS月額: 1施設あたり5,467円（税込、参考売価）。別途Mr.献ダテマンWeb利用料・初期導入サポート費用",
+      "origin_assets": "味の素独自のアルゴリズム（献立生成）、食と栄養の知見（推論）、カイテクノロジーの給食管理ソフト顧客基盤",
+      "paid_evidence": "2026-05-11リリースに販売価額・販売開始時期を明記[1][2]",
+      "scalability": "Mr.献ダテマンWebの連動機能として提供。まず実証参加5社へ導入し順次他の給食事業会社へ拡大予定、海外展開も検証中[1]（拡大は計画）",
+      "ingenuity": "手作業の献立作成をAI自動生成に置換、既存給食管理ソフトの連動機能として販売し導入障壁を下げる（推論）。実証で一部約70%業務負荷削減見込み[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "導入施設数・売上は未公表（未確認）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "取引・提供構造の変更（候補）",
+        "comparison": "手作業による献立作成",
+        "difference": "既存給食管理ソフトの連動SaaSとして献立を自動生成",
+        "effect": "一部で約70%の業務負荷削減『見込み』（実証段階の報告）"
+      },
+      "reason": "有料販売開始(2026-05)と共通の提供方法は確認。ただし成功実績は未公表、独自性は『AI導入』を超える根拠（味の素資産の転用内容等）が本文で不十分なため保留",
+      "facts_confirmed": "2026-05-11販売開始、月額5,467円/施設、対象: 高齢者施設・幼稚園・保育所、常食のみ",
+      "todo": "導入施設数推移、味の素のレシピ/栄養データ資産の活用内容",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000267.000059753.html",
+          "title": "味の素㈱、㈱カイテクノロジーとの実証実験を経て「AI献立プランナー」商用版の販売を開始",
+          "published": "2026-05-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "販売開始日、価格、対象施設、展開計画、約70%負荷削減見込み"
+        },
+        {
+          "id": 2,
+          "url": "https://dxmagazine.jp/news/2617uk32/",
+          "title": "今日の献立をAIが作る時代へ？ 味の素が給食向けAIサービス開始",
+          "published": "不明（2026年5月以降の内容）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "同内容の二次情報"
+        }
+      ],
+      "fact_vs_inference_note": "導入障壁低減・資産転用は推論"
+    },
+    {
+      "company_code": "2802",
+      "entity": "味の素（イングリウッドと協業）",
+      "parent": "味の素(2802)",
+      "entity_type": "自社",
+      "business_name": "栄養バランス冷凍弁当サブスクリプション「あえて、」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2024年1月末（Business Insider 2024-02-14）",
+      "target_customer_problem": "忙しく栄養バランスのよい食事を摂りにくい生活者（2026年は救急医療従事者への活用も）",
+      "offering_value": "主菜・副菜の一食完結型冷凍弁当（約500kcal、食物繊維・食塩・野菜を1日目安の1/3目標）、レンジ約6分",
+      "revenue_model": "オンライン申込のサブスクリプション（定期配送）。料金体系の詳細は本文で未確認",
+      "origin_assets": "味の素の栄養設計・調理技術、冷凍食品ノウハウ（推論）、イングリウッドのD2Cマーケティング",
+      "paid_evidence": "2024年記事でサブスク形式の発売を確認[2]（2025年以前の補足資料）",
+      "scalability": "オンラインD2Cで全国向け（推論）",
+      "ingenuity": "未確認（競合の冷凍弁当サブスクに対し『ご飯付き』で対抗と報道[2]）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "10年程度で年間100億円規模の売上を目指す（目標のみ）[2]",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026年情報（2026-07-30リリース）はあるが実証調査の内容で、事業単体の実績・独自性の根拠を確認できないため保留。競合多数の冷凍弁当サブスク参入で基本条件5も不明確",
+      "facts_confirmed": "2024年1月末サブスク開始、イングリウッドと資本業務提携、2026年6〜9月川崎医大附属病院で実証調査",
+      "todo": "2026年時点の会員数・売上、料金",
+      "current_status": "提供中（2026年7月時点で製品言及あり）",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000275.000059753.html",
+          "title": "味の素㈱、救急医療従事者の「食の課題」解決の支援を実施",
+          "published": "2026-07-30",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "製品仕様、2026年の実証調査"
+        },
+        {
+          "id": 2,
+          "url": "https://www.businessinsider.jp/article/282460/",
+          "title": "競合続々の冷凍弁当に味の素が参入",
+          "published": "2024-02-14",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2024年1月末サブスク発売、イングリウッド提携、100億円目標"
+        }
+      ],
+      "fact_vs_inference_note": "資産転用は推論"
+    },
+    {
+      "company_code": "6301",
+      "entity": "EARTHBRAIN（コマツ子会社）／コマツ",
+      "parent": "小松製作所(6301)",
+      "entity_type": "子会社",
+      "business_name": "後付け3Dマシンガイダンス「Smart Construction 3D Machine Guidance（旧Retrofit）」「同 Flex」",
+      "verdict": "保留",
+      "region": "日本・海外（シンガポール等）",
+      "launch_date": "Retrofit: 未確認（2024-04-01に名称変更）；Flex: 2023-08-23発表",
+      "target_customer_problem": "ICT施工に高価なICT建機が必要で、従来型建機を持つ施工会社がICT施工・3D設計データ共有を行いにくい",
+      "offering_value": "メーカー・機種を問わず従来型建機に後付けで3Dマシンガイダンス・走行履歴記録を実現、SC Dashboardで進捗可視化",
+      "revenue_model": "キット販売・サービス提供（EARTHBRAIN正規販売代理店経由。価格は本文で未確認）",
+      "origin_assets": "コマツのICT建機・スマートコンストラクションの技術・データ基盤（推論）、建機販売網",
+      "paid_evidence": "未確認（『安価かつ手軽に』の記載[2]、代理店販売の記載は検索要約のみ）",
+      "scalability": "メーカー・機種不問の共通キット[3]、2026年シンガポール・チャンギ空港T5で本格展開[1]",
+      "ingenuity": "高価なICT建機を買わず既存機への後付けでICT施工を可能に[2][3]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "台数",
+        "evidence": "世界で3Dマシンガイダンス9,000台超、iMC建機22,000台超を納入（2026-07-08時点、コマツ発表）[1]。比較時点・有料内訳不明",
+        "period": "〜2026年7月"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（費用・設備）",
+        "comparison": "高価なICT対応建機の購入",
+        "difference": "従来型建機に後付け（メーカー・機種不問）で同等の3D設計データ活用",
+        "effect": "より多くの車両で3D設計データ活用・生産性向上（定量効果は未確認）"
+      },
+      "reason": "2026年情報と独自性の候補は確認したが、有料提供の根拠（価格・販売開始）を本文で確認できず保留",
+      "facts_confirmed": "2024-04-01名称変更、Flexは機種不問の後付けキット、2026年シンガポールで本格展開、3DMG累計9,000台超",
+      "todo": "価格・販売開始リリース、Retrofit提供開始日、顧客効果の定量値",
+      "current_status": "提供中",
+      "service_url": "https://jp.smartconstruction.com/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.komatsu.jp/en/newsroom/2026/20260708",
+          "title": "Komatsu introduces Smart Construction to Singapore (Changi T5)",
+          "published": "2026-07-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "シンガポール展開、3DMG 9,000台超・iMC 22,000台超"
+        },
+        {
+          "id": 2,
+          "url": "https://jp.smartconstruction.com/news/new-info-logochange",
+          "title": "「Smart Construction Retrofit」のサービス名称を変更",
+          "published": "2024-03-26",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "従来型建機に後付けで安価にICT機能"
+        },
+        {
+          "id": 3,
+          "url": "https://jp.smartconstruction.com/en/news/new-release-3dmgflex",
+          "title": "Launch of Smart Construction 3D Machine Guidance Flex",
+          "published": "2023-08-23",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "機種不問の後付けキット、高価なICT建機との比較"
+        }
+      ],
+      "fact_vs_inference_note": "資産転用は推論。シンガポールの日付はURLから（本文に日付表記なし）"
+    },
+    {
+      "company_code": "6301",
+      "entity": "コマツ",
+      "parent": "小松製作所(6301)",
+      "entity_type": "自社",
+      "business_name": "鉱山用無人ダンプトラック運行システム「AHS（FrontRunner）」",
+      "verdict": "保留",
+      "region": "世界6カ国（豪州・チリ・米国等）",
+      "launch_date": "2008-01 世界初の商用導入",
+      "target_customer_problem": "鉱山の運搬作業における安全性確保・運搬コスト・人手",
+      "offering_value": "超大型ダンプトラックの無人運行（24時間365日）",
+      "revenue_model": "AHS装備トラック・システムの販売（料金体系の詳細は未確認）",
+      "origin_assets": "コマツの超大型ダンプトラック・鉱山機械事業と自動化技術",
+      "paid_evidence": "商用導入（commercial deployments）700台超（2024年2月）[2]、累計導入1000台（2026年4月）[1]。個別価格は未確認",
+      "scalability": "世界6カ国の鉱山で稼働[1]、2024年2月時点23鉱山・5カ国[2]",
+      "ingenuity": "有人運転比で積込/運搬コスト15%以上削減、タイヤ寿命40%向上（コマツ説明）[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入台数推移",
+        "evidence": "商用導入台数 700台超(2024年2月)[2]→累計1000台(2026年4月)[1]。導入台数のため参考実績扱い。事業単体売上は未確認",
+        "period": "2024年2月〜2026年4月"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "有人ダンプトラック",
+        "difference": "無人運行",
+        "effect": "コスト15%以上削減、タイヤ寿命40%向上"
+      },
+      "reason": "2026年情報・商用導入・顧客効果は確認。成功実績は導入台数のみ（参考実績）で、B区分（資産転用・障壁解消・収益モデル・取引構造）に当たる根拠が不明確、かつ既存鉱山機械事業の製品高度化の色彩が強く新規事業性も要検討のため保留",
+      "facts_confirmed": "2008年商用導入、2024年2月700台超、2026年4月22日累計1000台、運搬量115億トン超",
+      "todo": "AHS事業単体の売上・損益、課金形態（ライセンス/サービス料）",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2605/12/news016.html",
+          "title": "コマツの超大型自動運転ダンプトラックの導入台数が世界で初めて1000台に到達",
+          "published": "2026-05-12",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2026-04-22累計1000台、6カ国、効果"
+        },
+        {
+          "id": 2,
+          "url": "https://www.komatsu.jp/en/newsroom/2024/20240314",
+          "title": "700+ Autonomous trucks operating worldwide with Komatsu FrontRunner system",
+          "published": "2024-03-14",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2024年2月700台超、2008年1月初商用導入、23鉱山5カ国"
+        }
+      ],
+      "fact_vs_inference_note": "新規事業性の評価は推論"
+    }
+  ]
+}
