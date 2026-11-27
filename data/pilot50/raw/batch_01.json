@@ -6,7 +6,7 @@
       "name": "NTT（日本電信電話）",
       "status": "一部調査",
       "checked_scope": "WebSearch（NTT 新規事業 2026／docomo STARTUP／tsuzumi受注）; NTTドコモ docomo STARTUP紹介ページ（スピンアウト・スピンオフ一覧）本文; ドコモ報道発表 2026/05/12（HUD SONiC）・2026/07/15（ROBOTS）・2026/09/01（RebateX）・2024/07/01（ReCute）本文; ReCute PR TIMES 2026/05/11・06/08・08/18 本文。tsuzumiは検索スニペットで2025年度の生成AI関連受注（tsuzumi単体でない集計）のみ確認し候補化せず。teketは2026年11月に不正アクセスでサービス全面停止との報道スニペットのみ（本文未読、候補化せず）",
-      "remaining": "NTT東西・NTTドコモビジネス・NTTデータ等の社内起業／技術事業化（例: tsuzumi単体の売上・契約数、Comunii・もじソナ等ほかのdocomo STARTUP出身事業の有料実績）、NTT 2026年決算説明資料での新規事業言及は未確認",
+      "remaining": "NTT東西・NTTドコモビジネス・NTTデータ等の社内起業／技術事業化（例: tsuzumi単体の売上・契約数、Comunii・もじソナ等ほかのdocomo STARTUP出身事業の有料実績）、NTT 2026年決算説明資料での新規事業言及は未確認。※WebSearchの共有上限（1ターン200回）に達したため、追加候補の探索を途中で打ち切った",
       "official_site": "https://group.ntt/jp/"
     },
     {
@@ -14,7 +14,7 @@
       "name": "KDDI",
       "status": "一部調査",
       "checked_scope": "WebSearch（KDDI 新規事業 2026／社員発 事業化／KDDIスマートドローン）; BUSINESS NETWORK 2026/11/04・マイナビTECH+ 2026/09/29・2026/11/10 記事本文; LogisticsToday 2025/05/29 記事本文",
-      "remaining": "KDDIスマートドローンの料金表・有料契約数・事業単体業績; KDDI社内の新規事業制度（旧KDDI∞Labo/社内公募）出身事業; 2026-2028中計の新規事業個別KPI は未確認",
+      "remaining": "KDDIスマートドローンの料金表・有料契約数・事業単体業績; KDDI社内の新規事業制度（旧KDDI∞Labo/社内公募）出身事業; 2026-2028中計の新規事業個別KPI は未確認。※WebSearchの共有上限（1ターン200回）に達したため、追加候補の探索を途中で打ち切った",
       "official_site": "https://www.kddi.com/"
     },
     {
@@ -22,7 +22,7 @@
       "name": "ソフトバンク",
       "status": "一部調査",
       "checked_scope": "WebSearch（社内起業 SBイノベンチャー 2026／AGENTIC STAR 料金／HELPO）; ソフトバンクニュース 2026/03/27・2026/04/27 本文; ソフトバンク プレスリリース 2025/12/11・法人ニュース 2026/10/26（AGENTIC STAR 3.0）本文; ヘルスケアテクノロジーズ ニュース一覧・2026/05/26リリース本文; ソフトバンク サステナビリティ（健康・医療）ページ本文",
-      "remaining": "AGENTIC STARの料金表・有料契約社数; HELPOの有料契約数・事業単体業績; SBイノベンチャー出身事業の2026年情報（検索で個別事業を特定できず）は未確認",
+      "remaining": "AGENTIC STARの料金表・有料契約社数; HELPOの有料契約数・事業単体業績; SBイノベンチャー出身事業の2026年情報（検索で個別事業を特定できず）は未確認。※WebSearchの共有上限（1ターン200回）に達したため、追加候補の探索を途中で打ち切った",
       "official_site": "https://www.softbank.jp/"
     },
     {
@@ -30,7 +30,7 @@
       "name": "パナソニック ホールディングス",
       "status": "一部調査",
       "checked_scope": "WebSearch（新規事業 2026／Game Changer Catapult／社内起業 スピンアウト／サブスク／EV充電／純水素型燃料電池）; Panasonic Newsroom 2026/03/16（Resi-Charge）・2026/11/06（foodable）本文。Game Changer Catapultは2016年発表記事（更新日表示のみ2026）で2026年の事業化事例を見つけられず。純水素型燃料電池RE100ソリューションは2021-2023年資料のスニペットのみで2026年情報を確認できず候補化せず",
-      "remaining": "統合報告書2026・決算説明資料の新規事業言及、事業開発本部（2026/10改称）関連の事業化事例、Resi-Charge／foodableの契約数・売上は未確認",
+      "remaining": "統合報告書2026・決算説明資料の新規事業言及、事業開発本部（2026/10改称）関連の事業化事例、Resi-Charge／foodableの契約数・売上は未確認。※WebSearchの共有上限（1ターン200回）に達したため、追加候補の探索を途中で打ち切った",
       "official_site": "https://holdings.panasonic/jp/"
     },
     {
@@ -38,7 +38,7 @@
       "name": "ソニーグループ",
       "status": "一部調査",
       "checked_scope": "WebSearch（新規事業 2026／SSAP／REON POCKET／wena X）; Forbes JAPAN 2026/06/22（STTI）p1-4 本文; ケータイWatch 2026/05/12（REON POCKET 6）本文; AV Watch 2026/03/17（wena X）本文; Ubergizmo 2026/10/15（CEATEC 2026 ソニー出展）本文",
-      "remaining": "ソニー公式のREON POCKET/STTI 2026年発表本文、REON BIZの有料契約数、Sony Acceleration Platform（外部向け新規事業支援）の有料実績、ソニー発スタートアップ（Qoly等）の今後は未確認",
+      "remaining": "ソニー公式のREON POCKET/STTI 2026年発表本文、REON BIZの有料契約数、Sony Acceleration Platform（外部向け新規事業支援）の有料実績、ソニー発スタートアップ（Qoly等）の今後は未確認。※WebSearchの共有上限（1ターン200回）に達したため、追加候補の探索を途中で打ち切った",
       "official_site": "https://www.sony.com/ja/"
     }
   ],
