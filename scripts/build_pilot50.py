@@ -205,6 +205,21 @@ pre["A1"] = "前提（この調査の目的・範囲・判定基準・シート�
 pre["A1"].font = Font(bold=True, size=14)
 wb.active = 0
 
+# ⑦ final format (IDC master import layout)
+FINAL_COLS = ["master_id","organization_name","url","location","summary","funding_date","funding_round","funding_amount","investors","business_model","industry","trend","service_model","target1_gender","target1_age","target2_gender","target2_age","target1_industry","target1_department","target2_industry","target2_department","skills","assets","description","customer","problem","value","features","uniqueness"]
+fin = json.load(open(os.path.join(BASE, "final_format.json"), encoding="utf-8"))
+ws7 = wb.create_sheet("⑦最終整形")
+ws7.append(FINAL_COLS)
+for r in fin:
+    ws7.append([r.get(c, "") for c in FINAL_COLS])
+for cell in ws7[1]:
+    cell.font = Font(bold=True); cell.fill = HDR
+for row in ws7.iter_rows(min_row=2):
+    for cell in row: cell.alignment = Alignment(wrap_text=True, vertical="top")
+for i, c in enumerate(FINAL_COLS, 1):
+    ws7.column_dimensions[get_column_letter(i)].width = 60 if c in ("summary","assets","customer","problem","value","features","uniqueness") else 16
+ws7.freeze_panes = "C2"
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 wb.save(OUT)
 print(OUT, "cases", len(cases), "acc", len(acc), "hold", len(hold), "excl", len(excl), "A/B/AB", a_only, b_only, ab)
