@@ -24,6 +24,22 @@
       "checked_scope": "WebSearch（新規事業2026サービス提供開始、社内起業・子会社新サービス、ALTERNA実績、Moon Creative Lab 2026、子会社SaaS 2026、AIDeeD）、三井物産2026年リリース本文（Oncoshot 9/11、e-メタノール 8/20）、トピックス本文（個人向けデジタル社債 2026-11-19、AIDeeD 2025-12-17）、MDMのPR TIMES 2026年リリース本文2件、VOIX money 2026-04-21/2026-09-30記事本文、CoinPost 2025-12-04記事本文",
       "remaining": "MDM公式リリース原文（500億円・1,000億円突破）、MDMの収益（手数料）・損益、AIDeeDの2026年本格提供の有無と料金、Moon Creative Lab発スタートアップ、MBKデジタル等子会社の2026年新サービス、三井物産リリース一覧2026年の網羅確認",
       "official_site": "https://www.mitsui.com/jp/ja/"
+    },
+    {
+      "code": "3382",
+      "name": "セブン＆アイ・ホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026サービス開始）、セブン‐イレブン・ジャパン ニュースリリース2026年一覧（1〜11月タイトル全件）と本文3件（アドコネクト設立 6/11、配送トラック広告実証 2/27、ソフトバンク等との戦略的パートナーシップ 7/31）、セブン＆アイ関連会社ページ（2026-09-01更新、セブン銀行＝持分法適用関連会社）、セブン銀行ニュース一覧API（2025/11〜2026/11、200件）、セブン銀行2027年3月期第2四半期決算説明資料（2026-11-06）、横浜銀行向けATM窓口リリース（2026-04-06）、その他の関係会社の異動（2025-12-26）",
+      "remaining": "WebSearch上限到達のため追加検索不可。7NOW（モバイルオーダー・医薬品販売等）は既存サービスの機能追加と見られるがリリース本文未読。ヨーク・ホールディングス、セブン・ネットショッピング等の新規事業、セブン銀行＋Connectの料金・事業収益、セブン銀行をグループ範囲に含めるかの判断",
+      "official_site": "https://www.7andi.com/"
+    },
+    {
+      "code": "8267",
+      "name": "イオン",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026サービス提供開始有料）、イオン公式ニュースリリース一覧（ページ1〜30、約290件のタイトルを機械抽出し事業・サービス関連を確認）、本文：からサポ（PR TIMES 2026-07-15、DXマガジン、ペイメントナビ 2026-07-16）、イオンモバイル公式アプリ（DXマガジン）、イオンCREソリューションズ（2026-11-26リリースPDF）",
+      "remaining": "WebSearch上限到達のため追加検索不可。グループ企業ニュース（JS描画で取得不可）、イオンフィナンシャルサービス・イオンディライト・Green Beans・イオンネクスト等子会社の2026年新サービス、イオントップバリュとベジテックの合弁（タイトルのみ確認）",
+      "official_site": "https://www.aeon.info/"
     }
   ],
   "cases": [
@@ -547,6 +563,371 @@
           "in_period_2026": true,
           "body_read": true,
           "supports": "契約内容・目的"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "3382",
+      "entity": "株式会社セブン銀行",
+      "parent": "セブン＆アイ・ホールディングス 3382（持分法適用関連会社。2026-09-01時点のセブン＆アイ関連会社ページ）／伊藤忠商事 8001が2025-12-26より『その他の関係会社』（議決権20%超）",
+      "entity_type": "自社",
+      "business_name": "＋Connect（プラスコネクト）：セブン銀行ATMを活用した手続き・認証サービス（ATM窓口、ATMお知らせ、ATM口座振替登録、FACE CASH、コンビニ証明書受取等）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（＋Connect自体の開始時期は本文未確認）。2026年の個別導入例：横浜銀行ATM窓口 2026-04-06開始等",
+      "target_customer_problem": "金融機関・事業会社・自治体・大学：対面・郵送で行っていた本人確認や各種手続きの窓口負荷",
+      "offering_value": "全国約28,000台のセブン銀行ATMで、各種手続きを原則24時間365日実施できるチャネルを提供（例：外国籍顧客の在留期限更新確認）",
+      "revenue_model": "導入企業向けB2Bサービス（料金体系は未確認）",
+      "origin_assets": "コンビニ設置のATMネットワーク（現金入出金インフラ）を手続き・認証窓口に転用",
+      "paid_evidence": "『約30社でご活用』[1]、サービス導入数70（2026年9月末、前年比約2倍）[2]。料金・有料契約である旨の明記は本文で未確認",
+      "scalability": "共通のATM画面フローで多数の金融機関・事業会社・自治体に横展開（全国27、関東15等の地域分布）[2]。2026年に横浜銀行・商工中金・北國銀行等へ提供開始（ニュース一覧）",
+      "ingenuity": "従来窓口・郵送で行っていた手続きをATMに移し、利用者は24時間近隣ATMで手続き、導入企業は窓口負荷を軽減[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入数拡大",
+        "evidence": "＋Connectサービス導入数70（2026年9月末時点、ATM受取/集金を除く、複数サービス導入先は複数カウント、前年比約2倍）[2]。有料内訳・収益は未確認のため参考実績",
+        "period": "2025年9月末→2026年9月末"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "自社資産の転用",
+        "comparison": "金融機関の営業店窓口・郵送による手続き",
+        "difference": "既存ATM網を本人確認・各種手続きのチャネルとして他社に提供",
+        "effect": "利用者は原則24時間365日・全国約28,000台で手続き可能、導入企業は窓口負荷軽減[1]"
+      },
+      "reason": "事業内容とB（ATM網の転用）は一次情報で確認できたが、(1)セブン銀行はセブン＆アイの持分法適用関連会社で『親会社＋子会社＋スピンアウト』のグループ範囲に入るか要判断（伊藤忠の関係会社でもある）、(2)有料提供の根拠（料金・有料契約）が本文で未確認のため保留",
+      "facts_confirmed": "上記",
+      "todo": "グループ範囲の判断、＋Connectの料金体系・収益、開始時期",
+      "current_status": "提供中",
+      "service_url": "https://www.sevenbank.co.jp/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://contents.xj-storage.jp/xcontents/AS96633/aa83f293/7c12/4ce0/bdc7/d4c659d49b83/20260403092040238s.pdf",
+          "title": "横浜銀行へ＋Connect（プラスコネクト）の「ＡＴＭ窓口」サービスを提供開始",
+          "published": "2026-04-06",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、約30社活用、約28,000台、窓口負荷軽減"
+        },
+        {
+          "id": 2,
+          "url": "https://contents.xj-storage.jp/xcontents/AS96633/a3305f13/47fb/4968/95dc/18048c2e611b/140120261106566989.pdf",
+          "title": "セブン銀行 2027年3月期 第2四半期（中間期）決算説明資料",
+          "published": "2026-11-06",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "＋Connect導入数70（前年比約2倍）、地域分布"
+        },
+        {
+          "id": 3,
+          "url": "https://www.7andi.com/group/affiliated_companies.html",
+          "title": "関連会社（セブン＆アイ・ホールディングス）",
+          "published": "2026-09-01（ページ更新日メタ情報）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "セブン銀行がセブン＆アイの持分法適用関連会社であること"
+        },
+        {
+          "id": 4,
+          "url": "https://contents.xj-storage.jp/xcontents/AS96633/01f096bb/460b/4c45/81af/82b0dc8341dc/140120251226527469.pdf",
+          "title": "その他の関係会社の異動に関するお知らせ（セブン銀行）",
+          "published": "2025-12-26",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "伊藤忠商事がその他の関係会社に該当（議決権20%超）"
+        }
+      ],
+      "fact_vs_inference_note": "B判定は一次情報の比較（窓口・郵送→ATM）に基づく。グループ範囲は調査者判断に委ねる"
+    },
+    {
+      "company_code": "3382",
+      "entity": "株式会社セブン‐イレブン・ジャパン（電通・サイバーエージェントと合弁）",
+      "parent": "セブン＆アイ・ホールディングス 3382",
+      "entity_type": "子会社",
+      "business_name": "セブン‐イレブン・アドコネクト（リテールメディア合弁会社）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-09-01事業開始予定（2026-06-11発表）",
+      "target_customer_problem": "広告主：認知から購買・リピートまでの効果可視化",
+      "offering_value": "店舗サイネージ・アプリでの広告配信、POS・アプリ購買データ活用",
+      "revenue_model": "広告収入（詳細未確認）",
+      "origin_assets": "約22,000店舗、アプリ会員約2,800万人",
+      "paid_evidence": "未確認",
+      "scalability": "小売業界全体への提供も視野（計画）",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "確認できたのは合弁会社設立合意（会社設立）のみで、事業開始後の有料提供・実績の一次情報がないため除外（事業開始後に再確認可）",
+      "facts_confirmed": "2026-06-11、3社共同出資の合弁会社設立合意、2026年9月1日事業開始予定",
+      "todo": "事業開始後の広告メニュー・料金・実績",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.sej.co.jp/company/news_release/news/2026/202606111100.html",
+          "title": "『セブン‐イレブン・アドコネクト』設立を合意",
+          "published": "2026-06-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "合弁設立・事業内容・事業開始予定日"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "3382",
+      "entity": "株式会社セブン‐イレブン・ジャパン",
+      "parent": "セブン＆アイ・ホールディングス 3382",
+      "entity_type": "子会社",
+      "business_name": "配送トラックのラッピング広告媒体化",
+      "verdict": "除外",
+      "region": "日本（東京都内）",
+      "launch_date": "2026-02-27実証開始",
+      "target_customer_problem": "広告主：移動型広告媒体",
+      "offering_value": "店舗配送トラック車体側面を広告面として活用、Essenの技術で効果可視化",
+      "revenue_model": "未確認",
+      "origin_assets": "既存配送網",
+      "paid_evidence": "なし（実証実験）",
+      "scalability": "未確認",
+      "ingenuity": "既存配送網の広告媒体化（検証中）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "実証段階のため除外",
+      "facts_confirmed": "2026-02-27より東京都内で実証開始",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.sej.co.jp/company/news_release/news/2026/202602271300.html",
+          "title": "セブン‐イレブンの配送トラックを活用した広告掲載 2月27日（金）より実証実験を開始",
+          "published": "2026-02-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "実証であること"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "3382",
+      "entity": "セブン＆アイ・ホールディングス／セブン‐イレブン・ジャパン",
+      "parent": "セブン＆アイ・ホールディングス 3382",
+      "entity_type": "自社",
+      "business_name": "ソフトバンク・PayPay・LINEヤフー・三井住友カードとの戦略的パートナーシップ（次世代顧客体験）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未確認（2026-07-31合意）",
+      "target_customer_problem": "店舗顧客の利便性向上",
+      "offering_value": "ID・ポイント連携、大規模販促等（計画）",
+      "revenue_model": "未確認",
+      "origin_assets": "店舗網・顧客接点",
+      "paid_evidence": "なし",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "資本業務提携・戦略合意で具体的な有料新サービスではない（提携・計画段階）ため除外",
+      "facts_confirmed": "2026-07-31、総額3,000億円の資本提携と戦略的パートナーシップ合意",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260731_02/",
+          "title": "セブン-イレブンのリアル店舗とデジタルを融合させ、次世代のお客様体験および次世代生活インフラの共創へ",
+          "published": "2026-07-31",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提携内容"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8267",
+      "entity": "イオン株式会社／イオンヘルステック株式会社（イオンとWellmiraの合弁）",
+      "parent": "イオン 8267",
+      "entity_type": "子会社",
+      "business_name": "からサポ（iAEON内の健康サービス）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-07-16",
+      "target_customer_problem": "健康管理を続けにくい生活者",
+      "offering_value": "食事記録・健康アドバイス・350超のレシピ・店舗チェックイン等",
+      "revenue_model": "利用者無料",
+      "origin_assets": "iAEON会員約2,300万人、グループ約4,000店舗",
+      "paid_evidence": "利用者は無料と明記[1][2]。有料収益源は未確認",
+      "scalability": "ウエルシアグループアプリへ2026年秋展開予定[1]",
+      "ingenuity": "店舗と自宅の健康行動の連動（構想）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "無料提供で有料提供（基本条件3）を満たさないため除外。既存アプリへの機能追加の側面も強い",
+      "facts_confirmed": "2026-07-16からiAEON内で無料提供開始",
+      "todo": "将来の有料化・データ活用収益の有無",
+      "current_status": "提供中",
+      "service_url": "https://prtimes.jp/main/html/rd/p/000005979.000007505.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000005979.000007505.html",
+          "title": "イオンの健康サービス「からサポ」を７月１６日より開始",
+          "published": "2026-07-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始日・無料・運営会社"
+        },
+        {
+          "id": 2,
+          "url": "https://dxmagazine.jp/news/2629uk20re-01/",
+          "title": "イオン利用者必見！iAEONで無料の健康管理サービスがスタート",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "料金無料、イオンとWellmiraの合弁"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8267",
+      "entity": "イオンリテール株式会社",
+      "parent": "イオン 8267",
+      "entity_type": "子会社",
+      "business_name": "イオンモバイル公式アプリ",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-03-26",
+      "target_customer_problem": "格安SIM契約者の手続き・管理",
+      "offering_value": "申込とマイページ一体化、回線別表示等",
+      "revenue_model": "既存通信サービス料金",
+      "origin_assets": "イオンモバイル事業",
+      "paid_evidence": "既存サービス",
+      "scalability": "",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "既存サービスの単なるアプリ化・機能追加のため除外",
+      "facts_confirmed": "2026-03-26にイオンモバイル公式アプリ提供開始",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://dxmagazine.jp/news/2610uk38/",
+          "title": "イオンモバイル、手続き完全アプリ化 “店舗に行かない時代”へ!?",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "アプリ提供開始日（2026-03-26）と機能"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8267",
+      "entity": "イオンＣＲＥソリューションズ株式会社",
+      "parent": "イオン 8267",
+      "entity_type": "子会社",
+      "business_name": "ショッピングセンター再生事業",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2025-12-01会社設立",
+      "target_customer_problem": "グループ保有の老朽GMS・SCのアセット価値低下",
+      "offering_value": "商圏分析・テナント構成見直し・改装・運営管理を一貫して担う再生",
+      "revenue_model": "未確認",
+      "origin_assets": "グループ保有施設、ディベロッパー機能",
+      "paid_evidence": "未確認",
+      "scalability": "12拠点で推進、2027年度に対象拡大を目指す",
+      "ingenuity": "例：イオン三ツ境で飲食テナント面積を約10倍（約450坪）に拡大",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "対象はグループ内SCの再生で、外部顧客への有料商品・サービスではない（グループ内業務）ため除外",
+      "facts_confirmed": "2026-11-26リリース。グループ内のSC再生を12拠点で推進",
+      "todo": "グループ外物件への受託有無",
+      "current_status": "提供中",
+      "service_url": "https://www.aeon.info/news/release_116147/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.aeon.info/wp-content/uploads/news/pdf/2026/11/261126R_1_1.pdf",
+          "title": "イオンＣＲＥソリューションズ、再生事業を本格化",
+          "published": "2026-11-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "グループ内SC再生、12拠点、再生モデル"
         }
       ],
       "fact_vs_inference_note": ""

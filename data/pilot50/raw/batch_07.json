@@ -16,6 +16,30 @@
       "checked_scope": "WebSearch（新規事業2026、社内起業/ドローン、ANAモバイル、PR TIMES法人向け新サービス、統合報告書2026）。本文確認: ケータイWatch（ANAモバイル 2026-03-24）、avatarin公式リリース（2026-08-21）、共同通信PRワイヤー（BLUE SKY LIFE 2026-07）、LOGISTICS TODAY（ドローン測量覚書 2026-03-16）。ANAグループ法人ソリューションページ（ana.co.jp/group/solution/）は取得タイムアウトで未読。統合報告書2026 PDFは未読",
       "remaining": "統合報告書2026・決算説明資料の新規事業（ANA X、ANAあきんど、ANAビジネスソリューション等）記載、avatarinの外部顧客向け有料実績、ANAグループ法人ソリューションの2026年新商品",
       "official_site": "https://www.ana.co.jp/group/"
+    },
+    {
+      "code": "9201",
+      "name": "日本航空(JAL)",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（JAL 新規事業 2026 事業化）で press.jal.co.jp の2026年英文リリース8件、JALカーゴ『JAL de Hako-byun』ページ、JALガス関連PDFを候補として把握。press.jal.co.jp・www.jal.co.jp はfetch_text.pyでHTTP 403となり本文未読。以降はセッションのWebSearch上限到達により追加検索不可",
+      "remaining": "全候補の本文確認（JAL de Hako-byun の料金・利用実績、JALガスの事業主体と仕組み、ランディングギア整備新会社の外販有無、JALイノベーションラボ発事業、決算説明資料2026の新規事業記載）。別経路（PR TIMES、ニュース記事）での本文確認が必要",
+      "official_site": "https://www.jal.com/ja/"
+    },
+    {
+      "code": "9501",
+      "name": "東京電力ホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（東京電力 新規事業 2026 子会社／社内ベンチャー）で候補把握: 東電PG共同検針（2026-10-29発表、2027-03提供予定）、東電EP『CNカルテ』（2026-06-15発表）、『電気で見守りサービス』（ダスキン等と共同）、JALガス、東電RP電力預かりサービス公募、SoloTime事業譲渡（2026-01）。tepco.co.jp / www4.tepco.co.jp の全URL（プレスPDF、リリース一覧、統合報告書2026 PDF、イノベーションページ）がfetch_text.pyでHTTP 403となり本文未読。WebSearch上限到達で別経路の検索不可",
+      "remaining": "全候補の本文確認（CNカルテの料金・導入数、電気で見守りサービスの料金と東電PGスマートメーターデータ活用の仕組み、共同検針の有償契約、TRENDE・エナジーゲートウェイ等子会社の2026年動向）",
+      "official_site": "https://www.tepco.co.jp/"
+    },
+    {
+      "code": "9531",
+      "name": "東京瓦斯(東京ガス)",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026/社内起業、IGNITURE）。東京ガス公式ニュース一覧（2026年1〜11月の見出し全件）を取得し、開始/提供/販売系の見出しを抽出。本文確認: 系統用蓄電池最適運用サービス（2026-04-16公式、2026-07-15 PR TIMES）、蓄電池ネットワークサービス系統放電買取（2026-11-04公式）、2026年度秋期定例会見資料『IGNITUREの拡大』（2026-11-05 PDF）、低炭素鉄鋼製品販売支援（2026-06-11 PR TIMES）、CO2資源化サービス（2026-02-19公式）、テレ東プラス掲載PR記事（サステナブルスター/BAS、2026-11-10）、@DIME PR記事（IGNITURE、日付不明）",
+      "remaining": "サステナブルスターの料金・導入社数推移（公式サイトは接続エラー）、蓄電池最適運用サービスの課金方式と最適運用分のみの容量、ヒナタオソーラーJクレジット化（2026-01-08）・宅配クリーニング（2026-04-15）・TGES電力需給統合制御（2026-06-24）・家電トータルサポート（2026-01-28）の本文、ハウスクリーニング事業の数値",
+      "official_site": "https://www.tokyo-gas.co.jp/"
     }
   ],
   "cases": [
@@ -428,6 +452,493 @@
         }
       ],
       "fact_vs_inference_note": "実証/販促的性格は推論"
+    },
+    {
+      "company_code": "9201",
+      "entity": "日本航空（JALカーゴ）",
+      "parent": "日本航空（9201）",
+      "entity_type": "自社",
+      "business_name": "新幹線と航空貨物網を組み合わせた輸送サービス「JAL de Hako-byun（JAL de はこビュン）」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（発表は2025-12-24とされる＝検索結果記載）",
+      "target_customer_problem": "未確認",
+      "offering_value": "未確認（検索要約では新幹線と航空貨物網の統合によるリードタイム短縮）",
+      "revenue_model": "未確認",
+      "origin_assets": "JALの航空貨物ネットワーク（JR東日本グループの新幹線輸送『はこビュン』との連携）＝検索要約",
+      "paid_evidence": "未確認（本文未読）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "公式ページがHTTP 403で本文を開けず、有料提供・2026年情報・A/Bを確認できないため保留",
+      "facts_confirmed": "検索結果にタイトル『Launch of New Transportation Service \"JAL de Hako-byun\" Integrating Shinkansen and Air Cargo Networks』のページが存在（本文未読）",
+      "todo": "本文で開始日・料金・取扱実績・2026年の更新情報を確認",
+      "current_status": "未確認",
+      "service_url": "https://www.jal.co.jp/jp/en/jalcargo/inter/news/20251224-01",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.jal.co.jp/jp/en/jalcargo/inter/news/20251224-01",
+          "title": "Launch of New Transportation Service \"JAL de Hako-byun\" Integrating Shinkansen and Air Cargo Networks",
+          "published": "2025-12-24（URLより）",
+          "in_period_2026": false,
+          "body_read": false,
+          "supports": "サービスの存在（検索結果タイトルのみ）"
+        }
+      ],
+      "fact_vs_inference_note": "内容はすべて検索要約由来で未検証"
+    },
+    {
+      "company_code": "9201",
+      "entity": "日本航空／東京電力エナジーパートナー（共同）",
+      "parent": "日本航空（9201）・東京電力HD（9501）",
+      "entity_type": "自社",
+      "business_name": "マイルがたまる都市ガス「JALガス」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（2026-07-15発表と検索要約）",
+      "target_customer_problem": "未確認",
+      "offering_value": "未確認",
+      "revenue_model": "未確認",
+      "origin_assets": "JALマイレージバンク会員基盤（推論）",
+      "paid_evidence": "未確認（本文未読）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "本文（press.jal.co.jp PDF）がHTTP 403で未読のため保留。なお内容が他社ガス供給へのマイル付与のみであれば『単なる再販・特典付与』として除外となる可能性が高い（推論）",
+      "facts_confirmed": "検索要約: JALと東京電力EP、ライフラインでマイルがたまる『JALガス』を2026-07-15に発表",
+      "todo": "事業主体・供給スキーム・料金の本文確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://press.jal.co.jp/ja/items/uploads/c9c47b53ca12e25df7a5688e03246f168fba1d1b.pdf",
+          "title": "JALプレスリリースPDF（検索結果で東京ガス関連検索にヒット、タイトル不明）",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": false,
+          "supports": "未確認（403で未読。JALガスのリリースかどうかも未確認）"
+        }
+      ],
+      "fact_vs_inference_note": "出典PDFがJALガスのリリースであるかは未確認。除外可能性は推論"
+    },
+    {
+      "company_code": "9501",
+      "entity": "東京電力エナジーパートナー",
+      "parent": "東京電力ホールディングス（9501）",
+      "entity_type": "子会社",
+      "business_name": "法人向けカーボンニュートラル推進把握ツール「CNカルテ」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（2026-06-15提供開始発表と検索要約）",
+      "target_customer_problem": "未確認（法人顧客のCN推進状況把握＝検索要約）",
+      "offering_value": "未確認",
+      "revenue_model": "未確認",
+      "origin_assets": "未確認",
+      "paid_evidence": "未確認（本文未読）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "公式PDFがHTTP 403で本文未読のため保留",
+      "facts_confirmed": "検索要約のみ",
+      "todo": "本文で有料性・内容確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www4.tepco.co.jp/ep/notice/pressrelease/2026/pdf/260615j0101.pdf",
+          "title": "東京電力EPプレスリリース（2026-06-15、PDF）",
+          "published": "2026-06-15（URLより）",
+          "in_period_2026": true,
+          "body_read": false,
+          "supports": "未確認（403で未読）"
+        }
+      ],
+      "fact_vs_inference_note": "内容は検索要約由来で未検証"
+    },
+    {
+      "company_code": "9501",
+      "entity": "東京電力パワーグリッド ほか",
+      "parent": "東京電力ホールディングス（9501）",
+      "entity_type": "子会社",
+      "business_name": "電力使用データを活用した「電気で見守りサービス」（ダスキン等と共同企画）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（9月15日からダスキン ライフケア東京地域で提供開始と検索要約。年は未確認）",
+      "target_customer_problem": "未確認",
+      "offering_value": "未確認",
+      "revenue_model": "未確認",
+      "origin_assets": "スマートメーター電力データ（推論）",
+      "paid_evidence": "未確認（本文未読）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "一次情報URLを特定・閲覧できておらず保留",
+      "facts_confirmed": "検索要約のみ",
+      "todo": "一次情報の特定と本文確認（料金、データ活用の仕組み、展開地域）",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [],
+      "fact_vs_inference_note": "スマートメーターデータ活用は推論"
+    },
+    {
+      "company_code": "9501",
+      "entity": "東京電力パワーグリッド",
+      "parent": "東京電力ホールディングス（9501）",
+      "entity_type": "子会社",
+      "business_name": "スマートメーター通信網を活用した水道等の共同検針サービス",
+      "verdict": "保留",
+      "region": "日本（東京都水道局施設）",
+      "launch_date": "未確認（2027年3月提供予定と検索要約）",
+      "target_customer_problem": "未確認",
+      "offering_value": "未確認",
+      "revenue_model": "未確認",
+      "origin_assets": "スマートメーター通信網（検索要約）",
+      "paid_evidence": "未確認（本文未読、提供開始前の可能性）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "本文未読。検索要約どおり2027年3月提供予定であれば『販売予定のみ』として対象期間内は基準外となる見込み。本文未確認のため保留",
+      "facts_confirmed": "検索要約のみ",
+      "todo": "本文確認",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/261029j0101.pdf",
+          "title": "東京電力パワーグリッド プレスリリース（2026-10-29、PDF）",
+          "published": "2026-10-29（URLより）",
+          "in_period_2026": true,
+          "body_read": false,
+          "supports": "未確認（403で未読）"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9531",
+      "entity": "東京ガス株式会社",
+      "parent": "東京瓦斯（9531）",
+      "entity_type": "自社",
+      "business_name": "系統用蓄電池の最適運用サービス（IGNITUREソリューション）",
+      "verdict": "保留",
+      "region": "日本（青森・岡山ほか）",
+      "launch_date": "未確認（特別高圧向け提供開始のリリースが過去にある旨の記載のみ。高圧向けは別途提供開始）",
+      "target_customer_problem": "系統用蓄電所を保有する蓄電池事業者（海外インフラ投資家出資のSPC等）が、電力市場での最適な充放電運用を必要とする",
+      "offering_value": "東京ガスが電力市場取引の知見を活かして他社の系統用蓄電所の運用を受託",
+      "revenue_model": "運用受託契約（料金体系・レベニューシェアの有無は未確認）",
+      "origin_assets": "長年の電力市場取引の知見（公式記載）",
+      "paid_evidence": "蓄電池事業者と『最適運用サービス契約』を締結し『運用受託』と記載[1][2]。対価の金額・方式は本文未記載。対象蓄電所の商業運転開始は2029年度・2028年度予定",
+      "scalability": "複数の別事業者と契約（HDRE出資のスター1号・2号〈青森、計14.9万kW〉、Kingdom BESS開発支援のバッテリーファーム〈岡山、2.9万kW〉）[1][2]",
+      "ingenuity": "自社のエネルギートレーディング能力を、蓄電所を持つが運用能力を持たない事業者向けの受託サービスに転用（事実部分: 知見活用・運用受託の記載。顧客側の課題は推論）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "運用予定容量（自社開発・オフテイク・最適運用の合計）",
+        "evidence": "累計運用予定容量 95.5万kW（2026-04-16）→107.6万kW（2026-07-15）→約1.1GW（2026-11-05会見）。最適運用サービス単体の容量・売上は未確認",
+        "period": "2026-04〜2026-11"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "未確認（本文に比較対象の記載なし）",
+        "difference": "未確認",
+        "effect": "未確認"
+      },
+      "reason": "複数顧客との有償と推定される運用受託契約は確認できるが、対価・課金方式、対象蓄電所の運転開始（2028〜2029年度予定）前で実提供の状況、比較対象と顧客効果（B）を本文で確認できないため保留",
+      "facts_confirmed": "2026-04-16 青森2か所の契約・目標を2030年代前半200万kWへ引上げ、2026-07-15 岡山の契約で107.6万kW",
+      "todo": "最適運用サービスの開始時期・稼働中案件数・課金方式（固定/成果報酬）、他社アグリゲーターとの違い",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyo-gas.co.jp/news/press/20260416-01.html",
+          "title": "青森県の2か所の系統用蓄電所に関する最適運用サービス契約の締結および系統用蓄電池事業における目標値の引き上げについて",
+          "published": "2026-04-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "契約締結、95.5万kW、電力市場取引の知見活用、運用受託"
+        },
+        {
+          "id": 2,
+          "url": "https://prtimes.jp/main/html/rd/p/000001464.000021766.html",
+          "title": "系統用蓄電池事業への本格参入発表から約2年で運用予定容量1GWを突破（PR TIMES）",
+          "published": "2026-07-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "美作蓄電所契約、107.6万kW、3つの取り組み"
+        },
+        {
+          "id": 3,
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261105-03.pdf",
+          "title": "2026年度秋期定例会見 AI・GX時代の社会課題を解決するソリューション IGNITUREの拡大",
+          "published": "2026-11-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "系統用蓄電池運用予定容量約1.1GW（自社保有・オフテイク・最適運用サービス合計）"
+        }
+      ],
+      "fact_vs_inference_note": "顧客側の課題（運用能力不足）は推論"
+    },
+    {
+      "company_code": "9531",
+      "entity": "東京ガス株式会社",
+      "parent": "東京瓦斯（9531）",
+      "entity_type": "自社",
+      "business_name": "家庭用蓄電池遠隔制御「蓄電池ネットワークサービス」（旧IGNITURE蓄電池）と系統放電買取",
+      "verdict": "保留",
+      "region": "日本（東京ガス電気契約者）",
+      "launch_date": "2024年4月（IGNITURE蓄電池として。脚注記載）／系統放電買取・マイページ: 2026年11月",
+      "target_customer_problem": "卒FIT等の家庭用蓄電池保有者（遠隔制御の経済メリットが実感しにくい）、電力系統の調整力不足",
+      "offering_value": "東京ガスが家庭用蓄電池を遠隔制御し、系統へ放電した電力を通常の卒FIT買取に上乗せして買取（当日制御70円/kWh、前日制御は電力量料金単価＋10円/kWh）。制御予定・履歴・経済メリットを確認できるマイページ",
+      "revenue_model": "顧客は東京ガスの電気需給契約・太陽光受給契約が条件。東京ガスは束ねた蓄電池を容量市場（2027年4月から供給力提供予定）等で活用。顧客の利用料の有無は未確認",
+      "origin_assets": "電気・ガス小売の顧客基盤、電力市場取引・制御の知見（後者は推論）",
+      "paid_evidence": "未確認（顧客の支払う利用料の記載なし。サービスは東京ガス側が買取対価を支払う構造）",
+      "scalability": "対象メーカー3社（オムロンソーシアルソリューションズ、京セラ、長州産業）の機種で共通提供[1]。2025年12月に加入者の蓄電池200台超で容量市場実効性テスト",
+      "ingenuity": "遠隔制御への参加対価を、制御目的別の買取単価（当日70円/kWh等）として顧客に継続還元し、効果をマイページで可視化（事実）。参加障壁（メリットの実感しにくさ・不安）を下げる設計",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "関連領域の導入件数",
+        "evidence": "IGNITUREソーラーを中心とした太陽光・蓄電池ソリューション全体で2.9万件導入済、2026年1月比約60%増（2026-11-05会見資料）。本サービス単体の加入数は未確認",
+        "period": "2026-01〜2026-11"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（候補）",
+        "comparison": "通常の卒FIT買取（公式は『制御目的に応じて複数の買取単価を設定する仕組み』として公開情報ベースで独自と記載）",
+        "difference": "系統放電分を上乗せ買取し顧客に還元",
+        "effect": "顧客効果の実績値は未確認"
+      },
+      "reason": "収益源の容量市場活用は2027年4月からの予定で、現時点の事業の収益化・有料性を確認できず保留。参加型VPPの対価還元設計は参考になる（評価）",
+      "facts_confirmed": "2026-11-04発表、買取単価、対象メーカー、200台超での実効性テスト（2025-12）",
+      "todo": "加入者数推移、東京ガスの収益（容量市場・需給調整市場）の開始状況",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261104-01.html",
+          "title": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始",
+          "published": "2026-11-04",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス拡充内容・買取単価・条件・経緯"
+        },
+        {
+          "id": 2,
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261105-03.pdf",
+          "title": "2026年度秋期定例会見資料（IGNITUREの拡大）",
+          "published": "2026-11-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "太陽光・蓄電池ソリューション2.9万件、26年1月比約60%増"
+        }
+      ],
+      "fact_vs_inference_note": "『参加障壁を下げる設計』『参考になる』は評価"
+    },
+    {
+      "company_code": "9531",
+      "entity": "東京ガス株式会社（ソリューション共創本部発）",
+      "parent": "東京瓦斯（9531）",
+      "entity_type": "自社",
+      "business_name": "不動産・REIT向けESG経営支援クラウド「サステナブルスター」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2022年9月",
+      "target_customer_problem": "ビルを保有・運用するディベロッパー・REITのESG担当者。省エネ法・GRESB等の報告用データ（電気・ガス使用量等）を物件ごとに手作業収集・集計する負担。既存類似サービスは業界実態に合わず、報告ごとに別ツールが必要",
+      "offering_value": "GRESB、改正省エネ法・温対法・自治体条例、GHGプロトコル等の報告データ収集〜集計〜レポーティングをクラウドでワンストップ提供。顧客の中規模ビルに中央監視システム（BAS）のオープン型更新を連携提案",
+      "revenue_model": "未確認（クラウドサービス。料金は本文未記載）",
+      "origin_assets": "新規事業模索の中で顧客ヒアリングから生まれた自社開発プロダクト。BASは2022年に事業を譲り受けたJoyシリーズ＋地域冷暖房施設構築の経験",
+      "paid_evidence": "未確認（『導入企業67社』の記載のみ。料金・有料契約の明記なし）",
+      "scalability": "導入企業67社、保有5棟〜1,000棟超の企業まで（2026-11-10記事時点）[1]",
+      "ingenuity": "報告ごとに分かれていた既存ツールを不動産業界向けに一本化。見える化顧客の保有中規模ビル約1,600棟にBAS更新を横展開提案し、1カ月で約60社訪問（記事記載）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入社数",
+        "evidence": "導入企業67社（2026-11-10公開記事時点、1時点のみ）。『GRESB対応ESG経営支援サービス市場シェア3年連続No.1』は調査出典未確認",
+        "period": "2022-09〜2026-11"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "特定報告にしか対応しない既存の類似サービス",
+        "difference": "業界実態に即した入力画面で各種報告をワンストップ化（記事記載）",
+        "effect": "担当者の報告業務負担軽減（定量値なし）"
+      },
+      "reason": "有料提供の根拠（料金・有料契約）が本文で確認できず、Bの差異もSaaSの機能統合の範囲で『機能追加』との線引きが不明確なため保留。記事はPR配信（企業提供原稿）",
+      "facts_confirmed": "2022年9月提供開始、導入67社、BAS（JoyWatcherSuiteBA）との連携提案",
+      "todo": "料金体系、導入社数の時系列（例: 2025年時点）、公式サービスサイト確認（接続エラー）",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/307944.html",
+          "title": "不動産業界が抱える「脱炭素」の隠された課題とは？ 2つのソリューションで解決したIGNITUREの舞台裏（テレ東プラス掲載プレスリリース）",
+          "published": "2026-11-10",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容・開始時期・導入67社・BAS連携"
+        }
+      ],
+      "fact_vs_inference_note": "B判定保留は評価。記事は企業発信のPR原稿"
+    },
+    {
+      "company_code": "9531",
+      "entity": "東京ガス株式会社（伊藤忠丸紅鉄鋼と共同）",
+      "parent": "東京瓦斯（9531）",
+      "entity_type": "自社",
+      "business_name": "鋼材・加工メーカー向け低炭素鉄鋼製品の開発・販売支援サービス（初商材: ウインファースト『ECOBOシリーズ』）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "サービス開始発表2025-12-09／初商材の販売開始2026年6月",
+      "target_customer_problem": "低炭素建材を求める建築主・施工者（Scope3・CFP削減）、低炭素製品を開発したい鋼材メーカー",
+      "offering_value": "非化石電力の使用と東京ガスのカーボンクレジット商材（カーボンオフセット都市ガス等）を組み合わせ、ガイドライン準拠の低炭素鋼材を開発・販売支援",
+      "revenue_model": "未確認（非化石電力・クレジット供給等の対価と推測されるが本文未記載）",
+      "origin_assets": "電力・都市ガス供給、カーボンクレジット商材",
+      "paid_evidence": "ウインファーストがECOBO販売開始、第1号案件として鹿島技術研究所本館リニューアルに採用[1]。東京ガスへの対価は未確認",
+      "scalability": "現時点はメーカー1社・1案件。全国の鋼材・加工メーカーへの提供は『予定』[1]",
+      "ingenuity": "エネルギー会社が電力・クレジットを素材メーカーの製品差別化に組み込む（評価）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "第1号案件のみ",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "提供先メーカーが1社で、複数顧客展開は将来計画のみ（基本条件4未充足の可能性）、東京ガスの有料性も未確認のため保留",
+      "facts_confirmed": "2026-06-11発表、ECOBO/ECOBO PLUS/ECOBO ZEROの3種、アライアンス設立予定（2026年10月頃）",
+      "todo": "2社目以降のメーカー提供、東京ガスの収益構造",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000001448.000021766.html",
+          "title": "低炭素鉄鋼製品の開発・販売支援サービスを通じた非化石電力鋼材の販売開始（PR TIMES）",
+          "published": "2026-06-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "初商材・第1号案件・今後の展開予定"
+        }
+      ],
+      "fact_vs_inference_note": "収益構造は推測のため未確認と記載"
+    },
+    {
+      "company_code": "9531",
+      "entity": "東京ガス／東京ガスエンジニアリングソリューションズ（TGES）",
+      "parent": "東京瓦斯（9531）",
+      "entity_type": "子会社",
+      "business_name": "ガス機器排気CO2から洗剤原料（炭酸塩）をオンサイト製造する「CO2資源化サービス」",
+      "verdict": "保留",
+      "region": "日本（TAKANAWA GATEWAY CITY）",
+      "launch_date": "2026年4月予定（本文記載。実際の開始は未確認）",
+      "target_customer_problem": "街区・施設のCO2排出削減とサーキュラーエコノミー",
+      "offering_value": "東京ガス所有のCO2回収装置（CleanO2社製CarbinX）をエネルギーセンターに設置し炭酸塩を製造、洗剤原料として街で利用",
+      "revenue_model": "未確認",
+      "origin_assets": "TGESのエネルギーセンター運用（装置は他社製）",
+      "paid_evidence": "未確認",
+      "scalability": "導入1件（国内初導入）",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "導入1件で有料性・共通提供方法が未確認。回収装置は他社製で自社開発要素も不明のため保留",
+      "facts_confirmed": "2026-02-19発表、2026年4月提供開始予定、TGES運用",
+      "todo": "2件目以降の導入、契約形態",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyo-gas.co.jp/news/press/20260219-01.html",
+          "title": "CO2資源化サービスをTAKANAWA GATEWAY CITYへ国内初導入",
+          "published": "2026-02-19",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容・導入先・運用者・装置"
+        }
+      ],
+      "fact_vs_inference_note": ""
     }
   ]
 }

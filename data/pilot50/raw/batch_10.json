@@ -2,15 +2,432 @@
   "batch": "10",
   "companies": [
     {
+      "code": "7912",
+      "name": "大日本印刷",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026 提供開始、導入社数 累計）、DNPニュース一覧（2026年9〜11月）、DNP RSS（rss_news_jp / rss_topics_jp：2026年1〜10月の製品・サービス系）、個別リリース本文（金融BPO 8/3、＆found 9/9、みどころキューブ for Learning 2/9、生成AIブランド可視性支援 10/5、本人確認アプリ 4/14）",
+      "remaining": "統合報告書2026・2027年3月期中間決算説明資料の新規事業KPI、DNPノウハウ継承支援サービス（2025年10月開始）の販売実績、CATRINA（AIエージェント対応 7/24）の有料導入数、＆found常設店の開業と出展料、本人確認アプリの採用状況、2026年1〜8月のRSS外リリース",
+      "official_site": "https://www.dnp.co.jp/"
+    },
+    {
+      "code": "7911",
+      "name": "TOPPANホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026 販売開始、導入 累計 突破）、TOPPAN公式サイトのニュース検索API（toppan.dga.jp、2026年分186件のタイトル全件を走査）、個別リリース本文（不登校支援メタバース栃木県採用 10/1、相続相関図作成支援サービス鹿児島銀行採用 6/25、UCDisplay LIVE提供開始 4/7、JR大月駅導入 10/5、巡回型ハイブリッド展覧会 7/22、服飾アーカイブサービス 10/6、AIペルソナCX支援 10/13 の冒頭部分）。服飾アーカイブは提供開始前の1社事例のみ、AIペルソナCX支援は実績記載なしのため候補化せず",
+      "remaining": "2026年統合報告書・決算説明資料の新規事業KPI、カーボンクレジット創出支援（10/13）の本文確認、TOPPANデジタル（NAVINECT等）・TOPPANエッジ（相続DX）の有料実績、ONE COMPATH（Shufoo!）",
+      "official_site": "https://www.holdings.toppan.com/ja/"
+    },
+    {
       "code": "2432",
       "name": "ディー・エヌ・エー",
       "status": "一部調査",
       "checked_scope": "WebSearch（新規事業 2026、AI事業 法人向け）、dena.com/jp/news 2026年ニュース一覧（1〜11月、全ページのタイトル走査）、個別リリース本文（リーダーズAI 4/21、AI粟田さん 9/1、ONSEI Pro 4/14、Vポイント×カジュゲータウン 7/7、DAAQ 10/23、SIRUS 10/15、スタートアップ・スピンオフ・プログラム 10/27、AI社員 11/20）、GameBusiness.jp DAAQ記事。DAAQ・リーダーズAIのサービスサイトはJS描画のため本文取得不可",
       "remaining": "DAAQ・リーダーズAI・ONSEI Proの料金/有料契約数（サービスサイトや決算説明資料で確認）、2026年11月決算説明資料での新規事業KPI、DeSCヘルスケアのデータ事業（2026年の有料顧客推移）、カジュゲータウンの収益モデル",
       "official_site": "https://dena.com/jp/"
+    },
+    {
+      "code": "6098",
+      "name": "リクルートホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 Ring 2026、2026 新サービス 有料、売上早期現金化、Air系サービス）、リクルート newsroom atom.xml（2026年6〜11月分）、PR TIMES リクルート個別リリース本文（ホットペッパービューティーワーク完全成果報酬化 2026/02/26、じゃらんふるさと納税クーポン 2026/06/01）、ペイメントナビ・VOIX記事（売上早期現金化 for SALON BOARD 2026/05/13）。経産省研究会資料（Air ビジネスツールズ, 2026年3月）はHTTP 403で本文取得不可。WebSearch上限に達したため以降は公式サイト直接確認のみ",
+      "remaining": "Ring発の2026年事業化案件の特定、Airキャッシュ／売上早期現金化の利用件数・手数料、Indeed（HR Technology）側の新規事業、リクルートHD決算説明資料（2026年度）での新規事業KPI、2026年1〜5月のnewsroomリリース全件",
+      "official_site": "https://recruit-holdings.com/ja/"
+    },
+    {
+      "code": "4324",
+      "name": "電通グループ",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026 提供開始 有料、社内起業・スピンアウト）、電通ニュースRSS（dentsu.co.jp/news/index.xml：2026年7〜11月のリリースタイトル全件）、個別リリース本文（PCゲーム製品化 7/31、なんでちゃん 8/4、Rasta! 放送局提供 8/3、OPERATE 7 10/5）。2026年の多数のリリースは広告主向けマーケティング・コンサルティング手法の提供開始で、単発受託・機能追加の性格が強いものが中心",
+      "remaining": "dentsu Japan「起業準備室」（2024年設立）発の事業の2026年状況、電通デジタル・電通グループ各社の新規事業、2026年1〜6月のリリース、統合報告書2026の新規事業言及、FUTURE CREATIVE LEAD・AI For Growth Creative Lines等の有料実績",
+      "official_site": "https://www.group.dentsu.com/jp/"
     }
   ],
   "cases": [
+    {
+      "company_code": "7912",
+      "entity": "株式会社DNPコアライズ",
+      "parent": "大日本印刷（7912）",
+      "entity_type": "子会社",
+      "business_name": "金融BPO（金融サービス仲介業登録によるフロント〜バックオフィス一貫支援）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-08-03（金融サービス仲介業者登録は2026-07-14）",
+      "target_customer_problem": "銀行・証券会社：店舗統廃合で有人相談の機会が減る一方、口座開設・問い合わせが増え、金融商品を説明できる専門人材の確保・育成が困難。業務を複数事業者に分散委託",
+      "offering_value": "金融サービス仲介業者として預金・投信・株式等の案内・説明・申込手続きを金融機関に代わり対面・電話・オンラインで実施し、本人確認・事務処理・通知物発送・アフターフォローまで一括受託",
+      "revenue_model": "未確認（BPO受託。料金体系の記載なし）",
+      "origin_assets": "DNPグループのモノづくりで培った工程設計・品質管理手法、個人情報・本人確認書類を大量に扱う高セキュリティ情報処理基盤、従来のバックオフィス中心の金融BPO",
+      "paid_evidence": "未確認。「開始」の記載のみで受託先・契約の記載なし[1]",
+      "scalability": "金融機関ごとの課題に合わせ資産形成・相続・ローン・法人取引領域へ展開予定（計画）。コア領域BPOで2030年度までに累計売上100億円目標[1]",
+      "ingenuity": "（記載事実）製造業中核の企業グループとして国内初の金融サービス仲介業登録により、従来の事務BPOから顧客接点（案内・申込）まで範囲を拡大し、複数委託先を一本化[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "売上・受託件数の実績記載なし（目標値のみ）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（製造業の工程設計・品質管理を金融業務運営へ）／取引構造の変更（分散委託の一本化）",
+        "comparison": "金融機関が複数事業者へ分散委託していた状態",
+        "difference": "仲介業登録により案内・申込からバックオフィスまで一体受託",
+        "effect": "顧客側の効果（品質・効率の数値）は未記載"
+      },
+      "reason": "有料受託の実績・顧客、効果の根拠が本文で確認できないため保留（提供開始の記載のみ）",
+      "facts_confirmed": "2026-07-14金融サービス仲介業者登録、2026-08-03サービス開始、100億円目標[1]",
+      "todo": "受託金融機関・契約件数、料金体系、効果指標",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dnp.co.jp/news/detail/20178451_1587.html",
+          "title": "DNPコアライズ 金融機関のフロント業務からバックオフィスまでを支援する金融BPOを開始",
+          "published": "2026-08-03",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "登録・開始日、サービス内容、活用資産、売上目標"
+        }
+      ],
+      "fact_vs_inference_note": "B候補としての評価は推論"
+    },
+    {
+      "company_code": "7912",
+      "entity": "大日本印刷株式会社（JR東日本クロスステーションと共同運営）",
+      "parent": "大日本印刷（7912）",
+      "entity_type": "自社",
+      "business_name": "エキナカ ブランド体験型店舗「＆found」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-09-09共同運営開始発表、常設1号店（グランスタ東京）は「今冬」オープン予定（開業は未確認）",
+      "target_customer_problem": "出展企業（メーカー等）：EC・SNSでは商品の本質的価値を伝えにくく、リアル接点の構築・運営には多くの費用と手間がかかる",
+      "offering_value": "駅ナカ店舗で展示スペース・キャストによる接客とお試し・来店者の行動/音声データ収集とVOC分析レポートを一括提供",
+      "revenue_model": "未確認（出展企業向けサービスと読めるが料金の記載なし）",
+      "origin_assets": "DNPの体験設計・店舗運営・データ分析ノウハウ、JR東日本の駅の集客力・商業施設。2022年から上野・東京・大宮駅で実証",
+      "paid_evidence": "未確認（出展料等の記載なし）[1]",
+      "scalability": "常設店を起点に店舗外メディアや分析・コンサル領域への拡大を計画[1]",
+      "ingenuity": "（記載事実）駅の“スキマ時間”の来訪特性を活かし、展示・接客・データ分析をワンストップ化して出展企業の負担を軽減[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "実証期間の出展社数等の記載なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "取引・提供構造の変更（駅の集客と体験・データ分析を一体化）",
+        "comparison": "企業が自前で行うリアル接点構築（ポップアップ等）",
+        "difference": "展示・接客・分析を一括提供",
+        "effect": "未確認"
+      },
+      "reason": "常設店の開業・出展料（有料提供）の根拠が未確認。実証（2022年〜）から事業化段階への移行途上のため保留",
+      "facts_confirmed": "2026-09-09に共同運営開始を発表、2022年からの実証経緯[1]",
+      "todo": "常設店開業日、出展料体系、出展企業数",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dnp.co.jp/news/detail/20178558_1587.html",
+          "title": "大日本印刷とJR東日本クロスステーション エキナカ ブランド体験型店舗「＆found」を開始",
+          "published": "2026-09-09",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事業化の背景、提供内容、実証経緯、今後の展開"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7912",
+      "entity": "大日本印刷株式会社",
+      "parent": "大日本印刷（7912）",
+      "entity_type": "自社",
+      "business_name": "みどころキューブ for Learning（デジタルアーカイブを探究学習教材に再構成するプラットフォーム）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-03-01",
+      "target_customer_problem": "学校・教育委員会：探究学習向けデジタル教材の不足。MLA施設・自治体：デジタルアーカイブが教育に十分に利用されず、学校連携の業務負荷が大きい",
+      "offering_value": "3Dビューア「みどころキューブ」を用い、地域情報やデジタルアーカイブを3次元教材として作成・共有（ブラウザのみ、コーディング不要）",
+      "revenue_model": "企画内容に応じ個別見積り。2026年度はトライアル価格での提供予定と記載",
+      "origin_assets": "MLA施設向け3Dビューア「みどころキューブ」（2025年時点で累計80件以上の採用実績）",
+      "paid_evidence": "価格は個別見積り・2026年度トライアル価格と記載[1]。有料契約の実績は未確認",
+      "scalability": "全国の教育機関・MLA施設・自治体へ提供予定。文化財活用センターの教材制作事例（提供開始に先立つ事例）[1]",
+      "ingenuity": "（記載事実）MLA向けの既存ビューアを教育現場向けに転用し、アーカイブ保有機関と学校の双方の課題をつなぐ[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "既存製品の採用件数",
+        "evidence": "基盤の「みどころキューブ」が2025年時点で累計80件以上採用（for Learning自体の実績ではない）",
+        "period": "2025年時点"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（MLA向けビューア→教育）",
+        "comparison": "MLA施設のアーカイブ公開",
+        "difference": "教育用教材として作成・共有できる仕組み",
+        "effect": "未確認"
+      },
+      "reason": "2026年度はトライアル価格で正式な有料契約・顧客実績が未確認。既存製品の用途拡張の側面もあり保留",
+      "facts_confirmed": "2026-03-01提供開始、価格方針、基盤製品の採用実績、文化事業全体で2031年度約50億円目標[1]",
+      "todo": "有料導入校・自治体数",
+      "current_status": "提供中",
+      "service_url": "https://www.dnp.co.jp/biz/products/detail_sub/20177829_4991.html",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dnp.co.jp/news/detail/20177898_1587.html",
+          "title": "文化資源を探究学習につなげる「みどころキューブ for Learning」の提供を開始",
+          "published": "2026-02-09",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始日、価格方針、基盤製品の採用実績、事例"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7912",
+      "entity": "大日本印刷株式会社／株式会社DNPコミュニケーションデザイン",
+      "parent": "大日本印刷（7912）",
+      "entity_type": "自社",
+      "business_name": "生成AIの回答におけるブランド可視性向上支援（Adobe Brand Visibility活用）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-10-05",
+      "target_customer_problem": "食品・日用品メーカー、金融等：生成AIの回答で自社ブランドが参照・推奨されない",
+      "offering_value": "アドビのABVで生成AI上の言及・引用状況を分析し、PIMによるAI-Ready Data整備、Web・紙媒体まで連動したコンテンツ改善を伴走支援",
+      "revenue_model": "未確認",
+      "origin_assets": "DNPのPIM（商品情報管理）・販促/紙媒体制作のノウハウ、アドビの分析ツール",
+      "paid_evidence": "未確認",
+      "scalability": "約500名のLLMOスペシャリストを育成し全国提供、2028年度までに関連サービス含め累計500社導入目標[1]",
+      "ingenuity": "",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "目標のみ",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "分析は他社（アドビ）ツールに依拠する支援サービス",
+        "effect": ""
+      },
+      "reason": "有料根拠・顧客実績が未確認。分析の中核は他社ツールで、仕組みの独自性（B）は見いだせない。サービス開始直後のため保留",
+      "facts_confirmed": "2026-10-05開始、500社目標[1]",
+      "todo": "有料契約数、DNP独自部分（PIM整備等）の実績",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dnp.co.jp/news/detail/20178655_1587.html",
+          "title": "生成AIの回答における企業・ブランドの可視性向上を支援するサービスを開始",
+          "published": "2026-10-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "開始日、内容、体制、目標"
+        }
+      ],
+      "fact_vs_inference_note": "B非該当は記載内容に基づく評価"
+    },
+    {
+      "company_code": "7911",
+      "entity": "TOPPAN株式会社",
+      "parent": "TOPPANホールディングス（7911）",
+      "entity_type": "子会社",
+      "business_name": "不登校支援メタバースサービス",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2023年（提供開始）。2026年は栃木県教育委員会に採用（2026-10-01〜2027-03-31）",
+      "target_customer_problem": "自治体・教育委員会：不登校児童生徒（小中約35万人超）の増加、約4割が相談機関につながらず、外出できない子への居場所・学習機会が不足",
+      "offering_value": "アバターで参加するメタバース上の居場所に教員免許保有者等の支援員が常駐し、東京書籍「タブドリLive！」のデジタルドリルと組み合わせて学習支援。教育支援センターと来室・活動状況を共有",
+      "revenue_model": "自治体の業務委託（栃木県「令和8年度メタバースを活用した不登校児童生徒への教育支援業務委託」）。金額は未記載",
+      "origin_assets": "TOPPANの教育事業・メタバース関連技術、グループ会社東京書籍のデジタル教材",
+      "paid_evidence": "栃木県の業務委託として採用（委託契約であることは記載、金額は未記載）[1]",
+      "scalability": "不登校支援メタバースとオンライン学習教材等の教育DX支援サービスを合わせて全国40自治体以上に提供と記載[1]（本サービス単体の自治体数は未確認）",
+      "ingenuity": "（記載事実）居場所（メタバース＋常駐支援員）と学び（デジタルドリル）を一体化し、外出できない子に公的支援の接点を提供[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "導入自治体数",
+        "evidence": "教育DX支援サービス全体で全国40自治体以上（2026-10時点、本サービス単体の内訳・推移・有料内訳は不明）",
+        "period": "2023〜2026-10"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（場所）",
+        "comparison": "対面の教育支援センター等",
+        "difference": "自宅からアバターで参加でき、支援員常駐と学習ドリルを同時提供",
+        "effect": "参加児童数・登校復帰等の効果は未記載"
+      },
+      "reason": "自治体委託で有償・複数自治体展開の可能性は高いが、本サービス単体の導入数・効果、2026年の契約額等を確認できず保留",
+      "facts_confirmed": "2023年から提供、2026年度栃木県採用、教育DX支援サービス全体で40自治体以上[1]",
+      "todo": "本サービス単体の採用自治体数推移、委託金額、参加児童数・効果",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.holdings.toppan.com/ja/news/2026/10/newsrelease261001_2.html",
+          "title": "TOPPAN、不登校支援メタバースサービスが栃木県に採用",
+          "published": "2026-10-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始年、栃木県業務委託での採用、サービス内容、40自治体以上"
+        }
+      ],
+      "fact_vs_inference_note": "B（場所の障壁解消）の該当可能性は推論"
+    },
+    {
+      "company_code": "7911",
+      "entity": "TOPPAN株式会社",
+      "parent": "TOPPANホールディングス（7911）",
+      "entity_type": "子会社",
+      "business_name": "相続相関図作成支援サービス（金融機関向けBPaaS）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2025-04（提供開始）。2026-06に鹿児島銀行で初採用",
+      "target_customer_problem": "金融機関：相続件数の増加と、古い戸籍（崩し字）の判読・戸籍連続性確認に専門知識と時間が必要で行員の負荷が大きい",
+      "offering_value": "戸籍謄本等の画像を専用システムにアップロードすると、TOPPANのオペレーターが戸籍連続性確認・不足書類特定を行い、翌営業日から4営業日以内に相続相関図を納品",
+      "revenue_model": "未確認（BPaaS、料金記載なし）",
+      "origin_assets": "自治体の戸籍郵送請求業務等の受託で培った戸籍解読・連続性確認スキルと育成ノウハウ、金融機関の相続関連業務受託実績、高セキュリティ拠点",
+      "paid_evidence": "未確認（「採用」の記載のみ、契約形態・料金の記載なし）[1]",
+      "scalability": "専用管理システムと共通納品プロセス。全国の銀行・証券へ展開予定（計画）。現時点の採用は1行[1]",
+      "ingenuity": "（記載事実）自治体戸籍業務で育成した崩し字判読人材を金融機関の相続実務に転用し、行員の事務時間を削減[1]",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "実務採用は初の1行のみ",
+        "period": "2026-06"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（自治体戸籍業務のスキル→金融機関向け）",
+        "comparison": "金融機関の行員による自前の戸籍確認・相関図作成",
+        "difference": "専門オペレーターによるBPaaSで4営業日以内納品",
+        "effect": "削減時間等の定量効果は未記載"
+      },
+      "reason": "自社資産転用の構図は明確だが、実務採用が1行のみで複数顧客展開が未確認、有料根拠も未記載のため保留",
+      "facts_confirmed": "2025年4月提供開始、鹿児島銀行が初採用（2026-06）[1]",
+      "todo": "2行目以降の採用、料金、削減効果",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.holdings.toppan.com/ja/news/2026/06/newsrelease260625_2.html",
+          "title": "TOPPAN、「相続相関図作成支援サービス」が鹿児島銀行で初採用",
+          "published": "2026-06-25",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始時期、初採用、内容、活用ノウハウ"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7911",
+      "entity": "TOPPAN株式会社",
+      "parent": "TOPPANホールディングス（7911）",
+      "entity_type": "子会社",
+      "business_name": "巡回型ハイブリッド展覧会サービス（デジタル体験＋実物展示のパッケージ展覧会）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-07-22（提供開始発表）、第一弾巡回は2026-07-25愛媛県美術館から",
+      "target_customer_problem": "美術館・博物館：多様な来館者に作品の魅力を伝える展示手法が求められる一方、没入型コンテンツの制作・機材調達・企画設計を各館で一から行う負担が大きい",
+      "offering_value": "複数館巡回を前提に、デジタルコンテンツ制作・機材手配・作品手配・グッズ企画までTOPPANが一括で担う展覧会パッケージ。没入型映像は実物鑑賞の導入・補助として設計、専門家監修付き",
+      "revenue_model": "未確認（文化施設への展覧会パッケージ提供と記載、料金・収益配分の記載なし）",
+      "origin_assets": "国宝・世界遺産等の高精細デジタルアーカイブ、60本以上のVR作品制作、印刷博物館運営、「正倉院 THE SHOW」主催参画で培った企画・運用ノウハウ",
+      "paid_evidence": "未確認。第一弾に4施設（愛媛県美術館、兵庫県立美術館、東北歴史博物館、北九州市立美術館）の採用決定を記載するが、有償契約・料金の記載なし[1]",
+      "scalability": "共通パッケージを複数館で巡回させるモデル。4施設採用決定、展覧会関連事業を含め2028年までに売上10億円目標[1]",
+      "ingenuity": "（記載事実）単発開催ではなく巡回を前提に一度制作したコンテンツと資産を全国で再利用し、各館の制作・調達負担を抑える[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "採用施設数",
+        "evidence": "第一弾展覧会で4施設の採用決定（2026-07-22時点、会期2026-07〜2027-11）。有料内訳・売上は不明",
+        "period": "2026-07時点"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（文化財デジタルアーカイブ・VR）／利用障壁の解消（制作・機材・企画の負担）",
+        "comparison": "各文化施設が独自に企画・制作・調達する展覧会",
+        "difference": "巡回前提の一括パッケージで制作物・機材・企画を共有",
+        "effect": "施設側のコスト・工数削減や来場者数の数値は未記載"
+      },
+      "reason": "複数施設への共通パッケージ展開とB（資産転用・利用障壁解消）の構図は確認できるが、有償契約の根拠と顧客効果の数値が本文で確認できないため保留（収録候補として優先度高）",
+      "facts_confirmed": "2026-07-22提供開始発表、4施設の採用決定と会期、10億円目標[1]",
+      "todo": "施設側の費用負担形態（パッケージ料金か共催・収益配分か）、愛媛県美術館会期の来場者数、追加採用施設",
+      "current_status": "提供中",
+      "service_url": "https://www.toppan-vr.jp/shin-ukiyo-e/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.holdings.toppan.com/ja/news/2026/07/newsrelease260722_1.html",
+          "title": "TOPPAN、巡回型ハイブリッド展覧会サービスを提供開始",
+          "published": "2026-07-22",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス内容、活用資産、4施設採用決定と会期、売上目標"
+        }
+      ],
+      "fact_vs_inference_note": "B該当可能性・収録候補との評価は推論"
+    },
+    {
+      "company_code": "7911",
+      "entity": "TOPPAN株式会社",
+      "parent": "TOPPANホールディングス（7911）",
+      "entity_type": "子会社",
+      "business_name": "UCDisplay LIVE（非クラウド型自動通訳ディスプレイ）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-04-03",
+      "target_customer_problem": "公共・医療・金融機関の窓口：逐次翻訳のタイムラグと、クラウド翻訳による情報漏洩リスクで導入が進まない",
+      "offering_value": "既存の透明翻訳ディスプレイ「UCDisplay」シリーズに、端末内で完結する自動通訳機能を実装",
+      "revenue_model": "未確認",
+      "origin_assets": "UCDisplayシリーズ、自動通訳システムLiveTra",
+      "paid_evidence": "未確認。JR大月駅みどりの窓口へ正式導入（2026-10-05運用開始、実証を経て）[2]",
+      "scalability": "多言語サービス全体で2028年までに関連受注含め約20億円目標[1]",
+      "ingenuity": "",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "従来のUCDisplay（クラウド翻訳）",
+        "difference": "非通信の自動通訳機能の追加",
+        "effect": ""
+      },
+      "reason": "既存製品シリーズへの機能追加（非通信自動通訳の実装）であり、新規事業の要件を満たさない（除外）",
+      "facts_confirmed": "2026-04-03提供開始[1]、JR大月駅に正式導入[2]",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.holdings.toppan.com/ja/news/2026/04/newsrelease260407_2.html",
+          "title": "TOPPAN、非クラウド型自動通訳ディスプレイ「UCDisplay® LIVE」の提供を開始",
+          "published": "2026-04-07",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、既存シリーズへの機能実装、売上目標"
+        },
+        {
+          "id": 2,
+          "url": "https://www.holdings.toppan.com/ja/news/2026/10/newsrelease261005_1.html",
+          "title": "JR大月駅へ非通信型自動通訳ディスプレイ「UCDisplay®LIVE」を導入します",
+          "published": "2026-10-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "実証を経た正式導入"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
     {
       "company_code": "2432",
       "entity": "株式会社ディー・エヌ・エー（品質管理部）",
@@ -263,6 +680,297 @@
         }
       ],
       "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "6098",
+      "entity": "株式会社リクルート",
+      "parent": "リクルートホールディングス（6098）",
+      "entity_type": "子会社",
+      "business_name": "売上早期現金化サービス for SALON BOARD（美容サロン向け資金調達）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-05-13",
+      "target_customer_problem": "美容サロン事業者：少額・短期の資金ニーズがあるが、一般的な融資は書類作成・審査に時間がかかり、500万円以下の少額資金ニーズの約70%が未調達（リリース引用の調査値）",
+      "offering_value": "SALON BOARD上の予約・売上データに基づき将来の売上債権をリクルートが買い取り早期現金化。5万〜100万円、書類提出不要・オンライン完結・最短翌日入金、実売上に応じた定率精算",
+      "revenue_model": "売上債権の買取（手数料率等は未確認）",
+      "origin_assets": "ホットペッパービューティー／予約管理システムSALON BOARDに蓄積された予約・売上データ、Airペイ向け「Airキャッシュ」のノウハウ（ペイメントナビ記事見出しで言及、本文は有料会員限定で未読）",
+      "paid_evidence": "未確認。サービス開始は確認したが、手数料・料金の記載を本文で確認できず[1][2]",
+      "scalability": "ホットペッパービューティー利用顧客向け招待制の共通商品[1][2]。Airキャッシュの横展開の位置づけ（推論）",
+      "ingenuity": "（記載事実）融資審査書類の代わりに自社予約管理システムの売上データを用い、定率精算で売上が少ない月の負担を抑える[1][2]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "利用件数・取扱額の記載なし",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（予約・売上データを与信に利用）／利用障壁の解消（書類・審査）",
+        "comparison": "一般的な融資（書類作成・審査に時間）",
+        "difference": "SALON BOARDデータを基に書類不要・最短翌日入金・定率精算",
+        "effect": "顧客側の効果（利用数・調達額）は未確認"
+      },
+      "reason": "仕組みはB（自社データ転用・利用障壁解消）の有力候補だが、有料（手数料）根拠と利用実績が本文で確認できないため保留",
+      "facts_confirmed": "2026-05-13提供開始、対象・金額・精算方式・データ基盤[1][2]",
+      "todo": "手数料率・利用規約（公式サービスページ）、利用件数、Airキャッシュの実績推移",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://paymentnavi.com/paymentnews/174585.html",
+          "title": "ホットペッパービューティ顧客に「売上早期現金化サービス for SALON BOARD」提供（リクルート）",
+          "published": "2026-05-14",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始日、仕組み、金額、定率精算（後半は会員限定で未読）"
+        },
+        {
+          "id": 2,
+          "url": "https://voix.jp/business-cards/early-cash-service-salon-board/",
+          "title": "リクルートが美容サロン向けに売上早期現金化サービスを開始し事業支援を強化",
+          "published": "2026-05-13",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、特長、担当ユニットコメント"
+        }
+      ],
+      "fact_vs_inference_note": "B候補の評価とAirキャッシュ横展開の位置づけは推論"
+    },
+    {
+      "company_code": "6098",
+      "entity": "株式会社リクルート",
+      "parent": "リクルートホールディングス（6098）",
+      "entity_type": "子会社",
+      "business_name": "ホットペッパービューティーワーク（美容サロン求人）の完全成果報酬化",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "サービスは2023-02-27開始、料金体系変更は2026-02-26",
+      "target_customer_problem": "美容サロン：慢性的な人手不足と採用費負担",
+      "offering_value": "求人掲載を無料化し、成果報酬のみで利用可能に",
+      "revenue_model": "変更前：サービス利用料＋成果報酬／変更後：成果報酬のみ（成果報酬額は据え置き）",
+      "origin_assets": "ホットペッパービューティー掲載サロン基盤",
+      "paid_evidence": "成果報酬型の有料サービス[1]",
+      "scalability": "ホットペッパービューティー掲載サロン全体が対象[1]",
+      "ingenuity": "月額利用料廃止による導入障壁の低減",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "従来の利用料＋成果報酬",
+        "difference": "月額利用料の廃止",
+        "effect": "未確認"
+      },
+      "reason": "2023年開始の既存サービスの料金体系変更（実質的な値下げ）であり、新規事業の創出に当たらない（除外）",
+      "facts_confirmed": "2026-02-26に完全成果報酬型へ移行[1]",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "https://work.beauty.hotpepper.jp",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000003168.000011414.html",
+          "title": "『ホットペッパービューティーワーク』求人掲載無料化 完全成果報酬型で採用にかかる費用負担を軽減",
+          "published": "2026-02-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "料金体系の変更内容、サービス開始日"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "6098",
+      "entity": "株式会社リクルート（じゃらんnet）",
+      "parent": "リクルートホールディングス（6098）",
+      "entity_type": "子会社",
+      "business_name": "じゃらんふるさと納税クーポン（さとふる提携）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026年秋予定（2026-06-01発表時点）",
+      "target_customer_problem": "自治体：モノの返礼品では来訪につながりにくい",
+      "offering_value": "寄付先自治体指定地域の宿泊施設で使える旅行クーポン型返礼品をじゃらんnetで利用",
+      "revenue_model": "未確認",
+      "origin_assets": "じゃらんnetの宿泊予約基盤、自治体支援の知見",
+      "paid_evidence": "未確認（発表時点で開発中・提供予定）[1]",
+      "scalability": "さとふる掲載自治体への展開を想定（計画）",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "発表時点で提供予定のみ（「検討中・開発中」と明記）。提供開始は本文で確認できず、販売予定のみに該当（除外）。開始後に再確認の余地あり",
+      "facts_confirmed": "2026-06-01に提携と今秋提供開始予定を発表[1]",
+      "todo": "提供開始の有無、自治体の参加数",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000003201.000011414.html",
+          "title": "「じゃらんふるさと納税クーポン」「さとふる」と提携し、今秋より『じゃらんnet』にて提供開始",
+          "published": "2026-06-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提携、サービス概要、予定スケジュール"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "4324",
+      "entity": "株式会社電通（デンツウゲームセンター）",
+      "parent": "電通グループ（4324）",
+      "entity_type": "子会社",
+      "business_name": "生成AIを活用したPCゲーム「Verse of Birth」の製品化",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "未発売（2026年内販売予定→2026-11-26追記で2027年に延期）",
+      "target_customer_problem": "PCゲームユーザー",
+      "offering_value": "プレーヤーの入力語から一貫性あるオリジナルキャラクターを生成AIで創出（特許出願中）",
+      "revenue_model": "Steamでの販売（予定）",
+      "origin_assets": "社内横断のクリエイティブチーム（約200人）、広告で培った企画・体験設計、アドビとのパートナーシップ（Firefly）",
+      "paid_evidence": "販売開始前（2027年に延期）[1]",
+      "scalability": "",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "販売予定のみ（2027年に延期）のため除外",
+      "facts_confirmed": "Steam販売予定、2027年に延期[1]",
+      "todo": "発売後の販売実績",
+      "current_status": "未確認",
+      "service_url": "https://store.steampowered.com/app/4736800/Verse_of_Birth/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dentsu.co.jp/news/release/2026/0731-011073.html",
+          "title": "電通、生成AIを\"遊び\"に活用したPCゲームを製品化",
+          "published": "2026-07-31（2026-11-26追記）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "製品化・販売予定、延期の追記"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "4324",
+      "entity": "株式会社電通",
+      "parent": "電通グループ（4324）",
+      "entity_type": "子会社",
+      "business_name": "テレビ広告分析ダッシュボード「Rasta!」の放送局への提供",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-08-03（放送局への提供開始。社内本格導入は2025-08）",
+      "target_customer_problem": "放送局・広告主：視聴率だけでは視聴実態を捉えきれない",
+      "offering_value": "約1700万人規模の個人視聴データと生活者意識調査データを掛け合わせたダッシュボードを放送局に提供",
+      "revenue_model": "未確認",
+      "origin_assets": "STADIA360、COSMOS DATA、社内向けダッシュボードRasta!",
+      "paid_evidence": "未確認。提供先は視聴課金型テレビ広告「CONNECTED VIEW」のPoC中の放送局[1]",
+      "scalability": "",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "提供はPoC（実証）中の放送局向け運用基盤としてであり、機能拡充を伴う既存ツールの提供先拡大。実証段階・機能追加に該当するため除外",
+      "facts_confirmed": "機能拡充と放送局への提供開始、PoC運用基盤としての活用[1]",
+      "todo": "CONNECTED VIEWの正式商用化後の状況",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dentsu.co.jp/news/release/2026/0803-011074.html",
+          "title": "電通、テレビ広告分析ダッシュボード「Rasta!」を機能拡充し、放送局へ提供開始",
+          "published": "2026-08-03",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、データ基盤、PoCでの利用"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "4324",
+      "entity": "株式会社電通（電通ライブ、電通コンサルティングと共同）",
+      "parent": "電通グループ（4324）",
+      "entity_type": "子会社",
+      "business_name": "OPERATE 7（施設・街区の運用構想を設計前から組み込む価値向上・収益化支援）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-10-05",
+      "target_customer_problem": "都市開発の事業主体：完成後の運用・収益化を検討しないまま設計・施工が進み、イベント動線や広告媒体仕様が不足する",
+      "offering_value": "運用構想・法規制度・体験・収益装置・空間設備・運営システム・収支の7領域を開発初期から統合検討",
+      "revenue_model": "未確認",
+      "origin_assets": "電通の広告媒体・体験設計、電通ライブのイベント運営・空間活用、電通コンサルティングの事業性評価",
+      "paid_evidence": "未確認",
+      "scalability": "事業主体・設計事務所・建設会社・行政と連携し普及を図る（計画）",
+      "ingenuity": "（記載事実）従来の「全体構想→設計→施工→運営」に運用構想を前倒しで組み込む[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "従来の開発プロセス",
+        "difference": "運用構想を設計前に組み込む",
+        "effect": "未確認"
+      },
+      "reason": "コンサルティング型ソリューションで、有料提供・顧客実績・共通提供手順の実績が本文で確認できず保留（個別受託の性格が強い可能性）",
+      "facts_confirmed": "2026-10-05提供開始、3社の役割分担[1]",
+      "todo": "受注実績、料金体系",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.dentsu.co.jp/news/release/2026/1005-011108.html",
+          "title": "電通、施設・街区の価値向上と収益化を支援する「OPERATE 7」を本日提供開始",
+          "published": "2026-10-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、内容、体制"
+        }
+      ],
+      "fact_vs_inference_note": "個別受託の性格が強い可能性は推論"
     }
   ]
 }
