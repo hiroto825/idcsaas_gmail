@@ -1,0 +1,663 @@
+{
+  "batch": "06",
+  "companies": [
+    {
+      "code": "1925",
+      "name": "大和ハウス工業",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026/サービス提供開始/子会社新サービス）、共同通信PRワイヤー掲載リリース本文: Module DPDC販売開始(2025-12)、Module DPDC Fukushima着工(2026-01-06)、GWES特別プラン(2025-11-26)。MOKURIE全国展開(2026-05)・ドローン配送実証(2026-10)は検索結果のみで本文未読",
+      "remaining": "Module DPDCの顧客受注・引渡し実績（2026年内）; GWES特別プランの2026年契約実績; 大和リース・大和ライフネクスト等子会社の新規事業; 統合報告書2026の新規事業言及（WebSearch上限到達のため未調査）",
+      "official_site": "https://www.daiwahouse.co.jp/"
+    },
+    {
+      "code": "8801",
+      "name": "三井不動産",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、PR TIMES、MAG!C）、PR TIMES本文: mitaseru船橋セントラルキッチン(2026-07-30)、&CRUISE定期運航(2026-04-15)、三井みらいチャレンジャーズ(2026-05-29)、マイナビニュース(2026-08-03)、Impress Watch(2023-04-19)、ネットショップ担当者フォーラム(2025-11-25)、TECH+データセンター投資記事(2026-07-24)",
+      "remaining": "MAG!C発の他事業（2026年）; 31VENTURES・ワークスタイリング等の2026年数値; mitaseru売上・有料会員数の実績値",
+      "official_site": "https://www.mitsuifudosan.co.jp/"
+    },
+    {
+      "code": "8802",
+      "name": "三菱地所",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、HOMETACT、とまり木）、本文: BUSINESS NETWORK HOMETACT新会社(2026-04-08)、Impress Watch HOMETACT(2026-04-08)・注文住宅(2024-06-07)、Impress Watch とまり木2号店(2026-09-02)、三菱地所リリースPDF とまり木本格始動(2025-03-28)、BRIDGE記事(2024-01)。hometact.com は403で閲覧不可",
+      "remaining": "HOMETACTの料金・契約戸数の時系列; 丸の内の他の新事業提案制度発案件; 2026年統合報告書",
+      "official_site": "https://www.mec.co.jp/"
+    },
+    {
+      "code": "9020",
+      "name": "東日本旅客鉄道(JR東日本)",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業2026、ON1000、はこビュン、STATION WORK）、本文: Impress Watch はこビュンQuick(2026-03-02)・E3系荷物専用化(2025-12-09)、@DIME 荷物専用新幹線記事(日付メタ不明、2026-03-23開始を記載)、JREメディア ステーションブース記事(更新2025-04-08)。jreast.co.jp のプレスPDF（20251209_ho02, 20230615_ho01, 20261001stationwork 等）はAccess Denied(403)で本文未読",
+      "remaining": "ON1000発の米づくり新会社(2026-03-10発表)の本文確認（会社設立段階の可能性大）; はこビュン取扱量・売上の数値; STATION WORKの2026年日付付き情報; JRE BANK等; jreast.co.jpの一次資料",
+      "official_site": "https://www.jreast.co.jp/"
+    },
+    {
+      "code": "9005",
+      "name": "東急",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（社内起業家育成制度、新規事業2026、ルービー）、東急公式お知らせ/ニュース本文: ツギツギ5周年(2026-04-06、別紙PDF含む)、Hiire開業(2026)、ルービー新型モデル(2025-11-20)、ツクリテ・common・SHIBUYA PASS・東急エンタメイト・Shibuya TOQ Pass・東急沿線の仲介はタイトルのみ確認",
+      "remaining": "ルービーの2026年情報・店舗数推移; ツクリテ（世田谷区協定、有料性）とSHIBUYA PASS（有料・展開性）の本文精査; ツギツギの料金額・有料会員数",
+      "official_site": "https://www.tokyu.co.jp/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "8801",
+      "entity": "株式会社mitaseru JAPAN",
+      "parent": "三井不動産 (8801)",
+      "entity_type": "子会社",
+      "business_name": "プレミアム冷凍グルメ『mitaseru（ミタセル）』（名店レシピの製造代行・EC販売プラットフォーム）",
+      "verdict": "収録",
+      "region": "日本（国内EC。海外販売も展開とされる）",
+      "launch_date": "2023年4月本格サービス開始（2024年4月 mitaseru JAPAN設立）",
+      "target_customer_problem": "消費者: 名店・予約困難店の料理を自宅で手軽に食べたい。飲食店: 立地・客席数・人手不足で売上拡張が難しく、自前で通販商品を製造する人材・設備投資の負担が大きい",
+      "offering_value": "飲食店がレシピを提供し、mitaseru JAPANが食材仕入れ・専門シェフによる手作り調理・急速冷凍・販売を一括で担う。消費者は複数店舗の商品を1食単位で買い合わせでき、定期便（名店ごちそう便）も利用可能。2025年11月から飲食店製造品の買取販売モデルも追加",
+      "revenue_model": "消費者向けEC販売（単品例: 864円〜2,268円[2023]、1,458円〜29,970円[2025]）および定期便。売上の一部をレシピ提供店に還元",
+      "origin_assets": "三井不動産の商業施設（東京ミッドタウン、コレド室町等）・日本橋の街づくりで築いた飲食店とのネットワーク、物流施設MFLP船橋、グループのシニアレジデンス等の施設",
+      "paid_evidence": "商品ごとの税込価格を掲載した販売[3][4]、定期便サービスを中心に利用者数・販売数量が拡大と記載[1]",
+      "scalability": "共通の製造代行・販売手順で参画店舗を拡大: 開始時20店（2023-04-19時点21店）→50店舗・97商品（2025-11）→57店舗・112商品（2026-07）[1][2][3][4]。関西・関東2拠点の製造体制、グループ施設（パークウェルステイト2施設、MFLP船橋&GATE）にも提供[1]",
+      "ingenuity": "一般的な『監修商品』ではなく飲食店提供のレシピを専用キッチンで再現し、製造から販売までを代行することで、飲食店は人材確保・設備投資なしに店舗外の売上機会を得られる[3]。デベロッパーのテナント網を商品調達網に転用",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "有料顧客数拡大（参考）",
+        "evidence": "参画店舗数 20店（サービス開始時）→57店舗・112商品（2026年7月時点）[2]。会員数は『2026年度は前年比200%の見込み』と代表談（見込み値で有料会員か不明）[2]。売上・有料会員数の実数は未確認",
+        "period": "2023年4月〜2026年7月"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "取引・提供構造の変更／自社資産の転用",
+        "comparison": "飲食店自らが通販商品を製造する方式、一般的な監修商品",
+        "difference": "レシピ提供のみで、仕入れ・調理・冷凍・販売をmitaseru側が一括代行し売上の一部を還元[2][3]",
+        "effect": "飲食店は人材確保・設備投資の負担なく事業拡大が可能（記事上の説明）[3]。参画店舗は57店まで拡大[2]"
+      },
+      "reason": "基本条件1-5を満たす（三井不動産設立の子会社、有料EC販売、共通手順で多店舗展開、取引構造の変更を本文で確認）。2026年情報あり[1][2]。B該当。他社示唆: 不動産テナント網を『供給側（飲食店）の生産・販売代行』に転用し、店舗の物理制約を外す",
+      "facts_confirmed": "上記",
+      "todo": "売上高・有料会員数の時系列、レシピ提供店への還元率、MAG!C発案件であることの直接記載（プレスリリース末尾にMAG!C制度説明が付記されているのみ）",
+      "current_status": "提供中",
+      "service_url": "未確認（公式オンラインストアURLは本文で特定できず）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000001101.000051782.html",
+          "title": "プレミアム冷凍グルメ「mitaseru」、船橋に新たなセントラルキッチンを開設（三井不動産）",
+          "published": "2026-07-30",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "子会社設立主体、57店舗・112商品、定期便中心に利用者・販売数量拡大、グループ施設提供、MAG!C制度説明"
+        },
+        {
+          "id": 2,
+          "url": "https://news.mynavi.jp/article/20260803-4771184/",
+          "title": "三井不動産が冷食業界へ? 名店の味を支える「mitaseru船橋セントラルキッチン」に潜入（マイナビニュース）",
+          "published": "2026-08-03",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "一括代行と売上の一部還元、開始時20店→57店、会員数前年比200%見込み"
+        },
+        {
+          "id": 3,
+          "url": "https://www.watch.impress.co.jp/docs/news/1494798.html",
+          "title": "三井不動産、お取り寄せ冷凍食グルメ「ミタセル」本格展開（Impress Watch）",
+          "published": "2023-04-19",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2023年4月本格開始、21店、監修商品との違い、飲食店の設備投資負担なし、価格例"
+        },
+        {
+          "id": 4,
+          "url": "https://netshop.impress.co.jp/n/2025/11/25/15179",
+          "title": "mitaseruリニューアル関連記事（ネットショップ担当者フォーラム）",
+          "published": "2025-11-25",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "50店舗・97商品、商品価格、商品仕入れ販売モデル追加、2030年事業規模50億円目標"
+        }
+      ],
+      "fact_vs_inference_note": "『テナント網の転用』は記事記載（三井不動産グループが築いた飲食店とのコネクション）に基づく評価。飲食店側の効果は記事上の説明で定量値なし。MAG!C発との判断はリリース末尾の制度説明からの推定で未確認"
+    },
+    {
+      "company_code": "8802",
+      "entity": "三菱地所株式会社",
+      "parent": "三菱地所 (8802)",
+      "entity_type": "自社",
+      "business_name": "休養室の企業間シェアリング事業『とまり木』",
+      "verdict": "収録",
+      "region": "日本（東京・丸の内エリア: 大手町ビル、新東京ビル）",
+      "launch_date": "2023年10月試験運用、2025年4月1日本格始動（事業化）。2号店 2026年10月1日開業",
+      "target_customer_problem": "法人（特に人事・総務）: 休養室は法的設置義務があるが、利用申請のハードル・会議室兼用などで使いづらく、小規模企業は自前設置が難しい。従業員: 体調不良・疲労を抱えて働くプレゼンティーイズム",
+      "offering_value": "複数企業で共有する休養室。契約企業の従業員が勤務時間中に15分程度のマッサージチェア・仮眠チェアによるパワーナップ、ストレッチ指導、体調不良時の休養室（最長1時間）を利用可能",
+      "revenue_model": "法人契約の月額固定料金（従業員50人未満 50,000円/社・月（税別）〜、従業員数に応じた固定料金）[1][2]",
+      "origin_assets": "三菱地所の丸の内オフィスビル（大手町ビル・新東京ビル）とテナント企業基盤。三菱地所グループの新事業提案制度から生まれた[2]",
+      "paid_evidence": "利用料金 50,000円/社・月（税別）〜を公表[1][2]。契約企業約20社[1]",
+      "scalability": "同一の料金体系・サービスで2号店（新東京ビル店、2026-10-01）を開業し、丸の内エリアで出店拡大方針[1]。契約企業約20社[1]",
+      "ingenuity": "企業ごとに休養室を設置する代わりに、ビル内の1拠点を複数企業で共有し、休養（マイナス→ゼロ）とチャージ（生産性向上）の両機能を月額固定で提供。設置義務のない50人未満企業も利用可能",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "有料顧客数（参考）",
+        "evidence": "契約企業約20社、利用者9,000人超（2025年4月事業化から約1年半、2026年9月時点）[1]。試験運用期の延べ利用者8,000人超（2025年3月時点）[2]、トライアル契約23社（2024年1月時点）[3]。同定義の2時点比較ができず契約社数の増加は確認できないためAとはしない",
+        "period": "2024年1月〜2026年9月"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "利用障壁の解消（費用・設備・場所）／自社資産の転用",
+        "comparison": "企業ごとの専用休養室（法定設置、会議室・ロッカー兼用、利用申請が必要）",
+        "difference": "オフィスビル内の休養室を企業間で共有し、月額固定料金で利用、人事への申請不要で従業員が直接利用[2][3]",
+        "effect": "自社で設置困難な50人未満企業も利用（トライアル23社の半数が50人未満[3]）。企業から『費用対効果がよい』『出社率を高める効果』等の声（三菱地所発表）[2]"
+      },
+      "reason": "基本条件1-5を満たす（自社新事業提案制度発、料金公表の法人契約、同一形態で2号店展開、共有化による利用障壁解消）。2026年情報あり[1]。B該当。他社示唆: 法定設備を企業間シェアに置き換え、ビルの付加価値サービスとして課金",
+      "facts_confirmed": "上記",
+      "todo": "新東京ビル店の料金同一性（本文は50人未満料金のみ記載）、契約企業数の推移、50人以上の料金",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.watch.impress.co.jp/docs/news/2137729.html",
+          "title": "会社で15分仮眠やストレッチ 三菱地所、有楽町にシェア型リカバリールーム（Impress Watch）",
+          "published": "2026-09-02",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2号店開業、料金、2025年4月事業化、利用者9,000人超、契約約20社"
+        },
+        {
+          "id": 2,
+          "url": "https://dcu5wktmv85os.cloudfront.net/news/mec250328_tomarigi/mec250328_tomarigi.pdf",
+          "title": "休養室の企業間シェアリング事業「とまり木」本格始動（三菱地所リリース）",
+          "published": "2025-03-28",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "新事業提案制度発、2023年10月試験運用、延べ8,000人超、料金、休養室の課題、企業の声"
+        },
+        {
+          "id": 3,
+          "url": "https://thebridge.jp/2024/01/mec-tomarigi-01booster",
+          "title": "あなたの会社に休養室、ありますか？——三菱地所の新規事業「とまり木」（BRIDGE）",
+          "published": "2024-01（URLより）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "トライアル契約23社のうち半数が50人未満企業、企業契約モデル"
+        }
+      ],
+      "fact_vs_inference_note": "顧客効果は三菱地所の発表・取材記事上の声で定量検証なし。公開日[2]はURLの日付から推定、[3]は年月のみ"
+    },
+    {
+      "company_code": "9020",
+      "entity": "東日本旅客鉄道株式会社（JR東日本グループ、ジェイアール東日本物流等）",
+      "parent": "東日本旅客鉄道 (9020)",
+      "entity_type": "自社",
+      "business_name": "列車荷物輸送サービス『はこビュン』（はこビュンQuick、当日ホテル配送、大口・荷物専用新幹線）",
+      "verdict": "収録",
+      "region": "日本（東北・北海道・上越・北陸新幹線沿線〜東京）",
+      "launch_date": "2021年展開開始[2]。2025年4月 大口輸送開始、2026年3月2日 Quick等のオンライン事前予約開始[1]、2026年3月23日 荷物専用新幹線の定期運行開始[2]",
+      "target_customer_problem": "地方の生産者・事業者や個人: トラックドライバー不足（2024年問題）による輸送力制約・運賃上昇、急ぎの荷物を当日中に届けたいニーズ",
+      "offering_value": "新幹線・在来線特急の輸送力で荷物を輸送。Quickは発車30分前（一部60分前）までの駅カウンター持込みで速達輸送、駅から当日ホテル配送、E3系1編成を荷物専用化した定期運行（最大17.4t/約1,000箱）",
+      "revenue_model": "荷物単位の運賃（例: Quick 1号サイズ 東京=新函館北斗 1,530円、その他区間1,010円、当日ホテル配送 140cmサイズ1,800円等）[1]。大口輸送の料金は未確認",
+      "origin_assets": "新幹線・特急列車の輸送力（座席・車両）、車両センター、駅カウンター、グループ物流会社",
+      "paid_evidence": "区間・サイズ別の利用料金を掲載[1]",
+      "scalability": "東京と新函館北斗・新青森・盛岡・仙台・新潟・長野・金沢の各駅間で共通メニュー（Quick）を提供、オンライン予約で受付共通化[1]。荷物専用新幹線の平日定期運行[2][3]。農産物・水産物・医療品・電子部品等の輸送実績品目（検索結果記載・本文未確認）",
+      "ingenuity": "旅客輸送用の新幹線の輸送力・車両を物流に転用し、トラックや航空と異なる『発車30分前持込み・当日着』の速達輸送を駅窓口ベースで提供。需要増に合わせ1編成を荷物専用化し、カゴ台車のまま積載・AGV搬送で荷役を効率化[2][3]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "取扱個数・売上・顧客数の数値は本文で未確認",
+        "period": ""
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "自社資産の転用",
+        "comparison": "トラック輸送等の従来の陸上輸送",
+        "difference": "旅客新幹線・特急の輸送力を荷物輸送に転用し、駅カウンターで発車30分前まで受付[1]。専用編成で最大17.4t（約1,000箱）を平日定期輸送[2][3]",
+        "effect": "当日中の速達輸送・ホテル当日配送が可能[1]。トラック輸送力不足下での地方産品の輸送手段拡大（記事上の説明）[2]"
+      },
+      "reason": "基本条件を満たす（自社事業、料金公表の有料輸送、複数駅で共通メニュー、2026年に専用編成・予約システムで拡充）。2026年情報あり[1][2]。B該当（旅客インフラの物流転用）。A未確認",
+      "facts_confirmed": "上記",
+      "todo": "jreast.co.jpの一次資料（Access Deniedで未読）による提供主体・取扱実績の確認; 大口輸送の料金体系; 取扱量の推移",
+      "current_status": "提供中",
+      "service_url": "https://www.jrbutsuryu.jregroup.ne.jp/business/hakobyun.html（記事[2]に記載、本文未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.watch.impress.co.jp/docs/news/2089817.html",
+          "title": "新幹線輸送「はこビュン Quick」、オンライン事前予約対応（Impress Watch）",
+          "published": "2026-03-02",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "Quick・当日ホテル配送の内容、区間、料金、オンライン予約開始"
+        },
+        {
+          "id": 2,
+          "url": "https://dime.jp/genre/2097736/",
+          "title": "JR東日本が荷物専用新幹線の運用を開始、高まる列車荷物輸送サービス「はこビュン」への期待（@DIME）",
+          "published": "不明（本文に2026年3月23日運行開始と記載）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "2021年展開開始、2025年4月大口輸送、荷物専用新幹線の諸元、ドライバー不足の背景"
+        },
+        {
+          "id": 3,
+          "url": "https://www.watch.impress.co.jp/docs/news/2069873.html",
+          "title": "JR東日本、E3系新幹線を貨物専用化 「はこビュン」強化で定期運行（Impress Watch）",
+          "published": "2025-12-09",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "E3系7両の改造内容、最大17.4t、AGV導入"
+        }
+      ],
+      "fact_vs_inference_note": "『トラック比の優位』は記事の背景説明と速達性からの評価で、顧客側の定量効果は未確認。[2]の公開日は不明のため2026年情報としては[1]を根拠とする"
+    },
+    {
+      "company_code": "9005",
+      "entity": "東急株式会社",
+      "parent": "東急 (9005)",
+      "entity_type": "自社",
+      "business_name": "定額制宿泊サービス『ツギツギ』",
+      "verdict": "収録",
+      "region": "日本（全国475施設）",
+      "launch_date": "2021年4月5日提供開始（実証）、2023年5月正式事業化",
+      "target_customer_problem": "生活者: 宿泊が週末・連休に集中し特別なものになっている。宿泊施設: 平日等オフピークの未稼働客室",
+      "offering_value": "月額で宿泊ポイント（2泊・5泊・14泊プラン）を購入し、全国450以上の提携ホテルを自由に選んで泊まれる。日〜木曜は『日〜木ポイント』（1泊10pt）、全曜日チケットあり、同伴者1名無料、余った泊数の繰越可",
+      "revenue_model": "月額プラン課金（2泊・5泊・14泊の3プラン、2泊プランは3カ月以上継続条件）。金額は未確認",
+      "origin_assets": "東急ホテルズ等のグループホテル（開始時39施設）、交通事業者としての連携網。社内起業家育成制度（2015年創設）発",
+      "paid_evidence": "有料会員＝いずれかのプランを利用中の会員と定義し、宿泊プランを販売[1]",
+      "scalability": "提携施設 39（2021）→475施設（2026-04-06時点）、航空・鉄道・レンタカー・地域事業者と連携[1]",
+      "ingenuity": "都度予約の宿泊を月額ポイント制に変え、日〜木曜宿泊を低ポイントにすることで平日・オフピーク需要を作り、提携ホテルの未稼働客室活用につなげる",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "会員数・提携施設数（参考）",
+        "evidence": "会員数33万人超（無料会員を中心とする登録者数、2026-04-06時点）、提携施設39→475施設（2021年4月→2026年4月）[1]。有料会員数・売上は未確認のためAとしない",
+        "period": "2021年4月〜2026年4月"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "収益モデルの変更",
+        "comparison": "都度払いの宿泊予約（週末・連休集中）",
+        "difference": "月額定額でポイントを購入し、日〜木曜宿泊を低ポイント化、同伴者無料・繰越あり[1]",
+        "effect": "利用者は平日に気軽に宿泊、宿泊施設は未稼働客室を活用（東急の説明、定量値なし）[1]"
+      },
+      "reason": "基本条件を満たす（社内起業家育成制度発の自社事業、有料プラン販売、共通プランで全国475施設に展開、課金体系の変更）。2026年一次情報あり[1]。B該当。他社示唆: 宿泊の課金単位を月額ポイントに変え曜日別ポイントで需要を平準化",
+      "facts_confirmed": "上記",
+      "todo": "プラン料金、有料会員数の推移、提携施設側の効果データ（tsugitsugi.comは401/403で閲覧不可）",
+      "current_status": "提供中",
+      "service_url": "https://tsugitsugi.com/（本文閲覧不可）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyu.co.jp/company/information/pdf/20260406_tsugitsugi_d.pdf",
+          "title": "定額宿泊サービス「ツギツギ」サービス提供開始５周年を記念しておトクなキャンペーンを実施！（東急、別紙含むPDF）",
+          "published": "2026-04-06",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "社内起業家育成制度発、2023年5月事業化、会員33万人超（無料中心）、施設39→475、3プラン、有料会員定義、日〜木ポイント"
+        },
+        {
+          "id": 2,
+          "url": "https://www.tokyu.co.jp/company/information/detail/60791.html",
+          "title": "同上（東急お知らせページ）",
+          "published": "2026-04-06（PDF記載日）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "同上"
+        }
+      ],
+      "fact_vs_inference_note": "収益モデルの独自性評価は推論。同種の定額宿泊サービスは他社にも存在するため、独自性はB基準の『課金体系変更』としての判断に留まる"
+    },
+    {
+      "company_code": "1925",
+      "entity": "大和ハウス工業株式会社",
+      "parent": "大和ハウス工業 (1925)",
+      "entity_type": "自社",
+      "business_name": "モジュール型データセンター商品『Module DPDC』",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年1月5日販売開始（2025年12月発表）",
+      "target_customer_problem": "DC事業者・企業・大学: 建屋型DCは土地選定〜建設・特別高圧引込みに5年以上かかり、首都圏・関西圏に集中",
+      "offering_value": "工業化建築技術による鉄骨造モジュールDC（1モジュール約200㎡、約1,000㎡の用地から建設可）。既存の高圧受電インフラで運用、サーバーラック・電気・空調一式のオールインワンパッケージ、契約から引渡し約1年",
+      "revenue_model": "建物・設備の販売（価格未確認）",
+      "origin_assets": "創業以来の工業化建築技術、大和リースの工場、全国事業所網",
+      "paid_evidence": "販売開始の発表[1]。顧客との受注・契約は未確認（第一弾は自社協業のショールーム[2]）",
+      "scalability": "標準化モジュール商品（共通仕様）[1]。顧客実績は未確認",
+      "ingenuity": "DCを工業化・モジュール化し、特別高圧ではなく高圧受電で運用可能にして地方・小規模でも約1年で整備（自社説明）[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用／利用障壁の解消（候補）",
+        "comparison": "一般的な建屋型DC（5年以上）",
+        "difference": "工場製作モジュール・高圧受電・一式パッケージで約1年[1]",
+        "effect": "顧客での実効果は未確認"
+      },
+      "reason": "販売開始は確認できるが、2026年に顧客受注・引渡しの事実を確認できず、効果は自社説明のみのため保留",
+      "facts_confirmed": "2026-01-05販売開始、2026-01-07ショールーム『Module DPDC Fukushima』着工（RUTILEA・タイズAIと協業、2026年5月上旬公開予定）",
+      "todo": "顧客受注・竣工事例、価格帯",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://kyodonewsprwire.jp/release/202512050479",
+          "title": "モジュール型データセンター商品「Module DPDC」販売開始（大和ハウス工業）",
+          "published": "2025-12（本文日付未表示、検索結果では2025-12-08）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "販売開始日、商品仕様、約1年での引渡し"
+        },
+        {
+          "id": 2,
+          "url": "https://kyodonewsprwire.jp/release/202601061972",
+          "title": "データセンターショールーム「Module DPDC Fukushima」着工（大和ハウス工業）",
+          "published": "2026-01-06（URL・本文の着工日から推定）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "第一弾はショールーム"
+        }
+      ],
+      "fact_vs_inference_note": "B候補の評価は推論。効果は自社説明"
+    },
+    {
+      "company_code": "1925",
+      "entity": "大和ハウス工業株式会社・大和ハウスプロパティマネジメント株式会社",
+      "parent": "大和ハウス工業 (1925)",
+      "entity_type": "子会社",
+      "business_name": "物流施設テナント向け『GWES』DPL・DPI向け特別プラン",
+      "verdict": "保留",
+      "region": "日本（大和ハウス工業運営の物流施設DPL・DPI）",
+      "launch_date": "2025年11月26日",
+      "target_customer_problem": "物流施設テナント: 物流DXの初期投資負担",
+      "offering_value": "GROUND社開発の物流施設統合管理システムGWESを初期投資・ライセンス購入なしで導入できるプラン。複数拠点の一元管理",
+      "revenue_model": "建物規模に応じた月額利用料（可視化プラン150円/坪/月、可視化＋最適化プラン200円/坪/月）",
+      "origin_assets": "大和ハウス工業の物流施設網とPM会社のテナント契約関係",
+      "paid_evidence": "坪単価の月額料金を公表[1]",
+      "scalability": "全国のDPL・DPI入居テナントが対象[1]。契約実績は未確認",
+      "ingenuity": "他社システムを施設オーナー側が利用許諾を受け、PM会社経由で坪単価月額課金に変換（初期投資不要）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（候補）",
+        "comparison": "GWESのライセンス購入・初期投資",
+        "difference": "坪単価の月額制で初期投資不要",
+        "effect": "未確認"
+      },
+      "reason": "2026年対象期間内の情報が未確認。システム自体は他社（GROUND）開発で、単なる再販との区別に追加根拠が必要なため保留",
+      "facts_confirmed": "2025-11-26提供開始、料金体系、契約スキーム（大和ハウス工業⇔GROUND利用許諾、大和ハウスPM⇔テナント利用契約）",
+      "todo": "2026年の導入実績、施設賃貸との組み合わせ条件",
+      "current_status": "未確認",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://kyodonewsprwire.jp/release/202511269831",
+          "title": "大和ハウス工業が運営する物流施設の入居テナント企業向けに 統合管理システム「GWES」の提供を開始",
+          "published": "2025-11-26（本文記載の開始日）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "料金、契約スキーム、対象"
+        }
+      ],
+      "fact_vs_inference_note": "再販該当性は判断保留"
+    },
+    {
+      "company_code": "8801",
+      "entity": "三井不動産株式会社",
+      "parent": "三井不動産 (8801)",
+      "entity_type": "自社",
+      "business_name": "舟運プロジェクト『&CRUISE』（フル電動旅客船 Nihonbashi e-LINER 定期航路）",
+      "verdict": "保留",
+      "region": "日本（東京・日本橋〜豊洲）",
+      "launch_date": "2026年1月プロジェクト始動、2026年4月26日定期運航開始",
+      "target_customer_problem": "日本橋・豊洲間の移動・観光",
+      "offering_value": "フル電動旅客船による日本橋・豊洲間片道約25分の定期航路",
+      "revenue_model": "乗船運賃（キャンペーン期間 大人900円、6月以降 大人1,000〜1,500円）。運航は観光汽船興業、三井不動産は船主",
+      "origin_assets": "日本橋再開発・日本橋リバーウォーク、ららぽーと豊洲",
+      "paid_evidence": "運賃設定と乗船券販売開始[1]",
+      "scalability": "現状1航路。他航路・他地域への共通展開は未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "有料提供は確認できるが単一航路で展開性（基本条件4）と、三井不動産の役割が船主に留まる点の事業性評価に根拠不足のため保留",
+      "facts_confirmed": "2026-04-26定期運航開始、運賃、運航主体",
+      "todo": "航路拡大計画・実績、三井不動産の収益モデル（船舶賃貸か運航収入か）",
+      "current_status": "提供中",
+      "service_url": "https://www.suitown.jp/cruise/271/（本文記載、未閲覧）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000001033.000051782.html",
+          "title": "三井不動産の舟運プロジェクト『&CRUISE』フル電動旅客船「Nihonbashi e-LINER」4月26日より定期運航開始",
+          "published": "2026-04-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "運航開始・運賃・運航主体"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "8802",
+      "entity": "株式会社HOMETACT",
+      "parent": "三菱地所 (8802)",
+      "entity_type": "子会社",
+      "business_name": "総合スマートホームサービス『HOMETACT』",
+      "verdict": "保留",
+      "region": "日本（全国44都道府県）",
+      "launch_date": "2021年11月提供開始（三菱地所）、2026年4月1日 会社分割により新会社で事業開始",
+      "target_customer_problem": "デベロッパー・賃貸事業者・居住者: 複数メーカーの住宅設備・家電を横断操作できない、物件価値向上",
+      "offering_value": "複数メーカー（連携30社、200種類以上）の住設・家電を1つのアプリ・スマートスピーカーで横断操作・管理。エネルギーマネジメント、コンサルティング",
+      "revenue_model": "未確認（B to B to C。料金は本文で確認できず）",
+      "origin_assets": "三菱地所の住宅事業",
+      "paid_evidence": "未確認（契約戸数6,800戸（2025年末）、導入企業200社の記載はあるが料金・有料契約の根拠は本文で未確認）",
+      "scalability": "導入企業200社、44都道府県、新築・既築・賃貸・分譲・戸建等の多様なアセット[2]",
+      "ingenuity": "メーカー横断のオープンプラットフォーム。導入賃貸物件で賃料を最大30%超アップできた例があるとされる[2]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "契約戸数（参考）",
+        "evidence": "契約戸数6,800戸（2025年末時点）[1]、導入企業200社（2026年4月）[2]。比較時点・有料内訳は未確認",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "有料提供の根拠（料金・有料契約）を本文で確認できず、契約戸数の2時点比較もないため保留",
+      "facts_confirmed": "2026-04-01新会社事業開始、2032年度に契約戸数20万戸・売上100億円目標",
+      "todo": "料金体系、契約戸数の推移（hometact.comは403で閲覧不可）",
+      "current_status": "提供中",
+      "service_url": "https://www.hometact.com/（403で閲覧不可）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://businessnetwork.jp/article/33943/",
+          "title": "三菱地所がスマートホームの新会社「HOMETACT」 サービス契約戸数20万戸目指す（BUSINESS NETWORK）",
+          "published": "2026-04-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "新会社、契約戸数6,800戸（2025年末）、目標"
+        },
+        {
+          "id": 2,
+          "url": "https://www.watch.impress.co.jp/docs/news/2100153.html",
+          "title": "三菱地所、スマートホーム事業新会社「HOMETACT」（Impress Watch）",
+          "published": "2026-04-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "連携30社・200種類以上、44都道府県、導入企業200社、賃料最大30%超アップ例"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9020",
+      "entity": "東日本旅客鉄道株式会社（JR東日本ビルディング）",
+      "parent": "東日本旅客鉄道 (9020)",
+      "entity_type": "自社",
+      "business_name": "駅ナカシェアオフィス『STATION WORK』（STATION BOOTH等）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（本文で確認できず）",
+      "target_customer_problem": "移動中のビジネスパーソン・法人: 駅周辺で短時間の個室作業場所",
+      "offering_value": "駅構内等の個室ブース型コワーキング（15分単位）",
+      "revenue_model": "従量課金（1人用基本料金330円（税込）/15分、2025年5月1日からの料金）[1]、法人契約",
+      "origin_assets": "駅空間・駅ビル",
+      "paid_evidence": "料金掲載[1]",
+      "scalability": "拠点数の記載は検索結果のみ（本文未確認）",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026年対象期間内の日付付き情報を本文で確認できなかった（jreast.co.jpの2026年10月付法人向けPDFはAccess Deniedで閲覧不可）ため保留",
+      "facts_confirmed": "ステーションブース料金330円/15分（2025年5月〜）",
+      "todo": "2026年の拠点数・会員数、提供開始時期",
+      "current_status": "提供中",
+      "service_url": "https://www.stationwork.jp/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://media.jreast.co.jp/articles/283",
+          "title": "新宿駅周辺の個室作業スペース「ステーションブース」駅周辺9か所をすべて紹介（JREメディア）",
+          "published": "2025-04-08（更新日）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "料金、会員専用拠点"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9005",
+      "entity": "東急株式会社",
+      "parent": "東急 (9005)",
+      "entity_type": "自社",
+      "business_name": "機能特化型個室シェアサービス『ルービー』",
+      "verdict": "保留",
+      "region": "日本（東急線沿線中心）",
+      "launch_date": "2024年6月正式事業化（社内起業家育成制度）",
+      "target_customer_problem": "生活者: 趣味（音楽・フィットネス・シアター等）の部屋を持ちたいが住宅に余裕がない",
+      "offering_value": "スマートフォンで予約し都度利用できる従量課金制の趣味特化型個室。インスタントハウス型ユニットで狭小地にも設置",
+      "revenue_model": "従量課金（料金額は未確認）",
+      "origin_assets": "東急沿線の遊休地・駅周辺用地",
+      "paid_evidence": "『従量課金制』の記載[1]",
+      "scalability": "複数店舗展開（店舗数は未確認）",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "確認できた最新情報が2025年11月で、2026年の対象期間内情報を本文で確認できていないため保留",
+      "facts_confirmed": "2025-11-25 新型モデル店舗『ルービーあざみ野ネクサス』開業発表",
+      "todo": "2026年の店舗数・利用実績",
+      "current_status": "未確認",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyu.co.jp/company/information/detail/59541.html",
+          "title": "東急の機能特化型個室シェアサービス「ルービー」とLIFULL ArchiTechがインスタントハウスの新型モデルを共同開発",
+          "published": "2025-11-20（PDF名より推定）",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "従量課金制、新型モデル店舗"
+        },
+        {
+          "id": 2,
+          "url": "https://www.tokyu.co.jp/company/information/pdf/20260406_tsugitsugi_d.pdf",
+          "title": "ツギツギ5周年リリース別紙（社内起業家育成制度の事業化案件一覧）",
+          "published": "2026-04-06",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "2024年6月ルービー事業化"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "9005",
+      "entity": "東急株式会社",
+      "parent": "東急 (9005)",
+      "entity_type": "自社",
+      "business_name": "セルフオーベルジュ型プライベートヴィラ『Hiire』",
+      "verdict": "除外",
+      "region": "日本（静岡県伊豆高原）",
+      "launch_date": "2026年3月14日開業",
+      "target_customer_problem": "火を囲む滞在を準備の手間なく楽しみたい旅行者",
+      "offering_value": "囲炉裏・サウナ・温泉付き一棟貸しヴィラ全3棟",
+      "revenue_model": "宿泊料（金額未確認）",
+      "origin_assets": "東急グループの伊豆高原での事業基盤。社内起業家育成制度第10号案件",
+      "paid_evidence": "宿泊施設として開業[1]（料金は本文未確認）",
+      "scalability": "単一施設（3棟）。『まずは伊豆高原から』とあり他地域展開は将来計画のみ[1]",
+      "ingenuity": "",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "単一拠点の宿泊施設で、複数地域へ展開する共通の提供実績がなく将来計画のみ（基本条件4不充足）",
+      "facts_confirmed": "2026-03-14開業、全3棟",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "未確認",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.tokyu.co.jp/company/news/detail/60191.html",
+          "title": "伊豆高原にセルフオーベルジュ型プライベートヴィラ「Hiire」をオープン（東急）",
+          "published": "2026（本文に2026年3月14日開業と記載、発表日不明）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "第10号案件、全3棟、伊豆高原から"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    }
+  ]
+}
