@@ -24,6 +24,22 @@
       "checked_scope": "WebSearch（EARTHBRAIN スマコン2026実績、コマツ新規事業2026、スマコン累計導入現場2026、AHS累計1000台、Retrofit価格）；本文確認: コマツ newsroom 2026-07-08(シンガポール)、2024-03-14(AHS700台)、MONOist 2026-05-12(AHS1000台)、EARTHBRAIN 2023-08-23(3DMG Flex)・2024-03-26(名称変更)。WebSearch上限到達によりKomatsu Report 2026本文、EARTHBRAIN『工事書類AI』(2026-04)・自律施工(AIM社)は未確認",
       "remaining": "スマコン3Dマシンガイダンスの価格/有料契約根拠、Komatsu Report 2026のソリューション事業数値、EARTHBRAIN工事書類AI(2026-04-01提供開始とされる)の料金・実績、AHSの事業単体売上",
       "official_site": "https://www.komatsu.jp/"
+    },
+    {
+      "code": "6367",
+      "name": "ダイキン工業",
+      "status": "一部調査",
+      "checked_scope": "ダイキン工業ニュースリリース一覧（daikin.co.jp/press 2026年8〜11月、daikin.com/press 2026年1〜11月の見出し全件）、本文確認: 2026-06-16 TOKYO COOL PROJECT、2026-08-26 LiLz出資、2026-11-06 PFAS破壊技術、2026-11-11 DC冷却リファレンス、2026-08-28 統合報告書発行、2026-05-12 FUSION30（英語版要約のみ）。WebSearch上限到達のため検索による候補探索（空調サブスク・タンザニア等の新事業）は未実施",
+      "remaining": "統合報告書2026・FUSION30本文の新規事業記載、空調サブスク等サービス型事業（国内・アフリカ）の2026年情報と有料性、工場・プラント向けソリューション事業の具体的商品",
+      "official_site": "https://www.daikin.co.jp/"
+    },
+    {
+      "code": "6326",
+      "name": "クボタ",
+      "status": "一部調査",
+      "checked_scope": "クボタ ニュースリリース一覧JSON（2026年1〜11月全見出し）、本文確認: 2026-07-27 K-RIS、2026-09-17 排水機場運転計画シミュレーター、2026-03-05 フィリピンJCM、中期経営計画2030(2026-02-13 PDF キーワード検索)、KSAS公式サイト料金表示。WebSearch上限到達のため外部記事検索は未実施",
+      "remaining": "KSASの会員数・有料会員推移（クボタレポート2026）、K-RISの有料化（2027年8月以降）、排水機場シミュレーターの料金・受注、JCMクレジットの登録・販売、2026-07-22 大気から飲み水を造る装置（実証）",
+      "official_site": "https://www.kubota.co.jp/"
     }
   ],
   "cases": [
@@ -418,6 +434,259 @@
         }
       ],
       "fact_vs_inference_note": "新規事業性の評価は推論"
+    },
+    {
+      "company_code": "6367",
+      "entity": "ダイキン工業（三井不動産と共同）",
+      "parent": "ダイキン工業(6367)",
+      "entity_type": "自社",
+      "business_name": "屋外用エアコン「OUTER TOWER」による都市暑熱対策（TOKYO COOL PROJECT）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-06-11〜2026-09-30 東京ミッドタウン八重洲に2台設置（第1弾）",
+      "target_customer_problem": "都市部の屋外空間の猛暑・熱中症リスク、来街者の快適性",
+      "offering_value": "屋外用エアコンで屋外空間を冷却",
+      "revenue_model": "未確認",
+      "origin_assets": "ダイキンの空調技術（屋外用エアコン）",
+      "paid_evidence": "未確認（共同プロジェクトとしての期間限定設置）",
+      "scalability": "他施設・エリアへの展開可能性を『検討』[1]（計画）",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "特定施設での約3.5カ月の期間限定設置で、得られた知見で今後の展開を検討する段階（実証的取り組み・単発）であり、有料提供・共通の販売方法も確認できないため除外",
+      "facts_confirmed": "2026-06-16発表、OUTER TOWER 2台、2026-06-11〜09-30",
+      "todo": "OUTER TOWERの販売・レンタル実績（別途確認すれば別案件として再評価可）",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.daikin.com/press/2026/20260616",
+          "title": "Urban Heat Mitigation Measures at Tokyo Midtown Yaesu Launch of the TOKYO COOL PROJECT",
+          "published": "2026-06-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "期間限定設置・展開は検討段階"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "6326",
+      "entity": "クボタ",
+      "parent": "クボタ(6326)",
+      "entity_type": "自社",
+      "business_name": "営農支援システム「KSAS」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認",
+      "target_customer_problem": "大規模化する担い手農家の圃場・作業・作付管理の煩雑さ",
+      "offering_value": "電子地図による圃場管理、作業日誌、作業進捗、作付計画。クボタ農機連携で追加機能。KSAS Marketplaceで関連サービス申込（2026年K-RISもここで申込）[2]",
+      "revenue_model": "無料プラン（圃場100枚まで）＋有料プラン システム利用料2,200円/月（税込、圃場枚数制限なし）[1]",
+      "origin_assets": "クボタ農機の機械・作業データ、販売網",
+      "paid_evidence": "KSAS公式サイトに有料プラン月額2,200円（税込）[1]（ページ日付不明）",
+      "scalability": "クボタ農機を持たなくても利用可能な共通SaaS[1]。中計2030でKSASのビッグデータ（全国農地50%カバー目標）を活用しJクレジット創出支援・米輸出等の新事業を収益化する方針[3]",
+      "ingenuity": "機械販売に加えデータ基盤を軸にした『製品＋ソリューション』型への移行[3]（計画記載）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "会員数・有料会員数・売上は本文で未確認。中計2030でスマートソリューション事業2030年売上1,000億円目標（目標、KSAS単体ではない）[3]",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "有料プランと2026年資料での位置づけは確認したが、事業単体の実績・独自性の根拠が本文で不足し、提供開始時期も未確認のため保留",
+      "facts_confirmed": "無料/有料(2,200円/月)プラン、農機非保有でも利用可、中計2030での位置づけ",
+      "todo": "クボタレポート2026でKSAS会員数推移、提供開始年",
+      "current_status": "提供中",
+      "service_url": "https://agriculture.kubota.co.jp/ksas/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://agriculture.kubota.co.jp/ksas/",
+          "title": "クボタ営農支援システム KSAS",
+          "published": "不明",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "料金プラン・機能"
+        },
+        {
+          "id": 2,
+          "url": "https://www.kubota.co.jp/news/2026/20260727-001226.html",
+          "title": "クボタ、全国で高精度位置補正情報サービスを開始",
+          "published": "2026-07-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "KSAS Marketplaceで申込"
+        },
+        {
+          "id": 3,
+          "url": "https://www.kubota.co.jp/ir/financial/presentation/data/mp137.pdf",
+          "title": "中期経営計画2030",
+          "published": "2026-02-13",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "KSASデータ活用新事業方針、スマートソリューション事業2030年1,000億円目標"
+        }
+      ],
+      "fact_vs_inference_note": "KSASページは日付不明（curl取得、fetch_text.pyはSSLエラー）"
+    },
+    {
+      "company_code": "6326",
+      "entity": "クボタ",
+      "parent": "クボタ(6326)",
+      "entity_type": "自社",
+      "business_name": "高精度位置補正情報サービス「K-RIS」",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-08-01 全都道府県で提供開始（2027年7月末までの1年間は無料トライアル）",
+      "target_customer_problem": "ロボット農機・ドローンの高精度作業に必要なRTK補正情報が、RRSは基地局から離れると精度低下、VRSは利用料が高い",
+      "offering_value": "特許出願中の独自技術でRRSとVRSをハイブリッドし、全国ほぼカバー・±2〜3cm・リーズナブルな利用料",
+      "revenue_model": "利用料制（金額未確認）。2027年7月末まで無料",
+      "origin_assets": "クボタのRTK対応スマート農機・KSAS Marketplace",
+      "paid_evidence": "なし（1年間無料トライアル）[1]",
+      "scalability": "全国提供、クボタ販売のRTK対応農機が対象[1]",
+      "ingenuity": "RRSとVRSの組み合わせで全国カバーと低価格を両立（会社説明）[1]",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（候補）",
+        "comparison": "VRS方式の有料補正サービス／RRS方式",
+        "difference": "ハイブリッド方式で全国カバーかつ低価格",
+        "effect": "料金未公表のため未確認"
+      },
+      "reason": "2027年7月末まで無料で、正式な有料提供が未開始（有料は予定のみ）のため基本条件3を満たさず除外。有料化後に再評価の余地あり",
+      "facts_confirmed": "2026-08-01全国提供開始、無料期間1年、対象はクボタ販売RTK対応機",
+      "todo": "2027年8月以降の料金・契約数",
+      "current_status": "提供中（無料期間）",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.kubota.co.jp/news/2026/20260727-001226.html",
+          "title": "クボタ、全国で高精度位置補正情報サービスを開始",
+          "published": "2026-07-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始日、無料期間、方式の違い"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "6326",
+      "entity": "クボタ環境エンジニアリング（クボタ100%子会社）",
+      "parent": "クボタ(6326)",
+      "entity_type": "子会社",
+      "business_name": "クラウド型「排水機場運転計画シミュレーター」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-09-17 提供開始",
+      "target_customer_problem": "国・自治体の排水機場で、熟練操作員の高齢化・担い手不足、大雨時の運転判断・待機・燃料補給計画の難しさ",
+      "offering_value": "機場ごとの予測モデルで最長6時間先の水位・ポンプ/ゲート運転見通しを可視化、アラート、条件変更シミュレーション、燃料残量予測",
+      "revenue_model": "未確認（対象流域・機場ごとに個別にモデル・Webシステムを構築）",
+      "origin_assets": "クボタのポンプ設備・排水機場に関する知見と水理モデル",
+      "paid_evidence": "未確認（料金・受注の記載なし）",
+      "scalability": "国・自治体管理の排水機場向けに共通システムを機場ごと調整して提供[1]",
+      "ingenuity": "熟練者の経験に依存した運転判断を予測共有で補完、クラウド型でハード設置不要により初期コスト抑制[1]",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "熟練操作員の経験による判断",
+        "difference": "ポンプ動作を再現するモデルと水理モデルを組合せた予測",
+        "effect": "定量効果は未確認"
+      },
+      "reason": "2026年提供開始は確認したが、有料性（料金・受注）と実績が未確認、機場ごと個別構築で単発受託との区別も未確認のため保留",
+      "facts_confirmed": "2026-09-17提供開始、最長6時間先予測、クラウド型",
+      "todo": "料金体系・導入機場数",
+      "current_status": "提供中",
+      "service_url": "https://www.kubota-environmentaleng.co.jp/catalog_cate/pump/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.kubota.co.jp/news/2026/20260917-001264.html",
+          "title": "排水機場運転計画シミュレーターを提供開始",
+          "published": "2026-09-17",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始、機能、提供方法"
+        }
+      ],
+      "fact_vs_inference_note": "service_urlはリリース記載のカタログページ（未閲覧）"
+    },
+    {
+      "company_code": "6326",
+      "entity": "クボタ（クレアトゥラ・東京ガスと共同）",
+      "parent": "クボタ(6326)",
+      "entity_type": "自社",
+      "business_name": "フィリピン水田AWDによるJCMカーボンクレジット創出事業",
+      "verdict": "保留",
+      "region": "フィリピン（パンガシナン州）",
+      "launch_date": "2023-09 実証開始、2026-03-05 本格事業化フェーズ移行に合意",
+      "target_customer_problem": "水田由来メタン（フィリピンの温室効果ガスの約20%と推定）の削減と、日本企業の脱炭素手段（JCMクレジット）の需要",
+      "offering_value": "AWD水管理の普及支援（農家トレーニング、ベネフィットシェアリング、AI・衛星データのデジタルMRV）でクレジットを創出・供給",
+      "revenue_model": "カーボンクレジット収益（一部を現地に還元）。価格・販売実績は未確認",
+      "origin_assets": "クボタの農業・水管理の知見、現地ネットワーク（推論）",
+      "paid_evidence": "未確認（JCM登録は検証の最終段階で、合同委員会承認を経て登録見通し）[1]",
+      "scalability": "対象面積約14,000ha（2025年末）→2029年までに約40,000ha予定[1]",
+      "ingenuity": "クレジット収益の一部を農家に還元する仕組みで農家参画を拡大（会社説明）[1]",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "対象面積",
+        "evidence": "約14,000ha（2025年末時点）。有料（クレジット販売）実績ではない",
+        "period": "2023-09〜2025年末"
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "収益モデルの変更（候補）",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "本格事業化合意は2026年に確認したが、JCMプロジェクト登録前でクレジット販売（有料取引）の実績が未確認のため保留",
+      "facts_confirmed": "2026-03-05発表、14,000ha、2029年40,000ha計画、2036年12月まで",
+      "todo": "JCM登録、クレジット発行・販売",
+      "current_status": "提供中（本格事業化フェーズ移行）",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.kubota.co.jp/news/2026/20260305-001153.html",
+          "title": "フィリピンにおける水田由来のメタン排出削減に向けたJCMプロジェクトの本格事業化について",
+          "published": "2026-03-05",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事業内容、面積、登録状況"
+        }
+      ],
+      "fact_vs_inference_note": "クボタ資産の転用内容は推論"
     }
   ]
 }

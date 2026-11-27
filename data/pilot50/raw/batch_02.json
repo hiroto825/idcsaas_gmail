@@ -1,0 +1,757 @@
+{
+  "batch": "02",
+  "companies": [
+    {
+      "code": "6501",
+      "name": "日立製作所",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業/社内ベンチャー/出向起業/PR TIMES/戦略SIB BU 2026）、日立デジタル プレスリリース・お知らせ一覧（2026年分の表示範囲）、PR TIMES日立リリース数件（2026年4〜8月）、ハピネスプラネット関連（ASCII転載PR TIMES 2025-08-26）、社会インフラ保守 powered by Lumada（2026-02-26）、仕事と介護の両立推進サービス（2026-08-04）",
+      "remaining": "日立のプレスリリース一覧はJS描画で全件取得できず。決算説明資料・統合報告書2026の新規事業言及、ハピネスプラネット公式サイト（接続502で未閲覧）、日立ハイテク等グループ会社の新事業、戦略SIB BUの具体的事業は未確認。WebSearchの検索上限に到達し追加探索できず",
+      "official_site": "https://www.hitachi.com/ja-jp/"
+    },
+    {
+      "code": "6702",
+      "name": "富士通",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（Fujitsu Innovation Circuit/社内起業/出向起業 2026）、BLUABLE公式サイトとPR TIMESリリース（2025-09〜2026-09）、日本公庫リリース（2025-11-19）、富士通アーカイブ（2024-12 BLUABLE設立リリース タイトルのみ）、IT Leaders「経営ビジョン2035」記事（2026-06-02）、クラウドWatch 防衛エコシステム支援サービス記事（2026-11-10）",
+      "remaining": "global.fujitsu / fujitsu.com がHTTP 429で本文取得不可（プレスリリース一覧・FIC公式ページ・スタートアップ一覧未閲覧）。FIC発の他案件、Ridgelinez等子会社の新事業、決算資料の新事業KPIは未確認。WebSearch上限到達",
+      "official_site": "https://global.fujitsu/ja-jp"
+    },
+    {
+      "code": "6701",
+      "name": "日本電気(NEC)",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026 カーブアウト 事業化）で候補1件（NEC 企画書AI診断サービス 2026-03-30）を把握",
+      "remaining": "jpn.nec.com / nec.com がfetch_textでHTTP 403、WebFetchでも名前解決不可のため一次情報本文を一切閲覧できていない。BIRD INITIATIVE・NEC X等カーブアウト企業の2026年動向、決算資料は未確認。WebSearch上限到達。ネットワーク設定でnec.comドメインの許可が必要",
+      "official_site": "https://jpn.nec.com/"
+    },
+    {
+      "code": "4901",
+      "name": "富士フイルムホールディングス",
+      "status": "一部調査",
+      "checked_scope": "WebSearch（新規事業 2026、NURA、drug2drugs）、富士フイルム お知らせ一覧（2026年10〜11月表示分）、NURA関連ニュースリリース5件（2024-07〜2025-10）、東洋経済オンライン記事（2026-01-27）、nura.in グルグラム料金ページ（meta更新2026-11-23）、drug2drugsリリース（2026-09-30）",
+      "remaining": "NURAの2026年時点の受診者数・拠点別収支、富士フイルムビジネスイノベーション等子会社の新事業、統合報告書2026の新規事業言及は未確認。WebSearch上限到達",
+      "official_site": "https://www.fujifilm.com/jp/ja"
+    },
+    {
+      "code": "7751",
+      "name": "キヤノン",
+      "status": "一部調査",
+      "checked_scope": "キヤノングローバル ニュース一覧（2026年6〜11月表示分）、キヤノンMJグループ ニュースリリース2026年一覧（全件タイトル）、個別リリース：MREALレンタル（2026-03-11）、NIL応用平坦化（2026-01-13）、Dual Pixel 3D Converter（2026-09-16）、家庭用プリンター見守りサポート（2026-10-01）、クラウド型機能拡張PF（2026-10-01）、米国複合機再生事業（2026-03-10）",
+      "remaining": "ボリュメトリックビデオ事業の有料提供・実績、キヤノンMJの新規事業（まかせてIT BX等）の位置づけ、決算説明資料の新規事業KPIは未確認。WebSearch上限到達",
+      "official_site": "https://global.canon/ja/"
+    }
+  ],
+  "cases": [
+    {
+      "company_code": "4901",
+      "entity": "富士フイルム株式会社（インド子会社 FUJIFILM DKH LLP ほか、提携先運営拠点を含む）",
+      "parent": "富士フイルムホールディングス（4901）",
+      "entity_type": "自社",
+      "business_name": "健診センター「NURA（ニューラ）」（新興国向けがん検診中心の健診サービス事業）",
+      "verdict": "収録",
+      "region": "インド、モンゴル、ベトナム、UAE（ほか南アフリカ・タイ・フィリピン・マレーシアに開設決定）",
+      "launch_date": "2021年（インド・ベンガルールに1拠点目。東洋経済記事では2021年2月）",
+      "target_customer_problem": "新興国の個人・企業（従業員健診）。がん等の非感染性疾患が死因の上位だが、包括的な健診を提供する施設が少なく健診文化が定着していない（出典1,2）",
+      "offering_value": "富士フイルムのCT・マンモグラフィ等の医療機器と読影支援AIを用い、全検査と医師による結果フィードバックを約120分で完了。診断画像を見ながら説明を受けられる（出典1,2,3）。移動式『NURA Express』で企業健診も提供（出典4）",
+      "revenue_model": "受診者からの健診パッケージ料金（例：グルグラム拠点で年次パッケージ₹22,500、遺伝子検査₹15,000、臓器別₹6,000〜₹10,000）（出典6）。直営に加え、現地パートナー運営型（モンゴル Tavan Bogd Group、ベトナム VJH社、南アフリカ InUversal Group）",
+      "origin_assets": "医療機器（CT・マンモグラフィ等）のハードウェア販売事業、医用画像診断支援AI技術、写真事業での現地パートナー関係（モンゴル Tavan Bogd Group と1995年から写真事業で協業）（出典3,5）",
+      "paid_evidence": "nura.in のグルグラム拠点ページに健診パッケージ価格を掲載（₹22,500等。ページmeta更新日2026-11-23）（出典6）",
+      "scalability": "インド4〜5拠点・モンゴル2拠点・ベトナム1拠点（2025-01時点）→拠点数12（2026年1月時点）、2030年までに100拠点計画（出典2,5,7）。直営型と現地企業運営＋富士フイルムサポート型の2方式、集中読影センター（NURA Global Innovation Center）で遠隔読影する共通の運営方式（出典4）",
+      "ingenuity": "医療機器メーカーが機器販売にとどまらず、自社機器＋AI＋運営ノウハウを束ねた健診センターを自ら（または提携先と）運営するサービス事業に転換。顧客は約120分で検査から医師説明まで完了でき、健診文化のない新興国で受診機会を得る（出典1,7）",
+      "A": {
+        "judgement": "参考実績あり",
+        "viewpoint": "利用者数拡大（参考）",
+        "evidence": "累計利用者：50,000人以上（2024-07-24時点）→77,000人以上（2024-12-24時点）→80,000人以上（2025-01-31時点）（出典3,5,8）。拠点数12（2026年1月時点、東洋経済）（出典7）。利用者全員が有料受診者かの内訳、売上・損益は未確認のためA該当としない",
+        "period": "2024-07〜2025-01（利用者数）、2026-01（拠点数）"
+      },
+      "B": {
+        "judgement": "該当",
+        "viewpoint": "自社資産の転用／収益モデルの変更",
+        "comparison": "従来の医療機器ハードウェア販売（東洋経済は『脱ハード売り』と記述）および新興国で一般的な個別検査",
+        "difference": "自社のCT・マンモグラフィ・読影支援AIを健診センター運営に転用し、課金対象を機器から受診パッケージへ変更。集中読影センターによる遠隔読影と提携運営方式で多国展開",
+        "effect": "全検査と医師フィードバックが約120分で完了し、診断画像を見ながら説明を受けられる（利用者から好評と同社記載）"
+      },
+      "reason": "基本条件1〜5（自社事業化、具体的サービス、価格掲載による有料提供、複数国・複数拠点の共通運営方式、機器販売→サービス運営への転換）を確認。Bは自社資産転用・収益モデル変更として該当。2026年情報は東洋経済記事（2026-01-27、拠点数12）と料金ページ（更新2026-11-23）。他社への示唆：機器メーカーが自社機器を使うサービス拠点を運営し、需要創出と継続収益を得るモデル",
+      "facts_confirmed": "2021年インドで開始、2025年にASEAN4か国・南アフリカ・ドバイへの開設決定、利用者8万人超（2025-01）、拠点12（2026-01）、価格掲載あり",
+      "todo": "2026年時点の累計受診者数・売上・黒字化状況、各国料金の他拠点分、東洋経済記事の有料部分（未閲覧）の内容",
+      "current_status": "提供中",
+      "service_url": "https://nura.in/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/13076",
+          "title": "健診センター「NURA（ニューラ）」新拠点をベトナム・タイ・フィリピン・マレーシアのASEAN 4か国に開設決定",
+          "published": "2025-10-30",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "事業概要、約120分、直営/提携運営、ASEAN展開"
+        },
+        {
+          "id": 2,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/12811",
+          "title": "がん検診を中心とした健診センター「NURA（ニューラ）」 アフリカ地域での初拠点を南アフリカに開設決定",
+          "published": "2025-09-30",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "南アフリカ（提携運営）・ドバイ（直営）展開、顧客課題"
+        },
+        {
+          "id": 3,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/11626",
+          "title": "健診センター「NURA（ニューラ）」の新拠点がウランバートルにオープン",
+          "published": "2024-07-24",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "利用者50,000人以上、モンゴル1拠点目約10か月で15,000人以上、Tavan Bogd Groupとの1995年からの写真事業協業"
+        },
+        {
+          "id": 4,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/12176",
+          "title": "移動式健診センター「NURA Express（ニューラ エクスプレス）」がインドにて始動",
+          "published": "2025-03-18",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "企業健診向け移動式、集中読影センターでの遠隔読影、10番目の拠点"
+        },
+        {
+          "id": 5,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/11974",
+          "title": "健診サービス事業の新拠点「NURA Global Innovation Center」をインドに開設",
+          "published": "2024-12-24",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "利用者77,000人以上、拠点数（インド4・モンゴル2・ベトナム1）"
+        },
+        {
+          "id": 6,
+          "url": "https://nura.in/health-screening-packages/gurugram/",
+          "title": "NURA Gurugram health screening packages",
+          "published": "不明（ページmeta更新 2026-11-23）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "健診パッケージ価格（₹22,500等）＝有料提供の根拠"
+        },
+        {
+          "id": 7,
+          "url": "https://toyokeizai.net/articles/-/930724",
+          "title": "富士フイルム｢健診センター100拠点｣への野望（東洋経済オンライン）",
+          "published": "2026-01-27",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "拠点数12（26年1月時点）、2030年100拠点計画、ハード販売からサービス事業への転換。※記事後半は有料会員限定で未閲覧"
+        },
+        {
+          "id": 8,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/11888",
+          "title": "健診センター「PURA（ピューラ）」がアラブ首長国連邦にオープン",
+          "published": "2025-01-31",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "利用者80,000人以上、インド5・モンゴル2・ベトナム1拠点"
+        }
+      ],
+      "fact_vs_inference_note": "利用者数・拠点数・価格・約120分は一次情報（会社発表・公式サイト）の事実。『機器販売からの収益モデル変更』は東洋経済記事の記述と会社発表からの評価。nura.inの更新日はページのmetaタグによるもので、価格の掲載開始日は不明"
+    },
+    {
+      "company_code": "4901",
+      "entity": "富士フイルム株式会社",
+      "parent": "富士フイルムホールディングス（4901）",
+      "entity_type": "自社",
+      "business_name": "AI創薬支援サービス「drug2drugs」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認",
+      "target_customer_problem": "創薬研究者（既知活性化合物からの新規骨格化合物探索）",
+      "offering_value": "基盤技術AI-AAMにより、既知の活性化合物をもとに骨格変換された化合物の探索・設計を支援（出典1）",
+      "revenue_model": "未確認",
+      "origin_assets": "未確認（本文では自社独自技術AI-AAMとのみ記載）",
+      "paid_evidence": "未確認（2026-09-30リリースは共同研究成果の発表で、料金・受託件数の記載なし）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "2026年リリースは研究成果（阻害剤発見）の発表で、有料提供・顧客数・展開性の根拠を確認できないため保留",
+      "facts_confirmed": "2026-09-30、drug2drugs（AI-AAM）を用いた大学等との共同研究で新規阻害剤を発見し学術誌掲載",
+      "todo": "サービス提供開始時期・料金体系・受託件数、写真/材料事業由来の資産との関係",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.fujifilm.com/jp/ja/news/list/14001",
+          "title": "富士フイルムのAI創薬支援サービス「drug2drugs®」基盤技術AI-AAM®の有用性を実証",
+          "published": "2026-09-30",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "サービス提供の記載、共同研究成果"
+        }
+      ],
+      "fact_vs_inference_note": "current_statusの『提供中』はリリース本文の『提供しています』の記載による"
+    },
+    {
+      "company_code": "6501",
+      "entity": "株式会社日立製作所（インターネットインフィニティーと連携）",
+      "parent": "日立製作所（6501）",
+      "entity_type": "自社",
+      "business_name": "仕事と介護の両立推進サービス（企業向け福利厚生サービス）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026-08-04",
+      "target_customer_problem": "企業の人事・勤労部門と従業員。介護両立支援制度が理解不足・心理的ハードルで活用されず、介護離職や人事の個別対応負担が生じている（出典1）",
+      "offering_value": "属性別プッシュ型情報発信、厚労省チェックリストによる振り返り、ケアマネジャー等の相談窓口への接続・伴走支援、相談データと生成AIを組み合わせたロールプレイング学習（出典1）",
+      "revenue_model": "未確認（料金の記載なし）",
+      "origin_assets": "日立Generative AIセンターの生成AI技術、金融ソリューション部門の顧客基盤（推定）。インターネットインフィニティーの介護相談データ・窓口",
+      "paid_evidence": "未確認。『提供開始』とファーストユーザー（東洋エンジニアリング）の導入決定のみ記載（出典1）",
+      "scalability": "多業界への導入を目指すと記載。導入決定は1社のみ確認（出典1）",
+      "ingenuity": "全従業員をエンドユーザーとし、当事者だけでなく上長・同僚のリテラシー向上を狙う点。日立試算で従業員3,000人規模企業で年間数千万円規模の対応コスト削減見込み（出典1、試算値）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "導入決定1社（東洋エンジニアリング）のみ",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "人事部門による従業員ごとの個別対応",
+        "difference": "相談窓口・情報提供の外部化と職場全体向け学習",
+        "effect": "日立試算の削減見込みのみ（実績なし）"
+      },
+      "reason": "有料提供の根拠（料金・有料契約）が本文になく、顧客は1社の導入決定のみで、自社資産の転用や比較優位も実績で確認できないため保留",
+      "facts_confirmed": "2026-08-04提供開始、2025年7〜9月に東洋エンジニアリングで実証、同社がファーストユーザー",
+      "todo": "料金体系、導入社数の推移、日立グループ内導入の結果",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000608.000067590.html",
+          "title": "日立、インターネットインフィニティーの介護相談窓口と連携した、「仕事と介護の両立推進サービス」を提供開始",
+          "published": "2026-08-04",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始日、内容、実証、ファーストユーザー、コスト削減試算"
+        }
+      ],
+      "fact_vs_inference_note": "origin_assetsの『金融ソリューション部門の顧客基盤』は問い合わせ先が金融システム営業統括本部であることからの推定"
+    },
+    {
+      "company_code": "6501",
+      "entity": "株式会社ハピネスプラネット（日立発スタートアップ）",
+      "parent": "日立製作所（6501）",
+      "entity_type": "スピンアウト",
+      "business_name": "自己成長型AIサービス「Happiness Planet FIRA」",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2025-08-26",
+      "target_customer_problem": "経営計画策定、IR対応、新規事業構想等の経営課題に取り組む企業（出典1）",
+      "offering_value": "各専門分野に特化した600種類のAIエージェントが自律的に議論し、洞察や選択肢を生成（出典1）",
+      "revenue_model": "未確認",
+      "origin_assets": "日立との共同開発の自己成長型生成AI（出典1）。ハピネスプラネットと日立の資本関係・スピンアウト経緯は本件では本文未確認",
+      "paid_evidence": "未確認",
+      "scalability": "未確認",
+      "ingenuity": "未確認（『AI活用』のみでは基準上の独自性に当たらない）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "提供開始は2025年で2026年の一次情報を確認できず、有料根拠・顧客実績も未確認。公式サイトは接続エラーで未閲覧のため保留",
+      "facts_confirmed": "2025-08-26にハピネスプラネットがFIRAの提供開始を発表（日立と共同開発）",
+      "todo": "2026年の導入・料金情報、日立との資本関係（スピンアウトの経緯）",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://ascii.jp/elem/000/004/315/4315206/",
+          "title": "経営議論等を革新する自己成長型AIサービス「Happiness Planet FIRA」を提供開始（ASCII STARTUP／PR TIMES転載）",
+          "published": "2025-08-26",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "提供開始、共同開発、サービス内容"
+        }
+      ],
+      "fact_vs_inference_note": "entity_typeの『スピンアウト』は一般に日立発ベンチャーとされることに基づくが、本調査で閲覧した本文では確認していない"
+    },
+    {
+      "company_code": "6501",
+      "entity": "株式会社日立製作所／株式会社日立システムズ",
+      "parent": "日立製作所（6501）",
+      "entity_type": "自社",
+      "business_name": "社会インフラ保守 powered by Lumada",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-02-26",
+      "target_customer_problem": "電力・ガス・道路・橋梁・トンネル・水道等の社会インフラ保守事業者",
+      "offering_value": "既存の保守関連ソリューション群（40超）を体系化し横断提案、専門チーム新設",
+      "revenue_model": "未確認",
+      "origin_assets": "既存の社会インフラ保守ソリューション、450超の顧客導入実績",
+      "paid_evidence": "未確認",
+      "scalability": "既存顧客450超（既存ソリューション全体の実績）",
+      "ingenuity": "既存ソリューションのブランド体系化・提案体制整備",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "本文で『これまで個別に提供してきた既存ソリューション群を体系化』と明記されており、新規事業ではなく既存事業の再編・提案体制整備にあたるため除外",
+      "facts_confirmed": "2026-02-26発表、既存ソリューションの体系化と専門チーム新設",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.hitachi.com/ja-jp/press/articles/2026/02/0226a/",
+          "title": "日立、社会インフラ保守のDX化を加速するため、「社会インフラ保守 powered by Lumada」としてソリューションを体系化し提供開始",
+          "published": "2026-02-26",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "既存ソリューションの体系化である旨"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "6702",
+      "entity": "株式会社BLUABLE（富士通の新規事業創出プログラム Fujitsu Innovation Circuit 発の出向起業スタートアップ）",
+      "parent": "富士通（6702）",
+      "entity_type": "スピンアウト",
+      "business_name": "藻場創生キット・ブルーカーボン測定・Jブルークレジット申請代行／クレジット創出販売",
+      "verdict": "保留",
+      "region": "日本（兵庫・淡路島ほか全国10サイト）",
+      "launch_date": "未確認（会社設立2024年10月）",
+      "target_customer_problem": "藻場造成・ブルーカーボン創出を行う漁協・自治体・企業。藻場造成コストや炭素吸収量計測コストが課題（出典2）",
+      "offering_value": "海に投下するだけで藻場造成できるキット（重機不要）、ICTモニタリング、海域調整からクレジット申請まで一気通貫支援（出典2）",
+      "revenue_model": "会社概要上の事業：カーボンクレジット創出販売、ブルーカーボン申請代行、藻場造成関連、環境コンサル（出典3）。料金は未確認",
+      "origin_assets": "富士通の新規事業創出プログラムからの出向起業。ICTモニタリング技術（富士通の技術との関係の詳細は未確認）",
+      "paid_evidence": "未確認。公式サイトに『Jブルークレジットの申請代行 実施』『海藻・海草等で5件受けております』、淡路島プロジェクトのクレジット販売開始（2026-01-15）の記載はあるが、BLUABLEの有償受注・料金を示す記載なし（出典1,4）",
+      "scalability": "全国10サイト16海域で実証実験（2024年度開始）（出典1）。藻場創生キットは実証段階",
+      "ingenuity": "ウニ駆除や高価な藻礁を不要にし、潜水・ドローン調査不要のモニタリングで造成・計測コストを下げる（会社・公庫資料の説明。定量比較は未確認）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "申請関連5件（時点・有償か不明）、淡路島プロジェクトでJブルークレジット12.4t-CO2認証（2026-01）",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消（候補）",
+        "comparison": "重機を用いる一般的な藻場造成",
+        "difference": "投下のみで設置、ICTモニタリング",
+        "effect": "短期間・安価な導入（会社説明、数値なし）"
+      },
+      "reason": "中核の藻場創生キットは実証段階（全国10サイト実証、深海貯留も東京都事業の実証）。申請代行・クレジット販売は実施の記載があるが有償受注・料金の根拠が無く、正式な有料提供を確認できないため保留",
+      "facts_confirmed": "2024年10月設立の富士通FIC初の出向起業。2026-01に淡路島わかめプロジェクトでJブルークレジット認証（12.4t-CO2）とクレジット販売開始。2026-09に深海1,000m級での海藻回収（実証）",
+      "todo": "申請代行の有償受注件数・料金、藻場創生キットの販売開始有無、富士通との現在の資本関係",
+      "current_status": "提供中",
+      "service_url": "https://bluable.jp/",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://bluable.jp/",
+          "title": "株式会社BLUABLE 公式サイト",
+          "published": "不明（meta更新2026-11-10、NEWS欄に2026年の日付付き記載）",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "事業内容、実証10サイト、申請代行5件、2026年ニュース"
+        },
+        {
+          "id": 2,
+          "url": "https://www.jfc.go.jp/n/finance/startuppop/media/news/topics251120a.pdf",
+          "title": "株式会社BLUABLEに日本公庫が融資を実行（日本政策金融公庫）",
+          "published": "2025-11-19",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "FIC初のスピンアウト、キットの特徴、実証10海域"
+        },
+        {
+          "id": 3,
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000160914.html",
+          "title": "BLUABLE、invoxと深海域でのCO2固定に向け協賛契約を締結",
+          "published": "2025-09-24",
+          "in_period_2026": false,
+          "body_read": true,
+          "supports": "会社概要の事業内容"
+        },
+        {
+          "id": 4,
+          "url": "https://prtimes.jp/main/html/rd/p/000000005.000160914.html",
+          "title": "淡路島で初のJブルークレジット®認証を取得、クレジットの販売も開始",
+          "published": "2026-01-15",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "認証量12.4t-CO2、クレジット販売開始"
+        },
+        {
+          "id": 5,
+          "url": "https://prtimes.jp/main/html/rd/p/000000008.000160914.html",
+          "title": "深海1,000m級に沈めた海藻を回収 国内初の成功",
+          "published": "2026-09-08",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "深海ブルーカーボンは東京都事業の実証段階"
+        }
+      ],
+      "fact_vs_inference_note": "クレジット販売の売り手がBLUABLEか漁協かは本文から特定できない"
+    },
+    {
+      "company_code": "6702",
+      "entity": "富士通株式会社",
+      "parent": "富士通（6702）",
+      "entity_type": "自社",
+      "business_name": "防衛省とスタートアップのエコシステム形成支援サービス",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2027年3月予定",
+      "target_customer_problem": "防衛省およびスタートアップ企業の連携機会構築",
+      "offering_value": "課題整理、技術テーマ具体化、公募要領・評価基準策定、技術評価・選定、事業運営支援",
+      "revenue_model": "未確認",
+      "origin_assets": "未確認",
+      "paid_evidence": "なし（提供開始は2027年3月予定）",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "提供開始は2027年3月予定で、対象期間時点では販売予定のみのため除外",
+      "facts_confirmed": "2026-11-09発表、エコシステム形成に向けた検討開始と2027年3月の提供開始目標",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://cloud.watch.impress.co.jp/docs/news/2154877.html",
+          "title": "富士通、防衛省とスタートアップを結ぶエコシステム形成支援サービスを発表 2027年3月の提供開始を目指す（クラウドWatch）",
+          "published": "2026-11-10",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供開始予定時期とサービス内容"
+        }
+      ],
+      "fact_vs_inference_note": "富士通の一次リリース（global.fujitsu）はHTTP 429で本文未閲覧"
+    },
+    {
+      "company_code": "6701",
+      "entity": "日本電気株式会社（NEC）",
+      "parent": "日本電気（6701）",
+      "entity_type": "自社",
+      "business_name": "NEC 企画書AI診断サービス",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "未確認（検索結果では2026-03-30発表）",
+      "target_customer_problem": "未確認",
+      "offering_value": "未確認（検索結果要約では、NECの10年以上の新規事業開発の知見を学習したAIが11の評価軸・300以上の項目で企画書を診断し改善提案するとされる）",
+      "revenue_model": "未確認",
+      "origin_assets": "未確認（検索結果要約では自社の新規事業開発ノウハウ）",
+      "paid_evidence": "未確認",
+      "scalability": "未確認",
+      "ingenuity": "未確認",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "自社資産の転用（候補）",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "一次情報（jpn.nec.com）の本文をHTTP 403で開けず、検索スニペットのみのため保留",
+      "facts_confirmed": "WebSearch結果上で2026-03-30付NECプレスリリースの存在を把握（本文未閲覧）",
+      "todo": "リリース本文（料金・提供形態・対象顧客）、導入実績。nec.comドメインの閲覧許可が必要",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://jpn.nec.com/press/202603/20260330_01.html",
+          "title": "NEC 企画書AI診断サービス 提供開始（WebSearch結果に表示されたNECプレスリリース）",
+          "published": "2026-03-30",
+          "in_period_2026": true,
+          "body_read": false,
+          "supports": "存在のみ（本文未閲覧）"
+        }
+      ],
+      "fact_vs_inference_note": "offering_value等の括弧内は検索結果の要約に基づくもので本文未確認"
+    },
+    {
+      "company_code": "7751",
+      "entity": "キヤノンITソリューションズ株式会社（キヤノンマーケティングジャパングループ）",
+      "parent": "キヤノン（7751）",
+      "entity_type": "子会社",
+      "business_name": "レンタルサービス for MREAL（MRシステムのレンタル）",
+      "verdict": "保留",
+      "region": "日本",
+      "launch_date": "2026年3月中旬",
+      "target_customer_problem": "企業・教育機関・自治体。イベント、ショールーム、PoC、研修、遠隔連携で短期間XRを使いたいが初期投資が負担（出典1）",
+      "offering_value": "MREAL一式・専用PC・MREAL Platformをセットで最短1カ月から貸出、オプションでコンテンツ制作・運用支援（出典1）",
+      "revenue_model": "月額レンタル料 400,000円〜（税別、1カ月あたり）（出典1）",
+      "origin_assets": "キヤノンのMRシステム『MREAL』（光学・映像技術）とその販売事業",
+      "paid_evidence": "価格（税別）400,000円〜／1カ月を明記（出典1）",
+      "scalability": "共通のパッケージ・価格で提供。顧客実績は未確認",
+      "ingenuity": "購入前提だったMREALを短期レンタルで提供し初期投資を抑える（出典1）",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "利用障壁の解消／収益モデルの変更（候補）",
+        "comparison": "MREALの購入導入",
+        "difference": "最短1カ月の機材一式レンタル",
+        "effect": "初期投資の抑制（購入価格との比較数値なし）"
+      },
+      "reason": "有料提供は確認できたが、既存製品の提供形態追加（レンタル）にとどまる可能性があり、購入時との費用比較・利用実績が本文にないため、基本条件5とA/Bを確認できず保留",
+      "facts_confirmed": "2026-03-11発表、3月中旬提供開始、月40万円〜",
+      "todo": "MREAL購入価格との比較、レンタル利用件数、レンタル後の購入転換実績",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://corporate.jp.canon/newsroom/newsrelease/2026/pr-0311a",
+          "title": "キヤノンMRシステム「MREAL」のレンタルサービスを提供開始 導入コストを抑え企業のXR活用を支援",
+          "published": "2026-03-11",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "提供内容・価格・提供開始日"
+        }
+      ],
+      "fact_vs_inference_note": "『購入前提だった』は本サービスの趣旨（導入コストを抑える）からの推論"
+    },
+    {
+      "company_code": "7751",
+      "entity": "キヤノン株式会社／キヤノンバージニア Inc.",
+      "parent": "キヤノン（7751）",
+      "entity_type": "自社",
+      "business_name": "複合機再生（リマニュファクチュアリング）事業の米国展開",
+      "verdict": "除外",
+      "region": "米国（既存：日本・欧州）",
+      "launch_date": "2026年4月（米国での生産開始）",
+      "target_customer_problem": "複合機ユーザー（再生機の低価格・環境性能）",
+      "offering_value": "回収した使用済み複合機を部品リユース率90%以上で新品同様に再生し低価格で提供",
+      "revenue_model": "再生複合機の販売",
+      "origin_assets": "プラットフォーム型開発による部品共通化、市場稼働データによる部品再使用判定、国内・ドイツでの再生生産ノウハウ",
+      "paid_evidence": "再生複合機の商品化・販売（日本・欧州で既存）",
+      "scalability": "標準生産方式を米国拠点へ横展開",
+      "ingenuity": "製品設計（プラットフォーム型）と稼働データを再生に活用",
+      "A": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "本文で既に日本（キヤノンエコロジーインダストリー）・欧州（キヤノンギーセン）で生産・事業化済みの既存事業と明記され、今回は米国への生産拠点横展開であるため、2026年の新規事業創出には当たらず除外",
+      "facts_confirmed": "2026-03-10発表、2026年4月からキヤノンバージニアで再生複合機生産開始",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://global.canon/ja/news/pdf/2026/20260310a.pdf",
+          "title": "米国での複合機再生事業を本格始動",
+          "published": "2026-03-10",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "既存の日欧事業と米国展開の内容"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7751",
+      "entity": "キヤノン株式会社",
+      "parent": "キヤノン（7751）",
+      "entity_type": "自社",
+      "business_name": "ナノインプリント技術応用のウエハー平坦化技術（IAP）",
+      "verdict": "除外",
+      "region": "グローバル",
+      "launch_date": "未定（2027年中に装置製品化を目指す）",
+      "target_customer_problem": "先端半導体メーカー（CMP・スピンコートの工程複雑化・コスト増）",
+      "offering_value": "インクジェットで平坦化材料を最適配置し平坦ガラスで一括押印、凹凸5nm以下",
+      "revenue_model": "未確認（装置販売想定）",
+      "origin_assets": "ナノインプリントリソグラフィ技術（FPA-1200NZ2C、2023年10月発売）",
+      "paid_evidence": "なし（製品化は2027年目標）",
+      "scalability": "未確認",
+      "ingenuity": "露光用NIL技術の平坦化用途への転用（技術段階）",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "技術の実用化発表で、装置製品化は2027年中の目標。販売・受注開始が無いため除外",
+      "facts_confirmed": "2026-01-13発表",
+      "todo": "",
+      "current_status": "未確認",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://corporate.jp.canon/newsroom/gcnr/2026/pr-0113b",
+          "title": "ナノインプリントリソグラフィ技術を応用したウエハー平坦化技術を世界で初めて実用化",
+          "published": "2026-01-13",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "製品化時期・技術内容"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7751",
+      "entity": "キヤノン株式会社／キヤノンマーケティングジャパン株式会社",
+      "parent": "キヤノン（7751）",
+      "entity_type": "自社",
+      "business_name": "Dual Pixel 3D Converter（写真から3Dモデル生成するPCアプリ）",
+      "verdict": "除外",
+      "region": "日本",
+      "launch_date": "2026-10-08",
+      "target_customer_problem": "EOS Rシステムユーザー",
+      "offering_value": "デュアルピクセルCMOS AFの距離情報を用いて1枚の写真から3Dモデル生成",
+      "revenue_model": "提供開始当初は無償（出典1）",
+      "origin_assets": "像面位相差AF技術（デュアルピクセルCMOS AF）",
+      "paid_evidence": "なし（無償）。法人向けソリューションは提供予定",
+      "scalability": "未確認",
+      "ingenuity": "AF用センサー情報の3D生成への転用",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "無償提供で有料提供の条件を満たさず、法人向けは予定のみのため除外",
+      "facts_confirmed": "2026-09-16発表、10月8日提供開始、当初無償",
+      "todo": "法人向けソリューションの有料提供開始",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://corporate.jp.canon/newsroom/newsrelease/2026/pr-0916b",
+          "title": "撮影した写真から3Dモデルを生成する“Dual Pixel 3D Converter”の提供を開始",
+          "published": "2026-09-16",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "無償提供、法人向け予定"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    },
+    {
+      "company_code": "7751",
+      "entity": "キヤノン株式会社",
+      "parent": "キヤノン（7751）",
+      "entity_type": "自社",
+      "business_name": "家庭用インクジェットプリンター向け見守り・サポートサービス（DSFの家庭用展開）",
+      "verdict": "除外",
+      "region": "未確認",
+      "launch_date": "2026-10-01",
+      "target_customer_problem": "家庭用プリンターユーザーのトラブル対応",
+      "offering_value": "クラウドでプリンター状態を確認し生成AIで利用状況に応じたサポート",
+      "revenue_model": "無償（純正インク使用・MyPrint With登録が条件）（出典1）",
+      "origin_assets": "オフィス向け複合機の保守サービス基盤DSF",
+      "paid_evidence": "なし（本サービスは無償と明記）",
+      "scalability": "未確認",
+      "ingenuity": "オフィス向け保守基盤の家庭用への展開",
+      "A": {
+        "judgement": "非該当",
+        "viewpoint": "",
+        "evidence": "",
+        "period": ""
+      },
+      "B": {
+        "judgement": "未確認",
+        "viewpoint": "",
+        "comparison": "",
+        "difference": "",
+        "effect": ""
+      },
+      "reason": "無償の製品付帯サービスで有料提供の条件を満たさないため除外",
+      "facts_confirmed": "2026-10-01提供開始、無償",
+      "todo": "",
+      "current_status": "提供中",
+      "service_url": "",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://global.canon/ja/news/2026/20261001-2.html",
+          "title": "家庭用インクジェットプリンター向け新サポートサービスを提供開始",
+          "published": "2026-10-01",
+          "in_period_2026": true,
+          "body_read": true,
+          "supports": "無償である旨、DSFの転用"
+        }
+      ],
+      "fact_vs_inference_note": ""
+    }
+  ]
+}

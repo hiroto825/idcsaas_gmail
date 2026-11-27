@@ -24,6 +24,22 @@
    "checked_scope": "WebSearch（新規事業2026/販売開始）、2026年ニュースリリース一覧（1〜11月）全件見出し、ENYRING試験導入(2026-11-10)・きたもっく協業(2026-07-17)本文、無人システム/森林計測RINTOサイト（トップ・サービス・ソリューション/納入先）",
    "remaining": "WebSearch上限到達のため追加検索不可。バイクレンタル『ビジネスシリーズ』(2026-11-16開始と検索要約、本文未閲覧)、Forecha(MTBパーク)料金、RINTO料金・受注推移、医療・細胞ピッキング等その他新事業、決算説明資料の新規事業言及は未確認",
    "official_site": "https://global.yamaha-motor.com/jp/"
+  },
+  {
+   "code": "1801",
+   "name": "大成建設",
+   "status": "一部調査",
+   "checked_scope": "WebSearch1回（新規事業2026）、大成建設ニュース一覧2026年度（全見出し、1〜11月）、LifeCycleOS×obniz Now連携(2026-09-01 PDF)、混載品パレット自動ピッキング(2026-07-10)、次世代OAフロア(2026-09-25)本文",
+   "remaining": "WebSearch上限到達のため追加検索不可。ニュースは技術開発・実証が中心で有料提供を明記した新規事業は未発見。LifeCycleOSの料金・導入数、NeoSphere（2026-04取得の通信インフラ事業＝買収のため対象外の可能性）、グループ会社（大成有楽不動産・大成ロテック等）のサービス、統合報告書2026の新規事業言及は未確認",
+   "official_site": "https://www.taisei.co.jp/"
+  },
+  {
+   "code": "1812",
+   "name": "鹿島建設",
+   "status": "一部調査",
+   "checked_scope": "WebSearch1回（新規事業2026/外販）、鹿島プレスリリース一覧2026年（1〜11月全見出し）、Carbon Lock海外初導入(2026-10-29)、CO2-SUICOM J-クレジット取得(2026-11-05)、K-BOX(2026-06-05)、ビルダーズポイント導入(2026-04-07)本文",
+   "remaining": "WebSearch上限到達のため追加検索不可。有料外販を明記した新規事業は未発見。Carbon Lockの国内販売/リース条件、グループ会社（鹿島リース・カジマメカトロエンジニアリング等）や中期経営計画の新規事業、統合報告書2026は未確認",
+   "official_site": "https://www.kajima.co.jp/"
   }
  ],
  "cases": [
@@ -601,6 +617,194 @@
      "in_period_2026": true,
      "body_read": true,
      "supports": "協業内容、Forecha開設、事業創出の狙い"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "1801",
+   "entity": "大成建設（O&Mビジネス推進部）",
+   "parent": "大成建設(1801)",
+   "entity_type": "自社",
+   "business_name": "クラウド型建物統合管理プラットフォーム「LifeCycleOS」",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "ビルオーナー・管理者。担い手不足下での設備遠隔監視ニーズ、既存ビルは竣工時にIoT監視を想定しておらず後付けに配線工事・個別開発コストがかかる",
+   "offering_value": "設備稼働データを蓄積し各種建物運用アプリに連携するビルOS準拠のクラウド基盤。2026-09にobniz Now連携で後付け無線センサーのデータ取得に対応",
+   "revenue_model": "未確認",
+   "origin_assets": "建物設計・施工・O&Mの知見",
+   "paid_evidence": "未確認（『当社が提供する』との記載のみ。料金・契約件数なし）[1]",
+   "scalability": "未確認",
+   "ingenuity": "920MHz帯無線センサー後付けとAPI連携で既存ビルの大規模配線工事・個別開発を不要化（会社説明、今回は機能連携）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2026年情報はあるが、内容は他社サービスとの連携（機能追加）で、有料提供・導入実績の根拠を確認できず保留",
+   "facts_confirmed": "2026-09-01 LifeCycleOSとobniz Nowの連携発表",
+   "todo": "料金・導入棟数、提供開始時期",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.taisei.co.jp/about_us/wn/assets_cms/pdf/11168.pdf",
+     "title": "既存ビルを後付けのIoTセンサー活用で賢く見える化",
+     "published": "2026-09-01",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "LifeCycleOSの概要、連携内容"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "1801",
+   "entity": "大成建設",
+   "parent": "大成建設(1801)",
+   "entity_type": "自社",
+   "business_name": "AIを活用した混載品パレットの自動ピッキングシステム",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026年1月 某製造工場へ導入",
+   "target_customer_problem": "自動倉庫の単載パレット運用による保管効率低下、ピッキングの人手",
+   "offering_value": "ビジョンカメラで製品を3次元認識し出荷指示と照合、事前データ登録不要で混載パレットを自動ピッキング",
+   "revenue_model": "未確認",
+   "origin_assets": "大成建設の生産・物流施設エンジニアリング（推定）",
+   "paid_evidence": "未確認（導入1件、契約形態不明）[1]",
+   "scalability": "『今後展開』と記載のみ（将来計画）[1]",
+   "ingenuity": "製品情報の事前登録不要で導入設定を削減（会社説明）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "導入は1工場のみで有料性・複数顧客展開の根拠が無い（単発の可能性）。保留",
+   "facts_confirmed": "2026-07-10開発発表、2026年1月某製造工場で無人化",
+   "todo": "外販有無・価格",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.taisei.co.jp/about_us/wn/2026/260710_11011.html",
+     "title": "AIを活用した混載品パレットの自動ピッキングシステムを開発",
+     "published": "2026-07-10",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "システム概要、1工場導入、今後展開"
+    }
+   ],
+   "fact_vs_inference_note": "origin_assetsは推定"
+  },
+  {
+   "company_code": "1812",
+   "entity": "鹿島建設",
+   "parent": "鹿島建設(1812)",
+   "entity_type": "自社",
+   "business_name": "コンクリート炭酸化養生装置「Carbon Lock」",
+   "verdict": "保留",
+   "region": "日本・マレーシア",
+   "launch_date": "未確認（国内プレキャスト工場等へ導入済みと記載、時期不明）",
+   "target_customer_problem": "プレキャストコンクリートメーカー。炭酸化養生の導入にCO2安定供給と槽内濃度・温湿度制御が必要",
+   "offering_value": "CO2を封入した槽内でコンクリート製品にCO2を吸収固定させる装置。タッチパネルで自動制御、CO2固定量を算定",
+   "revenue_model": "未確認",
+   "origin_assets": "CO2-SUICOM開発で培った炭酸化養生技術",
+   "paid_evidence": "未確認（海外は2026-08導入・9月から試験製造＝検証段階）[1]",
+   "scalability": "国内プレキャスト工場等に導入済み、海外は導入モデル構築を検討中（将来計画）[1]",
+   "ingenuity": "自社の環境配慮コンクリート技術を他社工場向け装置化（評価未了）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "海外導入は試験製造・検証段階、国内導入の有償性・件数が本文で不明のため保留",
+   "facts_confirmed": "2026-10-29発表。JOE Green社マレーシア工場に導入、9月から検証開始",
+   "todo": "国内販売/リース実績、価格",
+   "current_status": "未確認",
+   "service_url": "https://www.kajima.co.jp/tech/c_sus_con/index.html",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.kajima.co.jp/news/press/202610/pdf/29c1-j.pdf",
+     "title": "コンクリート炭酸化養生装置「Carbon Lock」を海外の実工場に初導入",
+     "published": "2026-10-29",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "装置概要、海外試験製造、国内導入の記載、今後の展開"
+    }
+   ],
+   "fact_vs_inference_note": "service_urlはリリース記載URL（本文未閲覧）"
+  },
+  {
+   "company_code": "1812",
+   "entity": "鹿島建設",
+   "parent": "鹿島建設(1812)",
+   "entity_type": "自社",
+   "business_name": "エッジAI設備最適制御システム「K-BOX」",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未提供（自社施設で試適用）",
+   "target_customer_problem": "既設建物のスマート化に伴う改修・情報セキュリティ負担、空調エネルギー",
+   "offering_value": "小型エッジコンピュータを設備に外付けしAIで空調等を最適制御（試適用で空調エネルギー約3割削減）",
+   "revenue_model": "未確認",
+   "origin_assets": "建物設計・施工ノウハウ、SOINN社AI",
+   "paid_evidence": "なし",
+   "scalability": "『今後広く普及』（将来計画）",
+   "ingenuity": "",
+   "A": {
+    "judgement": "非該当",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "自社施設への試適用段階で販売・有料提供の記載なし（実証段階）",
+   "facts_confirmed": "2026-06-05開発発表",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.kajima.co.jp/news/press/202606/5a1-j.html",
+     "title": "エッジコンピューティング技術で新築・既設建物の設備をスマート化",
+     "published": "2026-06-05",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "システム概要、試適用結果、今後の普及方針"
     }
    ],
    "fact_vs_inference_note": ""
