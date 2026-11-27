@@ -1,427 +1,880 @@
 {
-  "batch": "03",
-  "companies": [],
-  "cases": [
+ "batch": "03",
+ "companies": [
+  {
+   "code": "4902",
+   "name": "コニカミノルタ",
+   "status": "一部調査",
+   "checked_scope": "WebSearch 4回（新規事業/カーブアウト/有償提供）、公式Newsroomニュースリリース2026年1-11月全件タイトル・トピックス2026年全件タイトル、本文確認：再製造複合機(0615)、QOLソリューションズ株式譲受(0224)、COCOMITE AI(0730)",
+   "remaining": "コニカミノルタQOLソリューションズ（介護DX『HitomeQ』）の2026年実績・料金（検索上限到達で未確認）、中期経営計画2026-2028資料の新規事業言及、コニカミノルタジャパンのPR TIMESリリース（tomoLinks等）の新規事業性、インクジェット活用フィルム包装システムの事業化状況",
+   "official_site": "https://www.konicaminolta.com/jp-ja/"
+  },
+  {
+   "code": "4452",
+   "name": "花王",
+   "status": "一部調査",
+   "checked_scope": "WebSearch 4回（新規事業/RNA/法人向け/site:kao.com）、本文確認：THE ANSWER PROGRAM関連（コマースピック、PR TIMES 2026-06-22、FASHIONSNAP 2026-01-14）、ビオレの冷サポート（PR TIMES 2026-05-13・06-24）",
+   "remaining": "公式ニュースリリース一覧（JS描画のため一覧取得できず）、SOFINA SYNC+（RNA技術の商品実装。単一商品のため候補化せず）、皮脂RNA受託分析（2024開始）の2026年状況、化学事業のバイオ事業（NEDO採択＝助成のみのため対象外）",
+   "official_site": "https://www.kao.com/jp/"
+  },
+  {
+   "code": "3407",
+   "name": "旭化成",
+   "status": "調査済み",
+   "checked_scope": "WebSearch 1回、公式サイトquery-index.jsonから2026年ニュース全133件のタイトル確認、本文確認：RECOMOTI(ze260519)、Acetolyte(ze260602/ze260806)、ミリ波検査ライセンス(ze261104-2)、農研ネイチャー・ポニックス設立(ze260224)",
+   "remaining": "TBC（無形資産活用）の件数・利益貢献実績（統合報告書2026・中計進捗資料）、旭化成ホームズの新サービス（備えNAVI〔2025年開始〕の2026年実績、ヘーベルメゾン私募ファンド）、AKMミリ波レーダーモジュール量産（製品）",
+   "official_site": "https://www.asahi-kasei.com/jp/"
+  },
+  {
+   "code": "4183",
+   "name": "三井化学",
+   "status": "調査済み",
+   "checked_scope": "WebSearch 1回、公式ニュースリリース2026年1-11月全件タイトル確認、本文確認：InnoCell Pタイプ(1005)＋製品リストPDF、NAGORI(0303)、机上サーベイ(0512_1)",
+   "remaining": "InnoCellの初回発売時期・販売実績、3Dプリント総入れ歯（1126）・歯科3Dプリント事業統合（0715）の事業化状況、フィルム包装製造CO2削減プロセス（0527_4）の外販有無、MOLp発の他事業",
+   "official_site": "https://jp.mitsuichemicals.com/jp/"
+  },
+  {
+   "code": "2502",
+   "name": "アサヒグループホールディングス",
+   "status": "一部調査",
+   "checked_scope": "WebSearch 1回、グループNewsroom一覧（2025-04〜2026-11、約600件）のタイトル確認、統合報告書2026（新規事業・R&D・DX箇所）、本文確認：カルピスじゃぐち、LIKE MILK、二酸化タイル、KAELOOP、アサヒバイオサイクル（アグリ事業ページ・2026リリース）、LNDP海外販売",
+   "remaining": "統合報告書記載のAIパーソナライズドリンクサービス（2026年以降実店舗で検証＝実証段階）、アサヒグループ食品の社内公募新規事業プログラム『AGS＋ON』発の事業、スマドリ関連事業の有料サービス、LNDP海外販売（既存素材の販路拡大で候補化せず）、カルスポリン欧州拠点（既存事業拡大）",
+   "official_site": "https://www.asahigroup-holdings.com/"
+  }
+ ],
+ "cases": [
+  {
+   "company_code": "4452",
+   "entity": "花王株式会社",
+   "parent": "花王株式会社（4452）",
+   "entity_type": "自社",
+   "business_name": "THE ANSWER PROGRAM（頭皮・髪解析に基づくパーソナライズヘアケアのサブスクリプション）",
+   "verdict": "収録",
+   "region": "日本",
+   "launch_date": "2026-03-02（2026-01-14発表）",
+   "target_customer_problem": "市場に商品が溢れ、自分の頭皮・髪に合うヘアケアを選べない（感覚・印象に頼った選択）生活者",
+   "offering_value": "LINE専用アプリで素肌画像から皮脂RNA研究に基づく『肌遺伝子モード』等4視点で解析し16ヘアタイプを判定、専用開発の4カテゴリー8品からプランを届け、定期的な再解析で変化を把握・プランを更新",
+   "revenue_model": "45日周期の定期購入型サブスクリプション（4品9,900円/3品7,920円/2品5,940円、税込）。My Kao Mallで提供",
+   "origin_assets": "花王のヘアケア研究の知見、独自の皮脂RNAモニタリング研究と素肌画像からRNA肌タイプを判定する『肌遺伝子モード』技術、自社EC（My Kao Mall）",
+   "paid_evidence": "45日周期定期購入の3プランと税込価格（9,900円/7,920円/5,940円）、My Kao Mallでの提供を2026-01-14付記事で確認[1]。2026-06-22の花王リリースでサブスク2品プランが受賞と記載＝提供中[2]",
+   "scalability": "LINEアプリ解析＋共通専用品8品＋EC定期便という共通の提供方法で全国の個人顧客に提供（顧客数は未確認）[1][2]",
+   "ingenuity": "従来の店頭での売り切り型ヘアケア商品購入（“点”）を、RNA研究由来の解析と定期再解析を組み込んだ継続サービス（“線”）に変更し、自分に合う商品を迷わず選べるようにした",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "契約者数・売上・継続率は公表情報で未確認。美容誌上半期ベストコスメ1位受賞（2026-06）は実績Aに該当しない",
+    "period": ""
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "自社資産の転用／収益モデルの変更",
+    "comparison": "従来の花王ヘアケア（店頭・EC等で単品を売り切り販売、選択は生活者の感覚任せ）",
+    "difference": "スキンケア領域で開発した皮脂RNA研究・『肌遺伝子モード』を頭皮・髪の解析に転用し、16タイプ判定→専用品の組合せ→45日周期で再解析・プラン更新という継続課金型に変えた",
+    "effect": "受賞理由として『何を選べばよいか迷わなくなった』『今の髪悩みに合ったプランを導き出してくれる』等の評価が花王リリースに記載[2]（定量的な顧客効果は未確認）"
+   },
+   "reason": "基本条件1-5を確認（自社開発・具体的サービス・税込価格付き定期購入・共通の提供方法・従来比の変化）。Bは自社研究資産の別領域転用と売り切り→継続課金への変更として該当と判断。研究資産を診断サービス化し専用品の定期便で回収する設計は消費財メーカーの参考になる",
+   "facts_confirmed": "2026-01-14発表、2026-03-02開始、価格3プラン、My Kao Mallで提供、2026-06時点で提供中",
+   "todo": "契約者数・継続率等のA指標、My Kao Mall家庭用品販売終了（2027-01予定と報道）後の継続提供の確認",
+   "current_status": "提供中",
+   "service_url": "未確認（My Kao Mall内）",
+   "sources": [
     {
-      "company_code": "4452",
-      "entity": "花王株式会社",
-      "parent": "花王株式会社（4452）",
-      "entity_type": "自社",
-      "business_name": "THE ANSWER PROGRAM（頭皮・髪解析に基づくパーソナライズヘアケアのサブスクリプション）",
-      "verdict": "収録",
-      "region": "日本",
-      "launch_date": "2026-03-02（2026-01-14発表）",
-      "target_customer_problem": "市場に商品が溢れ、自分の頭皮・髪に合うヘアケアを選べない（感覚・印象に頼った選択）生活者",
-      "offering_value": "LINE専用アプリで素肌画像から皮脂RNA研究に基づく『肌遺伝子モード』等4視点で解析し16ヘアタイプを判定、専用開発の4カテゴリー8品からプランを届け、定期的な再解析で変化を把握・プランを更新",
-      "revenue_model": "45日周期の定期購入型サブスクリプション（4品9,900円/3品7,920円/2品5,940円、税込）。My Kao Mallで提供",
-      "origin_assets": "花王のヘアケア研究の知見、独自の皮脂RNAモニタリング研究と素肌画像からRNA肌タイプを判定する『肌遺伝子モード』技術、自社EC（My Kao Mall）",
-      "paid_evidence": "45日周期定期購入の3プランと税込価格（9,900円/7,920円/5,940円）、My Kao Mallでの提供を2026-01-14付記事で確認[1]。2026-06-22の花王リリースでサブスク2品プランが受賞と記載＝提供中[2]",
-      "scalability": "LINEアプリ解析＋共通専用品8品＋EC定期便という共通の提供方法で全国の個人顧客に提供（顧客数は未確認）[1][2]",
-      "ingenuity": "従来の店頭での売り切り型ヘアケア商品購入（“点”）を、RNA研究由来の解析と定期再解析を組み込んだ継続サービス（“線”）に変更し、自分に合う商品を迷わず選べるようにした",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "契約者数・売上・継続率は公表情報で未確認。美容誌上半期ベストコスメ1位受賞（2026-06）は実績Aに該当しない",
-        "period": ""
-      },
-      "B": {
-        "judgement": "該当",
-        "viewpoint": "自社資産の転用／収益モデルの変更",
-        "comparison": "従来の花王ヘアケア（店頭・EC等で単品を売り切り販売、選択は生活者の感覚任せ）",
-        "difference": "スキンケア領域で開発した皮脂RNA研究・『肌遺伝子モード』を頭皮・髪の解析に転用し、16タイプ判定→専用品の組合せ→45日周期で再解析・プラン更新という継続課金型に変えた",
-        "effect": "受賞理由として『何を選べばよいか迷わなくなった』『今の髪悩みに合ったプランを導き出してくれる』等の評価が花王リリースに記載[2]（定量的な顧客効果は未確認）"
-      },
-      "reason": "基本条件1-5を確認（自社開発・具体的サービス・税込価格付き定期購入・共通の提供方法・従来比の変化）。Bは自社研究資産の別領域転用と売り切り→継続課金への変更として該当と判断。研究資産を診断サービス化し専用品の定期便で回収する設計は消費財メーカーの参考になる",
-      "facts_confirmed": "2026-01-14発表、2026-03-02開始、価格3プラン、My Kao Mallで提供、2026-06時点で提供中",
-      "todo": "契約者数・継続率等のA指標、My Kao Mall家庭用品販売終了（2027-01予定と報道）後の継続提供の確認",
-      "current_status": "提供中",
-      "service_url": "未確認（My Kao Mall内）",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.commercepick.com/archives/82520",
-          "title": "花王、頭皮と髪の解析に基づくパーソナライズヘアケアのサブスク「THE ANSWER PROGRAM」を3月開始（コマースピック）",
-          "published": "2026-01-14",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "開始日、サービス内容、16タイプ判定、45日周期3プランの税込価格、My Kao Mall提供"
-        },
-        {
-          "id": 2,
-          "url": "https://prtimes.jp/main/html/rd/p/000001844.000009276.html",
-          "title": "THE ANSWER PROGRAMがVOCE・MAQUIAベストコスメ2026上半期1位受賞（花王 PR TIMES）",
-          "published": "2026-06-22",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "サービスの仕組み（肌遺伝子モード＋セルフチェック解析）、“点”から“線”への転換、利用者評価の記載、提供中"
-        },
-        {
-          "id": 3,
-          "url": "https://www.fashionsnap.com/article/2026-01-14/rna-consortium/",
-          "title": "「サヨナラ、自分を知らずに買う時代。」花王のRNA技術を本格実装（FASHIONSNAP）",
-          "published": "2026-01-14",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "皮脂RNAモニタリング技術の内容、2026年1月からスキンケア・ヘアケアで事業実装開始"
-        }
-      ],
-      "fact_vs_inference_note": "価格・開始日・仕組みは事実。B該当（資産転用・収益モデル変更）は調査者の評価。顧客効果は受賞リリース内の定性評価のみで定量効果は未確認"
+     "id": 1,
+     "url": "https://www.commercepick.com/archives/82520",
+     "title": "花王、頭皮と髪の解析に基づくパーソナライズヘアケアのサブスク「THE ANSWER PROGRAM」を3月開始（コマースピック）",
+     "published": "2026-01-14",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "開始日、サービス内容、16タイプ判定、45日周期3プランの税込価格、My Kao Mall提供"
     },
     {
-      "company_code": "4452",
-      "entity": "花王株式会社",
-      "parent": "花王株式会社（4452）",
-      "entity_type": "自社",
-      "business_name": "ビオレの冷サポート（法人向け暑熱ケア事業：ビオレ冷タオルの職場常備化）",
-      "verdict": "保留",
-      "region": "日本",
-      "launch_date": "2025年に本格展開（月日未確認）",
-      "target_customer_problem": "暑熱リスクのある建設・物流・製造等の職場（労働安全衛生法に基づく暑熱対策が課題）、災害備蓄ニーズのある企業・自治体",
-      "offering_value": "冷却シート『ビオレ冷タオル』を福利厚生・暑熱対策・備蓄として職場に常備化。BtoB向け240本入特別梱、空調服との併用検証データ、3年保存",
-      "revenue_model": "法人向け商品販売（ASKUL、smartoffice、TRUSCO、My Kao Mall経由）。価格は未確認",
-      "origin_assets": "ビオレの一般消費者向け冷却シート技術・ブランド",
-      "paid_evidence": "BtoB向け特別梱の商品概要と販売ルート（ASKUL、smartoffice、TRUSCO、My Kao Mall）を2026-05-13リリースで確認[1]。価格は未確認",
-      "scalability": "法人カタログ通販・自社ECで共通商品を販売し、導入企業約100社（2025開始当初）→200社超（2026-05）→500社超（2026-06）と多業種に拡大[1][2]",
-      "ingenuity": "消費者向け冷却シートを、法人の暑熱対策・備蓄用途に再定義し、業務用梱包・法人カタログ販路・現場での効果検証（空調服併用で肌温度-6℃約30分）を整備",
-      "A": {
-        "judgement": "参考実績あり",
-        "viewpoint": "導入企業数",
-        "evidence": "導入企業数：約100社（2025年の開始当初）→200社突破（2026年5月時点）→500社突破（2026年6月時点）。有料購入社数の内訳・定義は未確認。清水建設は2025年夏の先行導入時から継続活用、コカ・コーラ ボトラーズジャパンは今年度も継続利用予定とのコメント",
-        "period": "2025年〜2026年6月"
-      },
-      "B": {
-        "judgement": "未確認",
-        "viewpoint": "自社資産の転用（候補）",
-        "comparison": "一般消費者向け店頭販売の冷却シート",
-        "difference": "法人向け梱包・カタログ販路・職場暑熱対策の効果検証を整備",
-        "effect": "清水建設現場作業員30名中約90%が『使用してよかった』（2025年6月花王調べ）[1]。ただし既存商品の法人向け販路拡大の域を超える仕組みの独自性かは判断保留"
-      },
-      "reason": "有料販売の販路は確認できるが、Aの導入企業数は有料内訳・定義不明で参考実績にとどまり、Bは既存商品の法人販路拡大（異業種進出に近い）との区別が付かないため保留",
-      "facts_confirmed": "2025年本格展開、2026-05に200社、2026-06に500社突破、販売ルート、BtoB特別梱",
-      "todo": "導入企業の定義（有料購入か、無償配布含むか）、BtoB売上推移、価格体系",
-      "current_status": "提供中",
-      "service_url": "未確認",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://prtimes.jp/main/html/rd/p/000001832.000009276.html",
-          "title": "「ビオレの冷サポート」の導入企業が200社を突破（花王 PR TIMES）",
-          "published": "2026-05-13",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "事業内容、導入社数推移、販売ルート、BtoB特別梱、利用者評価、導入企業コメント"
-        },
-        {
-          "id": 2,
-          "url": "https://prtimes.jp/main/html/rd/p/000001846.000009276.html",
-          "title": "「ビオレの冷サポート」導入企業が500社を突破（花王 PR TIMES）",
-          "published": "2026-06-24",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "2026年6月時点500社超、導入領域の拡大（自治体・教育機関等）"
-        }
-      ],
-      "fact_vs_inference_note": "導入社数・販路・評価は花王発表の事実。販路拡大の域を超えるかは調査者の評価で未決"
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000001844.000009276.html",
+     "title": "THE ANSWER PROGRAMがVOCE・MAQUIAベストコスメ2026上半期1位受賞（花王 PR TIMES）",
+     "published": "2026-06-22",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "サービスの仕組み（肌遺伝子モード＋セルフチェック解析）、“点”から“線”への転換、利用者評価の記載、提供中"
     },
     {
-      "company_code": "4902",
-      "entity": "コニカミノルタ株式会社（販売：コニカミノルタジャパン）",
-      "parent": "コニカミノルタ株式会社（4902）",
-      "entity_type": "自社",
-      "business_name": "A3カラー再製造複合機 bizhub RMシリーズ（bizhub C450iRM/C360iRM）",
-      "verdict": "保留",
-      "region": "日本",
-      "launch_date": "未確認（2026-06-15発売発表）",
-      "target_customer_problem": "環境負荷（資源投入・CO2）を下げつつ、既存業務フロー・IT運用を変えずにオフィス複合機を導入したい企業",
-      "offering_value": "使用済み回収機を国内再生工場で部品レベルに分解し、部品再利用率平均80%以上（最大85%）で新造機同等の品質保証・操作性・サービス体系を提供",
-      "revenue_model": "機器販売（本体標準価格オープン、オプション・設置は別料金）",
-      "origin_assets": "複合機の回収網・国内再生工場（ISO9001/14001）・新造機ファームウェア/オプション",
-      "paid_evidence": "2026-06-15ニュースリリースで『発売』と記載、本体標準価格はオープン[1]",
-      "scalability": "標準製品として販売（販売台数・顧客数は未確認）",
-      "ingenuity": "従来、回収機は協力工場で材料に分解・リサイクルしていたが、部品レベルで再使用し新造機同等品として再販売",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "",
-        "period": ""
-      },
-      "B": {
-        "judgement": "未確認",
-        "viewpoint": "自社資産の転用（候補）",
-        "comparison": "従来の回収機の材料リサイクル／新造機",
-        "difference": "部品再利用率平均80%以上で新造機同等品質の製品として供給",
-        "effect": "資源投入・CO2低減は記載あるが、顧客の費用面等の効果は未確認（価格オープン）"
-      },
-      "reason": "既存複合機事業の製品ラインアップ追加に近く、新規事業としての位置づけ・初出時期（RMシリーズの既往）・顧客効果が未確認のため保留",
-      "facts_confirmed": "2026-06-15発売発表、部品再利用率、国内再生工場、価格オープン",
-      "todo": "bizhub RMシリーズの初投入時期、販売実績、新造機比の価格差",
-      "current_status": "未確認",
-      "service_url": "https://www.konicaminolta.com/jp-ja/newsroom/2026/0615-01-01.html",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.konicaminolta.com/jp-ja/newsroom/2026/0615-01-01.html",
-          "title": "A3カラー再製造複合機「bizhub C450iRM/C360iRM」発売",
-          "published": "2026-06-15",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "製品内容、従来の回収機処理との違い、価格オープン"
-        }
-      ],
-      "fact_vs_inference_note": "新規事業性が乏しいとの見立ては調査者の評価"
-    },
-    {
-      "company_code": "4902",
-      "entity": "コニカミノルタジャパン株式会社",
-      "parent": "コニカミノルタ株式会社（4902）",
-      "entity_type": "子会社",
-      "business_name": "COCOMITE AI（マニュアル作成・ナレッジ基盤ツールCOCOMITEのAI新プラン）",
-      "verdict": "除外",
-      "region": "日本",
-      "launch_date": "2026-07-30（有償先行提供）",
-      "target_customer_problem": "多拠点・多店舗企業で現場が必要なマニュアル情報にたどり着けず問い合わせが繰り返される",
-      "offering_value": "RAGを用いたAI検索、AI文章編集・動画文字起こしアシスト、用語集をパッケージ化",
-      "revenue_model": "既存COCOMITEの上位プラン（料金未確認）",
-      "origin_assets": "既存SaaS『COCOMITE』",
-      "paid_evidence": "『有償先行提供』を2026-07-30開始と記載（正式版は今後）[1]",
-      "scalability": "既存SaaSのプラン",
-      "ingenuity": "キーワード検索から自然文検索への変更",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "",
-        "period": ""
-      },
-      "B": {
-        "judgement": "非該当",
-        "viewpoint": "",
-        "comparison": "既存COCOMITE",
-        "difference": "AI機能群の追加",
-        "effect": ""
-      },
-      "reason": "既存サービスへのAI機能追加（単なる機能追加・AI導入）であり、かつ正式版前の先行提供段階のため除外",
-      "facts_confirmed": "2026-07-30に有償先行提供開始、正式版に向け改善予定",
-      "todo": "",
-      "current_status": "提供中",
-      "service_url": "",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.konicaminolta.com/jp-ja/newsroom/topics/2026/pdf/0730-01-01-ja.pdf",
-          "title": "COCOMITE AI機能を利用できる新プラン「COCOMITE AI」の先行提供を開始",
-          "published": "2026-07-30",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "有償先行提供、機能内容"
-        }
-      ],
-      "fact_vs_inference_note": "除外判断は基準（機能追加・先行提供）に基づく評価"
-    },
-    {
-      "company_code": "3407",
-      "entity": "旭化成株式会社",
-      "parent": "旭化成株式会社（3407）",
-      "entity_type": "自社",
-      "business_name": "電解液技術『Acetolyte™』のライセンス事業（無形資産活用TBC）",
-      "verdict": "収録",
-      "region": "欧州（ドイツ）・中国",
-      "launch_date": "2025-11（EAS社とライセンス契約）、ライセンシー製品の量産2026-03",
-      "target_customer_problem": "低温での出力低下・高温耐久性・高出力化が課題のリチウムイオン電池メーカー／電解液メーカー",
-      "offering_value": "アセトニトリル含有の超イオン伝導性電解液技術を非独占で製造・販売ライセンス供与し、ライセンシーが電池セル・電解液として製品化・供給（EAS社はサブライセンスも推進）",
-      "revenue_model": "技術ライセンス（対価・ロイヤルティ条件は未開示）",
-      "origin_assets": "旭化成研究・開発本部の電解液技術・特許等の無形資産",
-      "paid_evidence": "2025-11にEAS社とライセンス契約締結、同技術採用セルが2026-03量産開始・販売開始[1]。2026-08にハイケム上海と中国初の非独占製造・販売ライセンス契約[2]。旭化成はTBCを無形資産を『ライセンスとして提供・活用し、収益化を図る取り組み』と説明[2]。対価金額は未開示",
-      "scalability": "非独占ライセンスで欧州・中国の複数ライセンシーに展開済み（2件）。EAS社による電池メーカー・自動車OEMへのサブライセンス推進[1][2]",
-      "ingenuity": "素材を自社で製造販売するのではなく、技術をライセンス供与し現地パートナーが製造・供給する形にして、市場投入スピードと地域展開を確保（2025-11契約→2026-03量産）",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "ライセンス収入額は未開示。ライセンシー数は2社（2025-11、2026-08）を確認。中計でのTBC目標（2025〜2027年度に10件以上、2030年頃まで累積利益貢献100億円以上）は目標であり実績ではない（検索結果での記載、本文未確認）",
-        "period": ""
-      },
-      "B": {
-        "judgement": "該当",
-        "viewpoint": "自社資産の転用／収益モデルの変更",
-        "comparison": "従来の旭化成の素材事業（自社で製造・販売）、および従来電解液を用いた同一仕様セル",
-        "difference": "研究開発で得た電解液技術を非独占ライセンスとして供与し、ライセンシーが製造・販売・サブライセンスする構造",
-        "effect": "EAS社の同一設計セルで連続放電出力2,550W/kg（従来1,550W/kg、約60%向上）、2秒パルス3,760W/kg（従来3,420W/kg、約10%向上）、5C/5C・100%DoDで2,400サイクル後容量80%維持[1]"
-      },
-      "reason": "基本条件：自社開発技術、具体的提供内容、商用ライセンス契約とライセンシー製品の販売開始（2026）、複数地域・複数ライセンシーへの共通ライセンス方式、自社製造販売からライセンスへの変化を確認。Bは無形資産の外部収益化と顧客性能効果の定量値で該当。素材メーカーが技術ライセンスで地域展開を速める例として参考になる",
-      "facts_confirmed": "EAS社契約2025-11、量産2026-03、販売開始発表2026-06-02、ハイケム上海契約2026-08-06、性能比較値",
-      "todo": "ライセンス対価の有無・形態（有料の明示）、ライセンス収入、他ライセンシー（欧州での既往ライセンス）",
-      "current_status": "提供中",
-      "service_url": "https://www.asahi-kasei.com/jp/news/2026/ze260806",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.asahi-kasei.com/jp/news/2026/ze260602",
-          "title": "「Acetolyte™」を採用したEAS Batteries社の超高出力リチウムイオンLFP電池セルが販売開始",
-          "published": "2026-06-02",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "2025-11ライセンス契約、2026-03量産、販売開始、性能比較、サブライセンス推進"
-        },
-        {
-          "id": 2,
-          "url": "https://www.asahi-kasei.com/jp/news/2026/ze260806",
-          "title": "「Acetolyte™」の中国市場初となるライセンス契約を締結",
-          "published": "2026-08-06",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "ハイケム上海と非独占製造・販売ライセンス、欧州でのライセンス供与実績、TBC（無形資産の収益化）の説明"
-        }
-      ],
-      "fact_vs_inference_note": "ライセンス契約・性能値は事実。ライセンスが有償であることは『収益化を図る取り組み』との説明からの推論で対価は未開示。B該当は調査者の評価"
-    },
-    {
-      "company_code": "3407",
-      "entity": "旭化成エンジニアリング株式会社",
-      "parent": "旭化成株式会社（3407）",
-      "entity_type": "子会社",
-      "business_name": "プラント向け日常点検支援アプリ『RECOMOTI™』",
-      "verdict": "保留",
-      "region": "日本",
-      "launch_date": "2026-05（販売開始）",
-      "target_customer_problem": "設備の高経年化と熟練保全人材不足で、突発故障防止のための日常点検が属人化・紙/表計算で非効率なプラント",
-      "offering_value": "汎用回転機器の点検マスタを標準搭載したクラウド型点検アプリ（オフライン点検、写真・動画の即時共有、時系列分析）＋設備保全専門スタッフの伴走支援",
-      "revenue_model": "アプリ販売（料金体系未確認）。2026-08に無償トライアルメニュー追加",
-      "origin_assets": "旭化成グループのプラントで50年以上蓄積した日常点検（CoMo）ノウハウ、保全専門スタッフ",
-      "paid_evidence": "2026-05-19リリースで『販売を今月より開始』と記載[1]。料金は未確認",
-      "scalability": "汎用設備向け点検マスタを標準搭載したクラウドアプリとして共通提供（導入顧客数は未確認）[1][2]",
-      "ingenuity": "社内の保全ノウハウを点検マスタとして形式知化し、外部プラントに標準アプリとして提供",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "",
-        "period": ""
-      },
-      "B": {
-        "judgement": "未確認",
-        "viewpoint": "自社資産の転用（候補）",
-        "comparison": "紙や表計算ソフトによる日常点検",
-        "difference": "旭化成グループの点検ノウハウを体系化した点検マスタの標準搭載、時系列可視化、専門スタッフ相談",
-        "effect": "突発故障防止・保全コスト最適化等は『期待される効果』としての記載のみで、導入実績に基づく効果は未確認"
-      },
-      "reason": "販売開始は確認できるが、顧客効果が期待値のみで導入実績・料金が未確認のためBの根拠不足、保留",
-      "facts_confirmed": "2026-05販売開始、機能、50年以上の自社ノウハウ由来、2026-08無償トライアル追加",
-      "todo": "料金体系、導入社数・事例、効果の実測値",
-      "current_status": "提供中",
-      "service_url": "https://www.asahi-kasei.co.jp/aec/recomoti/index.html",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.asahi-kasei.com/jp/news/2026/ze260519",
-          "title": "設備保全・点検ノウハウをサービス化 プラント向け日常点検支援アプリ「RECOMOTI™」を販売開始",
-          "published": "2026-05-19",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "販売開始、機能、自社ノウハウ由来、期待効果"
-        },
-        {
-          "id": 2,
-          "url": "https://www.asahi-kasei.co.jp/aec/recomoti/index.html",
-          "title": "日常点検支援アプリ「RECOMOTI™」｜旭化成エンジニアリング",
-          "published": "不明（ページ内お知らせ2026-08-26まで）",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "無償トライアル追加（2026-08-26）、伴走支援"
-        }
-      ],
-      "fact_vs_inference_note": "自社資産転用の構図は事実、効果は会社の期待記述"
-    },
-    {
-      "company_code": "3407",
-      "entity": "旭化成株式会社",
-      "parent": "旭化成株式会社（3407）",
-      "entity_type": "自社",
-      "business_name": "ミリ波微小金属異物検査技術のライセンス（検査機メーカー向け）",
-      "verdict": "保留",
-      "region": "日本",
-      "launch_date": "2026-11-04（ライセンス契約締結発表）。ライセンシーの装置販売は2027-01目途",
-      "target_customer_problem": "ガラス繊維など糸・繊維製品製造で微小金属異物の検出が必要だが、従来のマイクロ波ドップラー方式は低速・停止状態で検査できない",
-      "offering_value": "ミリ波帯空洞共振器で停止〜800m/minまで非磁性金属も非接触検知する技術を検査装置メーカーにライセンス",
-      "revenue_model": "技術ライセンス（条件未開示）",
-      "origin_assets": "自社ガラス繊維製造工程の品質管理のために開発したセンシング技術、子会社AKMの60GHzミリ波センサIC",
-      "paid_evidence": "アヤハエンジニアリングとのライセンス契約締結を確認[1]。対価条件・装置販売は未開始（2027-01予定）",
-      "scalability": "他用途（フィルム・液体・粉体）や他パートナーへのライセンスは『視野に入れ』る段階（将来計画）[1]",
-      "ingenuity": "自社工場の品質管理技術を外部検査機メーカー経由で社外展開",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "",
-        "period": ""
-      },
-      "B": {
-        "judgement": "未確認",
-        "viewpoint": "自社資産の転用（候補）",
-        "comparison": "マイクロ波ドップラー方式",
-        "difference": "搬送速度の下限なし（停止〜800m/min）、非磁性金属も検出",
-        "effect": "装置販売前のため顧客効果未確認"
-      },
-      "reason": "ライセンス契約は締結済みだが、ライセンシーの製品販売は2027-01予定で顧客提供前、複数顧客展開も将来計画のため保留",
-      "facts_confirmed": "2026-11-04契約発表、当社初のライセンス、装置販売2027-01目途",
-      "todo": "2027年以降の装置販売開始・追加ライセンス",
-      "current_status": "未確認",
-      "service_url": "",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.asahi-kasei.com/jp/news/2026/ze261104-2",
-          "title": "ミリ波微小金属検査技術において当社初となるライセンス契約を国内検査機メーカーと締結",
-          "published": "2026-11-04",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "契約内容、技術特長、従来方式比、販売予定時期"
-        }
-      ],
-      "fact_vs_inference_note": "保留判断は販売前段階であることに基づく"
-    },
-    {
-      "company_code": "3407",
-      "entity": "農研ネイチャー・ポニックス株式会社",
-      "parent": "旭化成株式会社（3407）",
-      "entity_type": "スピンアウト",
-      "business_name": "バイオマス由来液体肥料の製造受託・技術支援／液体肥料販売（Nature Ponics）",
-      "verdict": "保留",
-      "region": "日本",
-      "launch_date": "未確認（会社設立2026-02-02）",
-      "target_customer_problem": "メタン発酵プラントの消化液処理に課題を抱える事業者、化学肥料依存を下げたい農業生産者",
-      "offering_value": "家畜排泄物・食品残渣等から液体肥料を自動製造する『Nature Ponics』による製造受託・技術支援、液体肥料の販売",
-      "revenue_model": "製造受託・技術支援料、液体肥料販売（料金未確認）",
-      "origin_assets": "農研機構と旭化成の共同研究（2019〜）で旭化成が開発した自動供給システム。CEOは旭化成の研究者",
-      "paid_evidence": "未確認（設立発表のみ）[1]",
-      "scalability": "未確認",
-      "ingenuity": "（予定）未利用バイオマスの液体肥料化を自動化して難しさ・作業負荷を解消",
-      "A": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "evidence": "",
-        "period": ""
-      },
-      "B": {
-        "judgement": "未確認",
-        "viewpoint": "",
-        "comparison": "",
-        "difference": "",
-        "effect": ""
-      },
-      "reason": "会社設立の発表のみで販売開始・有料提供を確認できない。農研機構（研究機関）との共同出資の性格もあるため保留",
-      "facts_confirmed": "2026-02-02設立、農研機構発・旭化成発ベンチャー、事業内容の予定",
-      "todo": "販売開始・顧客実績の確認、旭化成の出資・関係の詳細",
-      "current_status": "未確認",
-      "service_url": "",
-      "sources": [
-        {
-          "id": 1,
-          "url": "https://www.asahi-kasei.com/content/dam/asahi-kasei/jp/ja/news/2026/pdf/ze260224.pdf",
-          "title": "バイオマスを肥料源とした養液栽培技術のベンチャーとして農研ネイチャー・ポニックス株式会社を設立",
-          "published": "2026-02-24",
-          "in_period_2026": true,
-          "body_read": true,
-          "supports": "設立、背景、事業内容"
-        }
-      ],
-      "fact_vs_inference_note": "事業内容は予定として記載されたもの"
+     "id": 3,
+     "url": "https://www.fashionsnap.com/article/2026-01-14/rna-consortium/",
+     "title": "「サヨナラ、自分を知らずに買う時代。」花王のRNA技術を本格実装（FASHIONSNAP）",
+     "published": "2026-01-14",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "皮脂RNAモニタリング技術の内容、2026年1月からスキンケア・ヘアケアで事業実装開始"
     }
-  ]
+   ],
+   "fact_vs_inference_note": "価格・開始日・仕組みは事実。B該当（資産転用・収益モデル変更）は調査者の評価。顧客効果は受賞リリース内の定性評価のみで定量効果は未確認"
+  },
+  {
+   "company_code": "4452",
+   "entity": "花王株式会社",
+   "parent": "花王株式会社（4452）",
+   "entity_type": "自社",
+   "business_name": "ビオレの冷サポート（法人向け暑熱ケア事業：ビオレ冷タオルの職場常備化）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2025年に本格展開（月日未確認）",
+   "target_customer_problem": "暑熱リスクのある建設・物流・製造等の職場（労働安全衛生法に基づく暑熱対策が課題）、災害備蓄ニーズのある企業・自治体",
+   "offering_value": "冷却シート『ビオレ冷タオル』を福利厚生・暑熱対策・備蓄として職場に常備化。BtoB向け240本入特別梱、空調服との併用検証データ、3年保存",
+   "revenue_model": "法人向け商品販売（ASKUL、smartoffice、TRUSCO、My Kao Mall経由）。価格は未確認",
+   "origin_assets": "ビオレの一般消費者向け冷却シート技術・ブランド",
+   "paid_evidence": "BtoB向け特別梱の商品概要と販売ルート（ASKUL、smartoffice、TRUSCO、My Kao Mall）を2026-05-13リリースで確認[1]。価格は未確認",
+   "scalability": "法人カタログ通販・自社ECで共通商品を販売し、導入企業約100社（2025開始当初）→200社超（2026-05）→500社超（2026-06）と多業種に拡大[1][2]",
+   "ingenuity": "消費者向け冷却シートを、法人の暑熱対策・備蓄用途に再定義し、業務用梱包・法人カタログ販路・現場での効果検証（空調服併用で肌温度-6℃約30分）を整備",
+   "A": {
+    "judgement": "参考実績あり",
+    "viewpoint": "導入企業数",
+    "evidence": "導入企業数：約100社（2025年の開始当初）→200社突破（2026年5月時点）→500社突破（2026年6月時点）。有料購入社数の内訳・定義は未確認。清水建設は2025年夏の先行導入時から継続活用、コカ・コーラ ボトラーズジャパンは今年度も継続利用予定とのコメント",
+    "period": "2025年〜2026年6月"
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（候補）",
+    "comparison": "一般消費者向け店頭販売の冷却シート",
+    "difference": "法人向け梱包・カタログ販路・職場暑熱対策の効果検証を整備",
+    "effect": "清水建設現場作業員30名中約90%が『使用してよかった』（2025年6月花王調べ）[1]。ただし既存商品の法人向け販路拡大の域を超える仕組みの独自性かは判断保留"
+   },
+   "reason": "有料販売の販路は確認できるが、Aの導入企業数は有料内訳・定義不明で参考実績にとどまり、Bは既存商品の法人販路拡大（異業種進出に近い）との区別が付かないため保留",
+   "facts_confirmed": "2025年本格展開、2026-05に200社、2026-06に500社突破、販売ルート、BtoB特別梱",
+   "todo": "導入企業の定義（有料購入か、無償配布含むか）、BtoB売上推移、価格体系",
+   "current_status": "提供中",
+   "service_url": "未確認",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001832.000009276.html",
+     "title": "「ビオレの冷サポート」の導入企業が200社を突破（花王 PR TIMES）",
+     "published": "2026-05-13",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "事業内容、導入社数推移、販売ルート、BtoB特別梱、利用者評価、導入企業コメント"
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000001846.000009276.html",
+     "title": "「ビオレの冷サポート」導入企業が500社を突破（花王 PR TIMES）",
+     "published": "2026-06-24",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "2026年6月時点500社超、導入領域の拡大（自治体・教育機関等）"
+    }
+   ],
+   "fact_vs_inference_note": "導入社数・販路・評価は花王発表の事実。販路拡大の域を超えるかは調査者の評価で未決"
+  },
+  {
+   "company_code": "4902",
+   "entity": "コニカミノルタ株式会社（販売：コニカミノルタジャパン）",
+   "parent": "コニカミノルタ株式会社（4902）",
+   "entity_type": "自社",
+   "business_name": "A3カラー再製造複合機 bizhub RMシリーズ（bizhub C450iRM/C360iRM）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認（2026-06-15発売発表）",
+   "target_customer_problem": "環境負荷（資源投入・CO2）を下げつつ、既存業務フロー・IT運用を変えずにオフィス複合機を導入したい企業",
+   "offering_value": "使用済み回収機を国内再生工場で部品レベルに分解し、部品再利用率平均80%以上（最大85%）で新造機同等の品質保証・操作性・サービス体系を提供",
+   "revenue_model": "機器販売（本体標準価格オープン、オプション・設置は別料金）",
+   "origin_assets": "複合機の回収網・国内再生工場（ISO9001/14001）・新造機ファームウェア/オプション",
+   "paid_evidence": "2026-06-15ニュースリリースで『発売』と記載、本体標準価格はオープン[1]",
+   "scalability": "標準製品として販売（販売台数・顧客数は未確認）",
+   "ingenuity": "従来、回収機は協力工場で材料に分解・リサイクルしていたが、部品レベルで再使用し新造機同等品として再販売",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（候補）",
+    "comparison": "従来の回収機の材料リサイクル／新造機",
+    "difference": "部品再利用率平均80%以上で新造機同等品質の製品として供給",
+    "effect": "資源投入・CO2低減は記載あるが、顧客の費用面等の効果は未確認（価格オープン）"
+   },
+   "reason": "既存複合機事業の製品ラインアップ追加に近く、新規事業としての位置づけ・初出時期（RMシリーズの既往）・顧客効果が未確認のため保留",
+   "facts_confirmed": "2026-06-15発売発表、部品再利用率、国内再生工場、価格オープン",
+   "todo": "bizhub RMシリーズの初投入時期、販売実績、新造機比の価格差",
+   "current_status": "未確認",
+   "service_url": "https://www.konicaminolta.com/jp-ja/newsroom/2026/0615-01-01.html",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.konicaminolta.com/jp-ja/newsroom/2026/0615-01-01.html",
+     "title": "A3カラー再製造複合機「bizhub C450iRM/C360iRM」発売",
+     "published": "2026-06-15",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "製品内容、従来の回収機処理との違い、価格オープン"
+    }
+   ],
+   "fact_vs_inference_note": "新規事業性が乏しいとの見立ては調査者の評価"
+  },
+  {
+   "company_code": "4902",
+   "entity": "コニカミノルタジャパン株式会社",
+   "parent": "コニカミノルタ株式会社（4902）",
+   "entity_type": "子会社",
+   "business_name": "COCOMITE AI（マニュアル作成・ナレッジ基盤ツールCOCOMITEのAI新プラン）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-07-30（有償先行提供）",
+   "target_customer_problem": "多拠点・多店舗企業で現場が必要なマニュアル情報にたどり着けず問い合わせが繰り返される",
+   "offering_value": "RAGを用いたAI検索、AI文章編集・動画文字起こしアシスト、用語集をパッケージ化",
+   "revenue_model": "既存COCOMITEの上位プラン（料金未確認）",
+   "origin_assets": "既存SaaS『COCOMITE』",
+   "paid_evidence": "『有償先行提供』を2026-07-30開始と記載（正式版は今後）[1]",
+   "scalability": "既存SaaSのプラン",
+   "ingenuity": "キーワード検索から自然文検索への変更",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "非該当",
+    "viewpoint": "",
+    "comparison": "既存COCOMITE",
+    "difference": "AI機能群の追加",
+    "effect": ""
+   },
+   "reason": "既存サービスへのAI機能追加（単なる機能追加・AI導入）であり、かつ正式版前の先行提供段階のため除外",
+   "facts_confirmed": "2026-07-30に有償先行提供開始、正式版に向け改善予定",
+   "todo": "",
+   "current_status": "提供中",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.konicaminolta.com/jp-ja/newsroom/topics/2026/pdf/0730-01-01-ja.pdf",
+     "title": "COCOMITE AI機能を利用できる新プラン「COCOMITE AI」の先行提供を開始",
+     "published": "2026-07-30",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "有償先行提供、機能内容"
+    }
+   ],
+   "fact_vs_inference_note": "除外判断は基準（機能追加・先行提供）に基づく評価"
+  },
+  {
+   "company_code": "3407",
+   "entity": "旭化成株式会社",
+   "parent": "旭化成株式会社（3407）",
+   "entity_type": "自社",
+   "business_name": "電解液技術『Acetolyte™』のライセンス事業（無形資産活用TBC）",
+   "verdict": "保留",
+   "region": "欧州（ドイツ）・中国",
+   "launch_date": "2025-11（EAS社とライセンス契約）、ライセンシー製品の量産2026-03",
+   "target_customer_problem": "低温での出力低下・高温耐久性・高出力化が課題のリチウムイオン電池メーカー／電解液メーカー",
+   "offering_value": "アセトニトリル含有の超イオン伝導性電解液技術を非独占で製造・販売ライセンス供与し、ライセンシーが電池セル・電解液として製品化・供給（EAS社はサブライセンスも推進）",
+   "revenue_model": "技術ライセンス（対価・ロイヤルティ条件は未開示）",
+   "origin_assets": "旭化成研究・開発本部の電解液技術・特許等の無形資産",
+   "paid_evidence": "2025-11にEAS社とライセンス契約締結、同技術採用セルが2026-03量産開始・販売開始[1]。2026-08にハイケム上海と中国初の非独占製造・販売ライセンス契約[2]。旭化成はTBCを無形資産を『ライセンスとして提供・活用し、収益化を図る取り組み』と説明[2]。対価金額は未開示",
+   "scalability": "非独占ライセンスで欧州・中国の複数ライセンシーに展開済み（2件）。EAS社による電池メーカー・自動車OEMへのサブライセンス推進[1][2]",
+   "ingenuity": "素材を自社で製造販売するのではなく、技術をライセンス供与し現地パートナーが製造・供給する形にして、市場投入スピードと地域展開を確保（2025-11契約→2026-03量産）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "ライセンス収入額は未開示。ライセンシー数は2社（2025-11、2026-08）を確認。中計でのTBC目標（2025〜2027年度に10件以上、2030年頃まで累積利益貢献100億円以上）は目標であり実績ではない（検索結果での記載、本文未確認）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "自社資産の転用／収益モデルの変更",
+    "comparison": "従来の旭化成の素材事業（自社で製造・販売）、および従来電解液を用いた同一仕様セル",
+    "difference": "研究開発で得た電解液技術を非独占ライセンスとして供与し、ライセンシーが製造・販売・サブライセンスする構造",
+    "effect": "EAS社の同一設計セルで連続放電出力2,550W/kg（従来1,550W/kg、約60%向上）、2秒パルス3,760W/kg（従来3,420W/kg、約10%向上）、5C/5C・100%DoDで2,400サイクル後容量80%維持[1]"
+   },
+   "reason": "【統合レビューで収録→保留に変更】ライセンス契約・ライセンス先セルの量産販売は確認できたが、ライセンスが有償であること（対価・ロイヤリティ）は公式記載「収益化を図る取り組み」からの推論にとどまり、有料提供の根拠が本文で確認できないため。Bの仕組み（自社電解液技術のライセンス化）自体は有望。",
+   "facts_confirmed": "EAS社契約2025-11、量産2026-03、販売開始発表2026-06-02、ハイケム上海契約2026-08-06、性能比較値",
+   "todo": "ライセンス対価の有無・形態（有料の明示）、ライセンス収入、他ライセンシー（欧州での既往ライセンス） / ライセンス対価・ロイヤリティ収入の公式記載（IR・統合報告書）を確認",
+   "current_status": "提供中",
+   "service_url": "https://www.asahi-kasei.com/jp/news/2026/ze260806",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahi-kasei.com/jp/news/2026/ze260602",
+     "title": "「Acetolyte™」を採用したEAS Batteries社の超高出力リチウムイオンLFP電池セルが販売開始",
+     "published": "2026-06-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "2025-11ライセンス契約、2026-03量産、販売開始、性能比較、サブライセンス推進"
+    },
+    {
+     "id": 2,
+     "url": "https://www.asahi-kasei.com/jp/news/2026/ze260806",
+     "title": "「Acetolyte™」の中国市場初となるライセンス契約を締結",
+     "published": "2026-08-06",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "ハイケム上海と非独占製造・販売ライセンス、欧州でのライセンス供与実績、TBC（無形資産の収益化）の説明"
+    }
+   ],
+   "fact_vs_inference_note": "ライセンス契約・性能値は事実。ライセンスが有償であることは『収益化を図る取り組み』との説明からの推論で対価は未開示。B該当は調査者の評価"
+  },
+  {
+   "company_code": "3407",
+   "entity": "旭化成エンジニアリング株式会社",
+   "parent": "旭化成株式会社（3407）",
+   "entity_type": "子会社",
+   "business_name": "プラント向け日常点検支援アプリ『RECOMOTI™』",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026-05（販売開始）",
+   "target_customer_problem": "設備の高経年化と熟練保全人材不足で、突発故障防止のための日常点検が属人化・紙/表計算で非効率なプラント",
+   "offering_value": "汎用回転機器の点検マスタを標準搭載したクラウド型点検アプリ（オフライン点検、写真・動画の即時共有、時系列分析）＋設備保全専門スタッフの伴走支援",
+   "revenue_model": "アプリ販売（料金体系未確認）。2026-08に無償トライアルメニュー追加",
+   "origin_assets": "旭化成グループのプラントで50年以上蓄積した日常点検（CoMo）ノウハウ、保全専門スタッフ",
+   "paid_evidence": "2026-05-19リリースで『販売を今月より開始』と記載[1]。料金は未確認",
+   "scalability": "汎用設備向け点検マスタを標準搭載したクラウドアプリとして共通提供（導入顧客数は未確認）[1][2]",
+   "ingenuity": "社内の保全ノウハウを点検マスタとして形式知化し、外部プラントに標準アプリとして提供",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（候補）",
+    "comparison": "紙や表計算ソフトによる日常点検",
+    "difference": "旭化成グループの点検ノウハウを体系化した点検マスタの標準搭載、時系列可視化、専門スタッフ相談",
+    "effect": "突発故障防止・保全コスト最適化等は『期待される効果』としての記載のみで、導入実績に基づく効果は未確認"
+   },
+   "reason": "販売開始は確認できるが、顧客効果が期待値のみで導入実績・料金が未確認のためBの根拠不足、保留",
+   "facts_confirmed": "2026-05販売開始、機能、50年以上の自社ノウハウ由来、2026-08無償トライアル追加",
+   "todo": "料金体系、導入社数・事例、効果の実測値",
+   "current_status": "提供中",
+   "service_url": "https://www.asahi-kasei.co.jp/aec/recomoti/index.html",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahi-kasei.com/jp/news/2026/ze260519",
+     "title": "設備保全・点検ノウハウをサービス化 プラント向け日常点検支援アプリ「RECOMOTI™」を販売開始",
+     "published": "2026-05-19",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "販売開始、機能、自社ノウハウ由来、期待効果"
+    },
+    {
+     "id": 2,
+     "url": "https://www.asahi-kasei.co.jp/aec/recomoti/index.html",
+     "title": "日常点検支援アプリ「RECOMOTI™」｜旭化成エンジニアリング",
+     "published": "不明（ページ内お知らせ2026-08-26まで）",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "無償トライアル追加（2026-08-26）、伴走支援"
+    }
+   ],
+   "fact_vs_inference_note": "自社資産転用の構図は事実、効果は会社の期待記述"
+  },
+  {
+   "company_code": "3407",
+   "entity": "旭化成株式会社",
+   "parent": "旭化成株式会社（3407）",
+   "entity_type": "自社",
+   "business_name": "ミリ波微小金属異物検査技術のライセンス（検査機メーカー向け）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026-11-04（ライセンス契約締結発表）。ライセンシーの装置販売は2027-01目途",
+   "target_customer_problem": "ガラス繊維など糸・繊維製品製造で微小金属異物の検出が必要だが、従来のマイクロ波ドップラー方式は低速・停止状態で検査できない",
+   "offering_value": "ミリ波帯空洞共振器で停止〜800m/minまで非磁性金属も非接触検知する技術を検査装置メーカーにライセンス",
+   "revenue_model": "技術ライセンス（条件未開示）",
+   "origin_assets": "自社ガラス繊維製造工程の品質管理のために開発したセンシング技術、子会社AKMの60GHzミリ波センサIC",
+   "paid_evidence": "アヤハエンジニアリングとのライセンス契約締結を確認[1]。対価条件・装置販売は未開始（2027-01予定）",
+   "scalability": "他用途（フィルム・液体・粉体）や他パートナーへのライセンスは『視野に入れ』る段階（将来計画）[1]",
+   "ingenuity": "自社工場の品質管理技術を外部検査機メーカー経由で社外展開",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（候補）",
+    "comparison": "マイクロ波ドップラー方式",
+    "difference": "搬送速度の下限なし（停止〜800m/min）、非磁性金属も検出",
+    "effect": "装置販売前のため顧客効果未確認"
+   },
+   "reason": "ライセンス契約は締結済みだが、ライセンシーの製品販売は2027-01予定で顧客提供前、複数顧客展開も将来計画のため保留",
+   "facts_confirmed": "2026-11-04契約発表、当社初のライセンス、装置販売2027-01目途",
+   "todo": "2027年以降の装置販売開始・追加ライセンス",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahi-kasei.com/jp/news/2026/ze261104-2",
+     "title": "ミリ波微小金属検査技術において当社初となるライセンス契約を国内検査機メーカーと締結",
+     "published": "2026-11-04",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "契約内容、技術特長、従来方式比、販売予定時期"
+    }
+   ],
+   "fact_vs_inference_note": "保留判断は販売前段階であることに基づく"
+  },
+  {
+   "company_code": "3407",
+   "entity": "農研ネイチャー・ポニックス株式会社",
+   "parent": "旭化成株式会社（3407）",
+   "entity_type": "スピンアウト",
+   "business_name": "バイオマス由来液体肥料の製造受託・技術支援／液体肥料販売（Nature Ponics）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認（会社設立2026-02-02）",
+   "target_customer_problem": "メタン発酵プラントの消化液処理に課題を抱える事業者、化学肥料依存を下げたい農業生産者",
+   "offering_value": "家畜排泄物・食品残渣等から液体肥料を自動製造する『Nature Ponics』による製造受託・技術支援、液体肥料の販売",
+   "revenue_model": "製造受託・技術支援料、液体肥料販売（料金未確認）",
+   "origin_assets": "農研機構と旭化成の共同研究（2019〜）で旭化成が開発した自動供給システム。CEOは旭化成の研究者",
+   "paid_evidence": "未確認（設立発表のみ）[1]",
+   "scalability": "未確認",
+   "ingenuity": "（予定）未利用バイオマスの液体肥料化を自動化して難しさ・作業負荷を解消",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "会社設立の発表のみで販売開始・有料提供を確認できない。農研機構（研究機関）との共同出資の性格もあるため保留",
+   "facts_confirmed": "2026-02-02設立、農研機構発・旭化成発ベンチャー、事業内容の予定",
+   "todo": "販売開始・顧客実績の確認、旭化成の出資・関係の詳細",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahi-kasei.com/content/dam/asahi-kasei/jp/ja/news/2026/pdf/ze260224.pdf",
+     "title": "バイオマスを肥料源とした養液栽培技術のベンチャーとして農研ネイチャー・ポニックス株式会社を設立",
+     "published": "2026-02-24",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "設立、背景、事業内容"
+    }
+   ],
+   "fact_vs_inference_note": "事業内容は予定として記載されたもの"
+  },
+  {
+   "company_code": "4183",
+   "entity": "三井化学株式会社（新事業開発センター 細胞培養ソリューション室）",
+   "parent": "三井化学株式会社（4183）",
+   "entity_type": "自社",
+   "business_name": "細胞培養プレート『InnoCell®』（2026年新製品：高酸素透過性培養プレートPタイプ）",
+   "verdict": "収録",
+   "region": "日本・米国ほか（中国は別ブランド『亿能适迩™』で展開）",
+   "launch_date": "Pタイプは2026-10-01発売。InnoCellシリーズ自体の初回発売時期は未確認",
+   "target_customer_problem": "創薬研究でオルガノイド等3D細胞モデルを作る際、組織内部への酸素供給不足で細胞機能・均一性・データ再現性が損なわれる研究者・製薬企業",
+   "offering_value": "自社の高酸素透過性材料＋細胞接着性表面処理＋低自家蛍光・低薬剤吸着を組み合わせた培養プレート（6〜384ウェル等の製品ラインアップ）",
+   "revenue_model": "製品販売（価格は未確認、問合せ・購入窓口は新事業開発センター）",
+   "origin_assets": "三井化学が長年培った基幹技術（高酸素透過性材料・表面処理技術）",
+   "paid_evidence": "2026-10-05リリースで『2026年10月1日より発売を開始』、製品購入の問合せ先を明記[1]。製品番号付きの製品リスト（2026年9月版カタログ）[2]",
+   "scalability": "型番体系化された製品ラインアップ（FPシリーズ6/24/96/384ウェル等）をカタログ販売し、日本・米国の研究機関で使用事例、中国でも別ブランドで展開[1][2]（顧客数は未確認）",
+   "ingenuity": "化学素材メーカーが自社の高機能材料を研究用消耗品（培養プレート）として製品化し、ライフサイエンス領域に新規参入",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "売上・顧客数は未公表（未確認）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "該当",
+    "viewpoint": "自社資産の転用（既存素材技術の別業界転用）",
+    "comparison": "既存のポリスチレン製培養プレート、従来の多孔膜インサート",
+    "difference": "高酸素透過性材料で培養組織内部へ酸素を供給、低自家蛍光・低薬剤吸着で観察・評価まで一貫対応",
+    "effect": "関西医科大学の心臓オルガノイド培養でポリスチレン製比べ組織厚がより均一・増加、ミシガン大学では多孔膜インサートを使わずに上皮バリア機能を高感度・低ばらつきで評価（各研究者コメント・比較画像）[1]"
+   },
+   "reason": "基本条件（自社技術による製品化、具体的製品、2026-10発売、型番化された共通製品の販売、従来プレート比の違い）を確認。Bは素材技術の創薬研究用途への転用と使用者による比較効果で該当。素材メーカーが自社材料を最終消耗品化して新市場に入る参考例",
+   "facts_confirmed": "Pタイプ2026-10-01発売、製品ラインアップ、使用事例2件、新事業開発センター所管",
+   "todo": "InnoCellシリーズの初回発売時期、販売実績（売上・顧客数）、価格",
+   "current_status": "提供中",
+   "service_url": "https://jp.mitsuichemicals.com/en/special/innocell/index.htm",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_1005/index.htm",
+     "title": "オルガノイド創薬を加速する高酸素透過性培養プレート「InnoCell® Pタイプ」を発売",
+     "published": "2026-10-05",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "発売日、製品特長、使用者比較結果、問合せ窓口（新事業開発センター）"
+    },
+    {
+     "id": 2,
+     "url": "https://jp.mitsuichemicals.com/en/special/innocell/assets/pdf/InnoCell_catalog_List%20of%20Products_CA-E-26-01-2026%20September.pdf",
+     "title": "InnoCell List of Products（catalog CA-E-26-01, 2026 September）",
+     "published": "2026-09",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "製品ラインアップ（一部Under Development）"
+    }
+   ],
+   "fact_vs_inference_note": "発売・特長・使用者評価は事実。B該当は調査者評価。使用事例は研究機関による評価で有料顧客かは未確認。一部型番は開発中"
+  },
+  {
+   "company_code": "4183",
+   "entity": "三井化学株式会社",
+   "parent": "三井化学株式会社（4183）",
+   "entity_type": "自社",
+   "business_name": "海水ミネラル由来の新規複合材『NAGORI®』（MOLp発）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認（2026-03-05トンボ鉛筆『FUMI』発売で採用）",
+   "target_customer_problem": "陶器・石のような質感・重さ・熱伝導性を、割れにくく成形しやすい樹脂で実現したい製品メーカー",
+   "offering_value": "海水由来ミネラル成分を最大75%配合したコンパウンド材料",
+   "revenue_model": "素材販売（価格未確認）",
+   "origin_assets": "三井化学のコンパウンド技術、社員有志のオープン・ラボラトリー活動MOLp",
+   "paid_evidence": "トンボ鉛筆『FUMI』（税抜2,000円、2026-03-05発売）の胴軸に採用[1]。三井化学からの素材販売条件は未確認",
+   "scalability": "未確認（本文で確認できた採用は1件）",
+   "ingenuity": "社内の自由活動から生まれた素材を感性価値（触感・重さ）で訴求",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "2026年に採用製品が発売されたが、複数顧客への展開・素材事業としての販売実績、A・Bの根拠が未確認のため保留",
+   "facts_confirmed": "NAGORIの組成・特長、FUMIへの採用、MOLp発",
+   "todo": "他の採用実績、素材販売開始時期・実績",
+   "current_status": "提供中",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_0303/index.htm",
+     "title": "海のミネラルから生まれた新規複合材「NAGORI®」がトンボ鉛筆の新触感シャープペンシル「FUMI」に採用",
+     "published": "2026-03-03",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "素材特長、採用、発売日・価格、MOLp由来"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "4183",
+   "entity": "三井化学株式会社",
+   "parent": "三井化学株式会社（4183）",
+   "entity_type": "自社",
+   "business_name": "物流倉庫の『机上サーベイ』（異常気象リスク評価）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-04（自社で本格導入）",
+   "target_customer_problem": "自然災害による物流停止リスクのある物流倉庫のリスク評価",
+   "offering_value": "立地・保管内容等のデータで倉庫リスクを評価し、調査時間を約90%短縮",
+   "revenue_model": "なし（社内施策）",
+   "origin_assets": "自社物流管理、保険会社・第三者専門家との連携",
+   "paid_evidence": "外部有料提供の記載なし[1]",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "自社の物流リスク管理の効率化（社内業務改善）であり、外部顧客への有料提供ではないため除外",
+   "facts_confirmed": "2026年4月から全国倉庫で本格導入、調査時間約90%短縮",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://jp.mitsuichemicals.com/jp/release/2026/2026_0512_1/index.htm",
+     "title": "三井化学、異常気象リスクに備えた物流倉庫のリスクサーベイを加速",
+     "published": "2026-05-12",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "社内導入であること、効果"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "2502",
+   "entity": "アサヒバイオサイクル株式会社",
+   "parent": "アサヒグループホールディングス株式会社（2502）",
+   "entity_type": "子会社",
+   "business_name": "ビール酵母細胞壁由来の農業資材（アグリ事業）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "収量・耐病性・土壌（水はけ等）の課題を抱える農業生産者、節水型乾田直播に取り組む稲作者、ゴルフ場・公園等の緑化管理者",
+   "offering_value": "ビール製造副産物の酵母細胞壁を独自技術（特許）で加工した農業資材。植物活性化と土壌改良により収量増・耐病性向上・農薬低減を支援",
+   "revenue_model": "農業資材の販売と推定（価格・販売形態は本文で未確認）",
+   "origin_assets": "ビール製造の副産物（ビール酵母細胞壁）、約10年の研究による加工技術（特許第5555818号・第5715044号）",
+   "paid_evidence": "事業ページで『農業資材を展開』と記載[2]。価格・販売条件・販売開始時期は未確認",
+   "scalability": "いちご・枝豆・トマト・柑橘・水稲など作物別事例、農業・施設緑化での活用事例を掲載[3]",
+   "ingenuity": "これまで不溶性で活用が限られたビール酵母細胞壁を農業資材化し、副産物を収益源に転換",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（副産物の別用途化）",
+    "comparison": "通常栽培（資材不使用）／従来の水稲栽培",
+    "difference": "ビール酵母細胞壁由来資材の散布・潅水による植物活性化・土壌改良",
+    "effect": "岐阜の水田跡地でサツマイモ収穫量前年比約1.3倍・収穫2週間早期化[3]、節水型乾田直播で温室効果ガス約63%削減（NEWGREENのCFP算出、2025-05リリース）[4]。仕組みとしては該当可能性が高いが有料提供の根拠未確認のため判定保留"
+   },
+   "reason": "副産物転用の工夫と顧客効果の事例は確認できたが、有料販売の根拠（価格・販売開始）と提供開始時期を本文で確認できないため保留",
+   "facts_confirmed": "2026-03にSDGsアワード経済部門賞受賞、特許、活用事例、2026年5月現在の特許表記",
+   "todo": "販売開始時期・価格・販売チャネル・販売実績（面積・売上）",
+   "current_status": "提供中",
+   "service_url": "https://www.asahibiocycle.com/ja/agri/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahibiocycle.com/ja/company/press/20260324/",
+     "title": "「ニューズウィーク日本版 SDGsアワード2025」経済部門賞を受賞",
+     "published": "2026-03-24（URLより。受賞日3月16日）",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "節水型乾田直播での活用、副産物の新たな活用法として評価"
+    },
+    {
+     "id": 2,
+     "url": "https://www.asahibiocycle.com/ja/agri/about/",
+     "title": "ビール酵母資材について | アサヒバイオサイクル",
+     "published": "不明（特許表記2026年5月現在）",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "副産物活用の経緯、独自技術・特許"
+    },
+    {
+     "id": 3,
+     "url": "https://www.asahibiocycle.com/ja/agri/use/",
+     "title": "ビール酵母資材活用事例「農業」",
+     "published": "不明",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "作物別の効果事例（サツマイモ1.3倍等）"
+    },
+    {
+     "id": 4,
+     "url": "https://www.asahibiocycle.com/ja/company/press/20250520/",
+     "title": "栽培時に排出される温室効果ガスを削減した米の流通に向けた取り組みを推進",
+     "published": "2025-05-20（URLより）",
+     "in_period_2026": false,
+     "body_read": true,
+     "supports": "GHG約63%削減、2024年の米の試験販売（補足資料）"
+    }
+   ],
+   "fact_vs_inference_note": "2026年情報は受賞リリース。効果事例は会社掲載の事例。有料性は未確認"
+  },
+  {
+   "company_code": "2502",
+   "entity": "アサヒ飲料株式会社",
+   "parent": "アサヒグループホールディングス株式会社（2502）",
+   "entity_type": "子会社",
+   "business_name": "カルピスじゃぐち（蛇口から『カルピス』が飲める機材サービス）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026-07-09（本格的な事業運営開始・設置先拡大）",
+   "target_customer_problem": "ホテル・温浴施設・レジャー施設・高齢者施設で利用者向けの特別な体験価値を提供したい施設",
+   "offering_value": "蛇口をひねるとカルピスが出る機材を設置し体験価値を提供",
+   "revenue_model": "未確認（設置料・飲料販売等の課金形態不明）",
+   "origin_assets": "『カルピス』ブランド・商品",
+   "paid_evidence": "未確認（『本格的な事業運営を開始』の記載のみで料金・有料契約の記載なし）[1]",
+   "scalability": "2025年実証で計10台設置、年内50台設置予定、2030年累計1,000台目標（計画）[1]",
+   "ingenuity": "飲料を体験型サービスとして施設に提供",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "実証設置10台（2025〜2026年5月時点）。以降は計画値",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "本格運営開始の発表はあるが、有料提供の根拠（料金・契約形態）が確認できず、実績は実証段階の設置台数のみのため保留",
+   "facts_confirmed": "2025年実証10台、2026-07-09から本格運営・設置拡大、年内50台予定",
+   "todo": "課金形態（設置料・レンタル・飲料販売）と有料設置台数",
+   "current_status": "提供中",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahiinryo.co.jp/company/newsrelease/2026/pick_0706.html",
+     "title": "蛇口をひねると「カルピス」が飲める『カルピスじゃぐち』 7月9日から設置先を拡大、本格的な事業運営開始",
+     "published": "2026-07-06",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "本格運営開始、実証実績、設置計画"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "2502",
+   "entity": "アサヒグループジャパン株式会社",
+   "parent": "アサヒグループホールディングス株式会社（2502）",
+   "entity_type": "子会社",
+   "business_name": "酵母由来の非動物性ミルク『LIKE MILK』",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2025-04（Makuake応援購入）、2025-07〜11 店舗・Amazon数量限定販売、2026-05-12 1都3県の一部企業で発売",
+   "target_customer_problem": "乳アレルギー等で牛乳を飲めない人・食の多様性（フードダイバーシティ）への対応",
+   "offering_value": "アサヒ独自の酵母技術による日本初の酵母由来非動物性ミルク。アレルギー特定原材料等28品目不使用、牛乳同程度のたんぱく質・カルシウム、脂質38%低減",
+   "revenue_model": "商品販売（クイーンズ伊勢丹・イトーヨーカドー一部店舗、Amazon、企業向け）。価格は本文で未確認",
+   "origin_assets": "アサヒグループの酵母技術",
+   "paid_evidence": "2026-05-12発売、取扱店（クイーンズ伊勢丹、イトーヨーカドーの一部店舗）とAmazon販売URLを記載[1]。Makuake応援購入総額2,216,500円（目標30万円）[1]",
+   "scalability": "小売店・EC・企業向けと販路拡大中[1]",
+   "ingenuity": "ビール等で培った酵母技術を乳代替飲料に転用",
+   "A": {
+    "judgement": "参考実績あり",
+    "viewpoint": "クラウドファンディング実績",
+    "evidence": "Makuake応援購入総額2,216,500円（目標300,000円の7倍超、2025年4〜6月）。継続的な売上推移は未確認",
+    "period": "2025年4〜6月"
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用（候補）",
+    "comparison": "牛乳・既存の植物性ミルク",
+    "difference": "酵母由来、28品目不使用、牛乳同程度のたんぱく質・カルシウム",
+    "effect": "購入者の期待コメント（『家族が乳アレルギーをもっているので楽しみ』等）のみで使用後の効果は未確認"
+   },
+   "reason": "有料販売は確認できるが、単一食品の商品展開としての色彩が強く、Bの顧客効果・Aの売上推移が確認できないため保留",
+   "facts_confirmed": "発売経緯、取扱店、栄養特長、Makuake実績",
+   "todo": "販売実績推移、1000ml品・企業向け販売の内容、価格",
+   "current_status": "提供中",
+   "service_url": "https://www.asahi-like.com/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahigroup-japan.co.jp/news/2026/0427.html",
+     "title": "酵母由来の非動物性ミルク『LIKE MILK 200ml』1都3県の一部企業で5月12日から発売",
+     "published": "2026-04-27",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "発売、販路、Makuake実績、商品特長"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "2502",
+   "entity": "アサヒユウアス株式会社",
+   "parent": "アサヒグループホールディングス株式会社（2502）",
+   "entity_type": "子会社",
+   "business_name": "KAELOOPタンブラー／KAELOOPギフトボックス（海洋生分解性バイオマスプラスチック100%タンブラー）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "タンブラー2025-10、ギフトボックス2026-07-20（EC販売）",
+   "target_customer_problem": "海洋プラスチック問題への関心がある消費者・アウトドア利用者",
+   "offering_value": "海洋生分解性バイオマスプラスチック100%のタンブラーと環境絵本のセット",
+   "revenue_model": "EC物販（1個セット税込5,500円、2個セット税込7,150円）",
+   "origin_assets": "アサヒグループのサステナビリティ事業会社（2022年設立）としての取組。素材の自社技術かは未確認",
+   "paid_evidence": "ギフトボックスの税込価格とEC販売開始日（2026-07-20）を確認[1]",
+   "scalability": "自社EC『アサヒユウアスモール』等で販売",
+   "ingenuity": "クラウドファンディング（2026年2月）で制作した絵本と組み合わせ環境教育的価値を付加",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "有料販売は確認できるが、自社資産の活用や従来比の仕組みの違い・顧客効果、販売実績が確認できず保留（物販の新商品に近い）",
+   "facts_confirmed": "価格、販売開始日、タンブラーの販売開始時期",
+   "todo": "素材の出自（自社技術か）、販売実績",
+   "current_status": "提供中",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000235.000058947.html",
+     "title": "オリジナル絵本付き「KAELOOPタンブラー」（アサヒグループHD PR TIMES）",
+     "published": "2026-07-13",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "商品概要、価格、販売開始、クラウドファンディング"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  },
+  {
+   "company_code": "2502",
+   "entity": "アサヒ飲料株式会社",
+   "parent": "アサヒグループホールディングス株式会社（2502）",
+   "entity_type": "子会社",
+   "business_name": "CO2吸収材を配合した『二酸化タイル』（CO2を食べる自販機の吸収材活用）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "賃貸マンションへの導入は2027年4月以降の予定",
+   "target_customer_problem": "脱炭素建材を求める不動産デベロッパー",
+   "offering_value": "自販機内の吸収材で回収したCO2を配合したタイル（日本エムテクスと共同開発）",
+   "revenue_model": "未確認",
+   "origin_assets": "CO2を食べる自販機（2023年6月展開開始、2026年7月末時点9,000台以上）",
+   "paid_evidence": "未確認（導入予定のみ）[1]",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "タイルの物件導入は2027年4月以降の予定で、対象期間内に有料提供が確認できない（販売予定のみ）ため除外",
+   "facts_confirmed": "2026-09-15から建築現場に自販機設置、タイル導入は2027-04以降予定、自販機9,000台以上",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.asahiinryo.co.jp/company/newsrelease/2026/pick_0907.html",
+     "title": "CO2吸収材を活用した二酸化タイルを賃貸マンション初導入",
+     "published": "2026-09-07",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "導入予定時期、共同開発、自販機設置台数"
+    }
+   ],
+   "fact_vs_inference_note": ""
+  }
+ ]
 }
