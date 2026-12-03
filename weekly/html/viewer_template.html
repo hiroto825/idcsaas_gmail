@@ -1,0 +1,146 @@
+<title>新規事業リサーチ結果</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, research desk bulletin
+   IDEA a sieve: every release of the day enters at the top, only a few survive to the bottom
+   PICTURE the funnel drawn as stacked horizontal bars at true scale, each labelled with its count
+   COLOUR white ground, ink #14161a, deep teal #0b5d63 for 収録, amber for 保留, grey for 除外
+   TYPE Noto Sans JP + Inter for figures
+   LAYOUT title + period; funnel left, key figures right; then 収録 cards, then 保留・除外 list, then all releases */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7eef0);--mute:light-dark(#5b646b,#93a3a8);--rule:light-dark(#dfe3e6,#24343a);--teal:light-dark(#0b5d63,#5fc3c9);--tealbg:light-dark(#e6f1f1,#12292c);--amb:light-dark(#8a5a00,#f3c260);--ambbg:light-dark(#fff4d6,#2b2410);--grey:light-dark(#6b7378,#8c999e);--greybg:light-dark(#eef0f1,#1a2427);--panel:light-dark(#f6f8f9,#111d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Inter",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band+.band{border-top:1px solid var(--rule)}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 24px}
+h2{font-size:22px;margin:0 0 16px}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.fun{display:grid;gap:8px}
+.fr{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:14px}
+.fr .bar{height:26px;border-radius:4px;background:var(--teal);opacity:.25}
+.fr.hi .bar{opacity:1}
+.fr .n{text-align:right;font:600 16px Inter,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.k{border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--panel)}
+.k b{display:block;font:700 clamp(28px,4vw,40px)/1.1 Inter,sans-serif}
+.k span{font-size:14px;color:var(--mute)}
+.k.acc b{color:var(--teal)}.k.hold b{color:var(--amb)}.k.ex b{color:var(--grey)}
+.meta{font-size:13px;color:var(--mute);margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:20px;background:var(--bg)}
+.card h3{font-size:19px;margin:6px 0 4px;line-height:1.35}
+.org{color:var(--mute);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.tag{font-size:13px;padding:2px 9px;border-radius:99px;background:var(--tealbg);color:var(--teal);white-space:nowrap}
+.tag.off{background:var(--greybg);color:var(--grey)}
+.card p{margin:8px 0;font-size:15px}
+.lbl{font-weight:700;font-size:14px;display:block;margin-top:12px}
+.feat{white-space:pre-wrap;font-size:15px;background:var(--panel);border-radius:8px;padding:10px 12px;margin-top:4px}
+.src{font-size:13px;margin:4px 0;overflow-wrap:anywhere}
+a{color:var(--teal)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+button{font:inherit;font-size:14px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:40px;flex:1 1 220px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.v{font-weight:700;white-space:nowrap}.v.保留{color:var(--amb)}.v.除外{color:var(--grey)}.v.収録{color:var(--teal)}
+details summary{cursor:pointer;font-weight:700;font-size:18px;padding:6px 0}
+.empty{padding:20px;border:1px dashed var(--rule);border-radius:10px;color:var(--mute)}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fr{grid-template-columns:7.5em minmax(0,1fr) 4em;font-size:13px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute);flex:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>新規事業リサーチ結果</h1>
+  <p class="sub" id="period"></p>
+  <div class="top">
+    <div><h2 id="funTitle">リリースから収録までのふるい</h2><div class="fun" id="fun"></div></div>
+    <div>
+      <div class="kpis">
+        <div class="k acc"><b id="kA">0</b><span>収録</span></div>
+        <div class="k hold"><b id="kH">0</b><span>保留</span></div>
+        <div class="k ex"><b id="kE">0</b><span>除外</span></div>
+      </div>
+      <p class="meta" id="meta"></p>
+      <p class="meta">判定：収録＝基準を満たすと一次情報で確認／保留＝根拠不足で判断できない（非該当とは限らない）／除外＝基準外と確認。AI が作成したため、使う前に出典で確認してください。</p>
+    </div>
+  </div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>収録事例</h2>
+  <div class="cards" id="cards"></div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>保留・除外</h2>
+  <div class="tools" id="vt">
+    <button data-v="all" aria-pressed="true">すべて</button><button data-v="保留" aria-pressed="false">保留</button><button data-v="除外" aria-pressed="false">除外</button>
+    <input type="search" id="q" placeholder="企業名・事業名で絞り込み" aria-label="絞り込み">
+  </div>
+  <div class="scroll"><table class="stack"><thead><tr><th>判定</th><th>コード</th><th>事業主体</th><th>事業名</th><th>理由</th><th>出典</th></tr></thead><tbody id="others"></tbody></table></div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <details><summary id="allSum">収集した全リリース</summary>
+  <div class="tools" style="margin-top:12px"><input type="search" id="q2" placeholder="企業名・タイトルで絞り込み" aria-label="全リリースの絞り込み"></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>日時</th><th>情報源</th><th>企業</th><th>タイトル</th><th>処理結果</th></tr></thead><tbody id="all"></tbody></table></div>
+  </details>
+</div></div>
+
+<script>
+{
+const D=/*__DATA__*/null||{period:["",""],cases:[],releases:[]};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url=u=>/^https?:\/\//.test(u||"")?esc(u):"#";
+const P=D.period||["",""];
+$("period").textContent=(P[0]===P[1]?`${P[0]} の1日分`:`${P[0]} 〜 ${P[1]}`)+"　｜　国内上場企業（約3,700社）とその子会社";
+const R=D.releases,C=D.cases;
+const cnt=s=>R.filter(r=>s.includes(r.stage)).length;
+const acc=C.filter(c=>c.verdict==="収録"),hold=C.filter(c=>c.verdict==="保留"),ex=C.filter(c=>c.verdict==="除外");
+const rows=[["収集したリリース",R.length],["ルール除外の後",cnt(["ai_out","cand","verified"])],["AI 一次選別の候補",cnt(["cand","verified"])],["AI 精査した事例",C.length],["収録",acc.length]];
+const max=Math.max(1,R.length);
+$("fun").innerHTML=rows.map((r,i)=>`<div class="fr${i===4?" hi":""}"><span>${r[0]}</span><div class="bar" style="width:${Math.max(r[1]?1.2:0,r[1]/max*100)}%"></div><span class="n">${r[1].toLocaleString()}</span></div>`).join("");
+$("funTitle").textContent=`${R.length.toLocaleString()}件のリリースから ${acc.length}件を収録`;
+$("kA").textContent=acc.length;$("kH").textContent=hold.length;$("kE").textContent=ex.length;
+const src=R.reduce((a,r)=>(a[r.src]=(a[r.src]||0)+1,a),{});
+$("meta").textContent=`TDnet ${src["TDnet"]||0}件／PR TIMES ${src["PR TIMES"]||0}件（${D.feeds||0}アカウント確認）・収集 ${String(D.collected_at||"").replace("T"," ")}`;
+const j=(c,a,b)=>(c&&c[a]&&c[a][b])||"";
+const tagAB=c=>`<span class="tag${j(c,"A","judgement")==="該当"?"":" off"}">A 成功実績：${esc(j(c,"A","judgement")||"未確認")}</span><span class="tag${j(c,"B","judgement")==="該当"?"":" off"}">B 独自性：${esc(j(c,"B","judgement")||"未確認")}</span>`;
+const srcs=c=>(c.sources||[]).map(s=>`<div class="src">[${esc(s.id)}] <a href="${url(s.url)}">${esc(s.title||s.url)}</a>（${esc(s.published)}）</div>`).join("");
+$("cards").innerHTML=acc.length?acc.map(c=>{const f=c.final||{};return `<article class="card">
+<div class="org">${esc(f.organization_name||c.entity)}　${esc(c.parent||"")}</div>
+<h3>${esc(c.business_name)}</h3>
+<div class="tags"><span class="tag">${esc(c.entity_type||"")}</span>${tagAB(c)}</div>
+<p>${esc(f.summary||c.offering_value)}</p>
+<span class="lbl">顧客と課題</span><p>${esc(f.customer||"")}${f.problem?"：":""}${esc(f.problem||c.target_customer_problem)}</p>
+<span class="lbl">提供価値</span><p>${esc(f.value||c.offering_value)}</p>
+<span class="lbl">活用した資産</span><p>${esc(f.assets||c.origin_assets)}</p>
+${f.features?`<span class="lbl">機能・特徴</span><div class="feat">${esc(f.features)}</div>`:""}
+<span class="lbl">独自性</span><p>${esc(f.uniqueness||c.ingenuity)}</p>
+<span class="lbl">有料の根拠</span><p>${esc(c.paid_evidence)}</p>
+<span class="lbl">出典</span>${srcs(c)}</article>`}).join(""):`<div class="empty">この期間に収録基準を満たす事例は見つかりませんでした。保留の事例は追加確認で収録になる可能性があります。</div>`;
+let vf="all";
+function drawOthers(){const q=$("q").value.trim().toLowerCase();
+ const list=[...hold,...ex].filter(c=>(vf==="all"||c.verdict===vf)&&(!q||`${c.entity} ${c.business_name} ${c.company_code}`.toLowerCase().includes(q)));
+ $("others").innerHTML=list.length?list.map(c=>`<tr><td data-l="判定" class="v ${esc(c.verdict)}">${esc(c.verdict)}</td><td data-l="コード">${esc(c.company_code)}</td><td data-l="事業主体">${esc(c.entity)}</td><td data-l="事業名">${esc(c.business_name)}</td><td data-l="理由">${esc(c.reason)}${c.todo?`<br><small>要確認：${esc(c.todo)}</small>`:""}</td><td data-l="出典">${(c.sources||[]).slice(0,2).map(s=>`<a href="${url(s.url)}">[${esc(s.id)}]</a>`).join(" ")}</td></tr>`).join(""):`<tr><td colspan="6" class="empty">該当なし</td></tr>`}
+$("vt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;vf=b.dataset.v;$("vt").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawOthers()});
+$("q").addEventListener("input",drawOthers);
+const ST={rule:"ルール除外",ai_out:"AI選別で対象外",cand:"候補（未精査）",verified:"精査済み"};
+function drawAll(){const q=$("q2").value.trim().toLowerCase();
+ const list=R.filter(r=>!q||`${r.co} ${r.title} ${r.code}`.toLowerCase().includes(q)).slice(0,1500);
+ $("all").innerHTML=list.map(r=>`<tr><td data-l="日時" style="white-space:nowrap">${esc(r.date)}</td><td data-l="情報源">${esc(r.src)}</td><td data-l="企業">${esc(r.co)}</td><td data-l="タイトル"><a href="${url(r.url)}">${esc(r.title)}</a></td><td data-l="処理結果">${esc(ST[r.stage])}${r.why?`<br><small>${esc(r.why)}</small>`:""}</td></tr>`).join("")}
+$("q2").addEventListener("input",drawAll);
+$("allSum").textContent=`収集した全リリース（${R.length.toLocaleString()}件）`;
+drawOthers();drawAll();
+}
+</script>

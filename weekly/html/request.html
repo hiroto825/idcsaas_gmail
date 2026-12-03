@@ -1,0 +1,150 @@
+<title>新規事業リサーチ依頼</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a request slip for an internal research desk
+   IDEA a printed work order: fill in the period, the slip computes what will happen and the text to hand over
+   PICTURE the pipeline route drawn as five stations with live estimates for the chosen period
+   COLOUR white ground, ink #14161a, deep teal #0b5d63 leads, warm amber for warnings
+   TYPE Noto Sans JP + Inter for figures
+   LAYOUT title top; left form + slip, right route; phone stacks title, route, form, slip */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7eef0);--mute:light-dark(#5b646b,#93a3a8);--rule:light-dark(#dfe3e6,#24343a);--teal:light-dark(#0b5d63,#5fc3c9);--tealbg:light-dark(#e6f1f1,#12292c);--warn:light-dark(#8a5a00,#f3c260);--warnbg:light-dark(#fff4d6,#2b2410);--panel:light-dark(#f6f8f9,#111d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Inter",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-.02em;margin:0 0 8px;font-weight:700}
+.lead{color:var(--mute);margin:0 0 28px;max-width:62ch}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.panel{border:1px solid var(--rule);border-radius:10px;padding:20px;background:var(--panel)}
+h2{font-size:18px;margin:0 0 14px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+button{font:inherit;font-size:15px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);padding:9px 14px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:14px;color:var(--mute);display:block;margin-bottom:4px}
+input[type=date]{font:inherit;font-size:16px;width:100%;padding:9px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.checks{margin-top:14px;display:grid;gap:6px}
+.checks label{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px;margin:0}
+.checks input{width:18px;height:18px;accent-color:var(--teal)}
+.msg{margin-top:14px;padding:10px 12px;border-radius:8px;font-size:14px}
+.msg.warn{background:var(--warnbg);color:var(--warn)}
+.msg.ok{background:var(--tealbg);color:var(--teal)}
+.slip{margin-top:20px;border:1.5px dashed var(--teal);border-radius:10px;padding:16px;background:var(--bg)}
+.slip pre{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.7 "Noto Sans JP",system-ui,sans-serif}
+.copy{background:var(--teal);color:var(--bg);border-color:var(--teal);font-weight:700}
+.copied{font-size:14px;color:var(--teal);margin-left:10px}
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:4px;background:var(--teal);border-radius:2px}
+.st{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:14px;align-items:start;padding:10px 0}
+.dot{width:46px;height:46px;border-radius:50%;background:var(--bg);border:4px solid var(--teal);display:grid;place-items:center;font:700 16px Inter,sans-serif;color:var(--teal);position:relative}
+.st.ai .dot{background:var(--teal);color:var(--bg)}
+.st h3{margin:4px 0 2px;font-size:16px}
+.st p{margin:0;color:var(--mute);font-size:14px}
+.fig{text-align:right;white-space:nowrap;font:600 15px Inter,"Noto Sans JP",sans-serif;padding-top:4px}
+.fig small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.total{display:flex;flex-wrap:wrap;gap:24px;margin-top:16px;padding-top:16px;border-top:1px solid var(--rule)}
+.total div{font-size:14px;color:var(--mute)}
+.total b{display:block;font:700 clamp(24px,3vw,32px)/1.1 Inter,"Noto Sans JP",sans-serif;color:var(--ink)}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.routebox{order:-1}}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>新規事業リサーチ依頼</h1>
+  <p class="lead">期間を選ぶと、Claude Code に貼り付ける依頼文と、処理の流れ・所要時間の目安を表示します。費用は0円（サブスク内で実行）。</p>
+
+  <div class="grid">
+    <form class="panel" id="f">
+      <h2>1. 期間を選ぶ</h2>
+      <div class="presets" id="presets">
+        <button type="button" data-p="y" aria-pressed="true">前営業日</button>
+        <button type="button" data-p="w" aria-pressed="false">先週（月〜日）</button>
+        <button type="button" data-p="t" aria-pressed="false">今週（今日まで）</button>
+      </div>
+      <div class="dates">
+        <div><label for="s">開始日</label><input type="date" id="s"></div>
+        <div><label for="e">終了日</label><input type="date" id="e"></div>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="sheet"> Google スプレッドシートにも転記する</label>
+        <label><input type="checkbox" id="viewer" checked> 閲覧用HTMLページも作る</label>
+      </div>
+      <div id="msg" class="msg ok"></div>
+
+      <div class="slip">
+        <h2>2. この依頼文を Claude Code に貼り付ける</h2>
+        <pre id="out"></pre>
+        <button type="button" class="copy" id="copy">依頼文をコピー</button><span class="copied" id="copied" aria-live="polite"></span>
+      </div>
+    </form>
+
+    <div class="panel routebox">
+      <h2>処理の流れと目安（<span id="days">1</span>日分）</h2>
+      <ol class="route" id="route"></ol>
+      <div class="total">
+        <div><b id="tTime">—</b>所要時間の目安</div>
+        <div><b id="tRel">—</b>収集リリース数の目安</div>
+        <div><b>0円</b>費用</div>
+      </div>
+      <p class="note">目安は 2026年11月の実測（TDnet 約170件／営業日、ルール除外後 約35%）からの概算。PR TIMES の件数は初回実行後に更新します。</p>
+    </div>
+  </div>
+</div></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const DAY=864e5;
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const parse=s=>new Date(s+"T00:00:00");
+const today=new Date();today.setHours(0,0,0,0);
+function prevBiz(d){const x=new Date(d-DAY);while(x.getDay()===0||x.getDay()===6)x.setTime(x-DAY);return x}
+function preset(p){
+  let s,e;
+  if(p==="y"){s=e=prevBiz(today)}
+  else if(p==="w"){const dow=(today.getDay()+6)%7;e=new Date(today-(dow+1)*DAY);s=new Date(e-6*DAY)}
+  else{const dow=(today.getDay()+6)%7;s=new Date(today-dow*DAY);e=new Date(today-DAY);if(e<s)e=s}
+  $("s").value=iso(s);$("e").value=iso(e);
+  document.querySelectorAll("#presets button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===p));
+  render();
+}
+function bizDays(s,e){let n=0;for(let d=new Date(s);d<=e;d=new Date(d.getTime()+DAY))if(d.getDay()%6)n++;return n}
+function fmtMin(m){return m<60?`約${Math.round(m/5)*5||5}分`:`約${(m/60).toFixed(1).replace(".0","")}時間`}
+function render(){
+  const s=parse($("s").value),e=parse($("e").value);
+  const days=Math.round((e-s)/DAY)+1,biz=bizDays(s,e);
+  const msgs=[];let bad=false;
+  if(!(days>0)){msgs.push("終了日が開始日より前です。");bad=true}
+  if(s<new Date(today-31*DAY))msgs.push("開始日が31日より前です。TDnet は約1か月分しか残らないため、古い日の適時開示は取れません。");
+  if(e>=today)msgs.push("今日の分は途中までしか取れません。前日までにすると確実です。");
+  if(days>7)msgs.push("8日以上は精査に時間がかかります。1週間ずつに分けるのがおすすめです。");
+  const m=$("msg");m.className="msg "+(msgs.length?"warn":"ok");m.textContent=msgs.length?msgs.join(" "):"この期間で実行できます。";
+  $("days").textContent=Math.max(days,0);
+  const rel=Math.round(biz*170*1.4),screen=Math.round(rel*.35),cand=Math.round(screen*.3);
+  const st=[
+    ["1","リリース収集","TDnet（全上場企業）＋ PR TIMES（約1,500社の企業ページ）",`${rel.toLocaleString()}件`,"約25分",25+days*.3,false],
+    ["2","ルール除外","決算・配当・人事などをキーワードで除外",`→ ${screen.toLocaleString()}件`,"数秒",0,false],
+    ["3","AI 一次選別","Haiku がタイトルと概要で「候補／対象外」を判定",`→ ${cand.toLocaleString()}件`,fmtMin(5+screen/60),5+screen/60,true],
+    ["4","AI 精査","Sonnet が本文を読み、収録・保留・除外を判定",`候補 ${cand}件`,fmtMin(10+cand*1.5),10+cand*1.5,true],
+    ["5","出力","Excel"+($("viewer").checked?"＋閲覧用HTML":"")+($("sheet").checked?"＋スプレッドシート":""),"⓪〜⑦シート","数分",3,false]];
+  $("route").innerHTML=st.map(r=>`<li class="st${r[6]?" ai":""}"><div class="dot">${r[0]}</div><div><h3>${r[1]}</h3><p>${r[2]}</p></div><div class="fig">${r[3]}<small>${r[4]}</small></div></li>`).join("");
+  $("tTime").textContent=bad?"—":fmtMin(st.reduce((a,r)=>a+r[5],0));
+  $("tRel").textContent=bad?"—":`約${rel.toLocaleString()}件`;
+  const range=$("s").value===$("e").value?`${$("s").value} の1日分`:`${$("s").value}〜${$("e").value}`;
+  const extra=[$("viewer").checked&&"閲覧用HTMLページも作って",$("sheet").checked&&"Google スプレッドシートにも転記して"].filter(Boolean);
+  $("out").textContent=bad?"期間を確認してください。":`weekly/README.md の手順で、${range}の新規事業リサーチをやって。\n結果は Excel で出力して${extra.length?"、"+extra.join("、"):""}。`;
+  $("copied").textContent="";
+}
+$("presets").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)preset(b.dataset.p)});
+["s","e"].forEach(id=>$(id).addEventListener("input",()=>{document.querySelectorAll("#presets button").forEach(b=>b.setAttribute("aria-pressed","false"));render()}));
+["sheet","viewer"].forEach(id=>$(id).addEventListener("change",render));
+$("f").addEventListener("submit",ev=>ev.preventDefault());
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("out").textContent);$("copied").textContent="コピーしました"}catch(_){const r=document.createRange();r.selectNodeContents($("out"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$("copied").textContent="選択しました。Ctrl+C（⌘C）でコピーしてください"}});
+preset("y");
+}
+</script>
