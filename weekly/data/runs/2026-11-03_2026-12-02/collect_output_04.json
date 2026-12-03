@@ -66,7 +66,7 @@
    "note": "本文に料金は「月額5,000円～」とあるが、対象範囲が曖昧",
    "final": {
     "organization_name": "株式会社ベクターホールディングス",
-    "url": "",
+    "url": "https://virtualoffice.dmm.com/",
     "location": "日本",
     "summary": "自社の電子契約サービス「ベクターサイン」をDMMバーチャルオフィス利用者向けに組み込み、電子契約・福利厚生・HP制作を月額のオプションプランとして提供する共同サービス",
     "assets": "電子契約サービス「ベクターサイン」（電子署名法・電子帳簿保存法対応、シリーズ累計80,000社以上導入）",
@@ -83,6 +83,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000100.000073488.html",
      "title": "ベクターHD、DMMバーチャルオフィスと電子契約サービスを共同開発",
      "published": "2026-11-19",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://virtualoffice.dmm.com/",
+     "title": "DMMバーチャルオフィス",
+     "published": "",
      "body_read": true
     }
    ]
@@ -289,7 +296,7 @@
    "note": "TDnet。事業内容は本文に記載あり。新会社は非連結子会社の予定",
    "final": {
     "organization_name": "サーラユナイテッドスポーツ株式会社",
-    "url": "",
+    "url": "https://www.release.tdnet.info/inbs/140120261117582382.pdf",
     "location": "日本",
     "summary": "三遠地域（東三河〜遠州）でスポーツ大会の誘致・運営、施設運営受託、ウェルネス、部活動の地域移行支援を行う、サーラコーポレーション100%出資の新会社",
     "assets": "サーラグループのエネルギー・住まい等の生活インフラ事業で築いた地域基盤・顧客接点、官民連携ネットワーク",

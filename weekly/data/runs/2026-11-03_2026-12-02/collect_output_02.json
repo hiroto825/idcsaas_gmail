@@ -73,7 +73,7 @@
    "note": "",
    "final": {
     "organization_name": "株式会社LIFULL ArchiTech",
-    "url": "",
+    "url": "https://instantproducts.lifull.net/house/",
     "location": "日本（宮城県東松島市ほか全国の廃校拠点）",
     "summary": "廃校再生施設「KIBOTCHA」を運営する貴凛庁と協定を結び、インスタントハウスを廃校拠点に備蓄して、平時のグランピング・企業研修・有事の避難所に使い分ける仕組みを実証・展開する取り組み",
     "assets": "インスタントハウス（数時間で設営でき断熱性が高い）の特許技術と膜材の調達力。LIFULLグループ（2120）",
@@ -90,6 +90,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000951.000033058.html",
      "title": "LIFULL ArchiTechと貴凛庁がパートナーシップ協定を締結",
      "published": "2026-11-20",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://instantproducts.lifull.net/house/",
+     "title": "インスタントハウス【Instant Products】",
+     "published": "",
      "body_read": true
     }
    ]
@@ -116,7 +123,7 @@
    "note": "メニュー価格は本文に記載なし",
    "final": {
     "organization_name": "フィットイージー株式会社",
-    "url": "",
+    "url": "https://cafefe.fiteasy.jp/",
     "location": "日本（岐阜県の築114年の歴史的建物を再生）",
     "summary": "フィットネスクラブ運営会社が手がける初の飲食事業として、栄養バランスに配慮した「ギルティフリー」メニューと愛犬同伴可のテラス席を備えたカフェ＆ダイニングを運営する事業",
     "assets": "全国展開するアミューズメントフィットネスクラブの会員基盤とブランド、築114年の歴史的建物の再生空間",
@@ -133,6 +140,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000001134.000099487.html",
      "title": "cafefe モーニング前から行列",
      "published": "2026-11-28",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://cafefe.fiteasy.jp/",
+     "title": "caféfe（カフィ）｜Café & Dining",
+     "published": "",
      "body_read": true
     }
    ]
@@ -210,7 +224,7 @@
    "note": "2026年8月に立ち上げ、2026-12-01に本格展開を発表",
    "final": {
     "organization_name": "株式会社タイミー",
-    "url": "",
+    "url": "https://corp.timee.co.jp/",
     "location": "日本（沖縄県・離島を除く）",
     "summary": "タイミー利用事業者の制服を専用バッグで宅配回収し、洗濯・乾燥・畳みまでをJ&Jカンパニーの「しろふわ便」が行って月末にまとめて請求するクリーニングサービス",
     "assets": "スキマバイトサービス「タイミー」の事業者ネットワーク、J&Jカンパニーの宅配洗濯代行",
@@ -227,6 +241,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000484.000036375.html",
      "title": "タイミー 制服クリーニングサポートを本格展開",
      "published": "2026-12-01",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://corp.timee.co.jp/",
+     "title": "株式会社タイミー コーポレートサイト",
+     "published": "",
      "body_read": true
     }
    ]
@@ -339,7 +360,7 @@
    "note": "対応エリアは1都3県から。提供開始日の具体的な日付は本文になし",
    "final": {
     "organization_name": "株式会社エス・エム・エス",
-    "url": "",
+    "url": "https://www.bm-sms.co.jp/news-press/prs_20261113_kaigojob_global/",
     "location": "日本（1都3県から開始、順次拡大）",
     "summary": "介護分野の特定技能外国人材を、国内転職支援と海外（まずインドネシア）で日本語教育を受けた人材の紹介の両面で、登録支援機関と連携して定着支援まで提供する人材紹介サービス",
     "assets": "2003年創業以来の介護職の求人サイト・人材紹介・資格スクール「カイゴジョブアカデミー」と全国の介護事業者とのネットワーク",
@@ -356,6 +377,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000488.000013298.html",
      "title": "カイゴジョブグローバル提供開始",
      "published": "2026-11-13",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.bm-sms.co.jp/news-press/prs_20261113_kaigojob_global/",
+     "title": "エス・エム・エス、介護分野の外国人材紹介「カイゴジョブグローバル」提供開始",
+     "published": "",
      "body_read": true
     }
    ]
@@ -427,7 +455,7 @@
    "note": "合弁契約は未締結。補足資料PDFとIRニュース双方を確認",
    "final": {
     "organization_name": "株式会社Liberaware（合弁会社は設立予定）",
-    "url": "",
+    "url": "https://liberaware.co.jp/",
     "location": "日本",
     "summary": "Liberawareとカナダ企業NEO Battery Materials Ltd.が合弁会社を設立し、国産無人機向けの高性能バッテリーの開発・国内供給を行う事業",
     "assets": "部品から機体・制御・ソフトまで一体で開発した無人機の開発力、屋内・狭小空間など特殊環境での運用知見、インフラ・災害対応の顧客接点。電池側はNBMの次世代リチウムイオン電池の材料・電極・セル設計・製造技術",
@@ -458,6 +486,13 @@
      "url": "https://www.release.tdnet.info/inbs/140120261117582296.pdf",
      "title": "補足資料",
      "published": "2026-11-17",
+     "body_read": true
+    },
+    {
+     "id": 4,
+     "url": "https://liberaware.co.jp/",
+     "title": "株式会社Liberaware",
+     "published": "",
      "body_read": true
     }
    ]
@@ -578,7 +613,7 @@
     "problem": "無線LAN経由の不正アクセスの侵入経路や、管理されていない通信が企業のリスクになる（専用サイトの趣旨）",
     "value": "有線接続で侵入経路を減らし、通信状況をクラウドで把握して遠隔で管理できる",
     "features": "<1.PCと5G回線の有線直結>\n無線LAN経由の侵入経路を減らす。\n\n<2.通信のクラウド可視化>\n通信量・接続状況を可視化。\n\n<3.遠隔操作>\nファームウェア更新・再起動・初期化を遠隔で実施。",
-    "uniqueness": "",
+    "uniqueness": "防御（不正利用・不正アクセスを防ぐ）、検知（通信量・状態の監視）、対応（遠隔での通信遮断・再起動・初期化・OTA更新）の3つのアプローチで、通信とデバイスをまとめて管理する（専用サイトより）。",
     "trafic": "非公表（2027年1月の販売開始予定で実績なし）"
    },
    "sources": [
