@@ -9,6 +9,7 @@ Output: weekly/data/runs/<start>_<end>/releases.json (+ releases.csv)
 """
 import os, re, sys, csv, datetime as dt
 from html import unescape
+from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 from common import get, load_json, save_json, DATA
 
@@ -46,25 +47,35 @@ print(f"TDnet: {len(out)}")
 
 # --- PR TIMES ------------------------------------------------------------
 mp = load_json(os.path.join(DATA, "prtimes_map.json"), {}) if "prtimes" in sources else {}
-n_feeds = 0
-for code, v in mp.items():
-    for cid, cname in v["ids"]:
-        raw = get(f"https://prtimes.jp/companyrdf.php?company_id={cid}", wait=0.8)
-        n_feeds += 1
-        if not raw:
+feeds = [(code, v["name"], cid) for code, v in mp.items() for cid, _ in v["ids"]]
+
+
+def read_feed(job):
+    code, name, cid = job
+    raw = get(f"https://prtimes.jp/companyrdf.php?company_id={cid}", wait=0.8)
+    found = []
+    if not raw:
+        return found
+    t = raw.decode("utf-8", "ignore")
+    for item in re.findall(r"<item\b.*?</item>", t, re.S):
+        def f(tag):
+            m = re.search(rf"<{tag}>(.*?)</{tag}>", item, re.S)
+            return unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
+        date = f("dc:date")[:10]
+        if not date or not (str(start) <= date <= str(end)):
             continue
-        t = raw.decode("utf-8", "ignore")
-        for item in re.findall(r"<item\b.*?</item>", t, re.S):
-            def f(tag):
-                m = re.search(rf"<{tag}>(.*?)</{tag}>", item, re.S)
-                return unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
-            date = f("dc:date")[:10]
-            if not date or not (str(start) <= date <= str(end)):
-                continue
-            out.append(dict(source="PR TIMES", code=code, company=v["name"], date=f("dc:date")[:16].replace("T", " "),
-                            title=f("title"), url=f("link"), summary=re.sub(r"\s+", " ", f("description"))[:300]))
-        if n_feeds % 200 == 0:
-            print(f"  PR TIMES feeds {n_feeds}, releases so far {len(out)}")
+        found.append(dict(source="PR TIMES", code=code, company=name, date=f("dc:date")[:16].replace("T", " "),
+                          title=f("title"), url=f("link"), summary=re.sub(r"\s+", " ", f("description"))[:300]))
+    return found
+
+
+n_feeds = 0
+with ThreadPoolExecutor(4) as ex:
+    for found in ex.map(read_feed, feeds):
+        out += found
+        n_feeds += 1
+        if n_feeds % 300 == 0:
+            print(f"  PR TIMES feeds {n_feeds}/{len(feeds)}, releases so far {len(out)}", flush=True)
 print(f"PR TIMES feeds read: {n_feeds}")
 
 # dedupe by url
