@@ -1,0 +1,260 @@
+{
+ "batch": "03",
+ "cases": [
+  {
+   "company_code": "330A",
+   "entity": "株式会社TalentX",
+   "parent": "自社",
+   "entity_type": "自社",
+   "business_name": "タレントアクイジション（TA）・パートナー",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "本文に事業単体の数値なし",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存の採用コンサルティング/RPO事業のブランド刷新とサービスサイトのリニューアルであり、新規事業ではない（基本条件1・5を満たさず、新たな有料提供の開始も本文にない）。",
+   "facts_confirmed": "採用コンサルティング事業を「TAパートナー」へ刷新。2領域（採用コンサル・RPO／HRDX・AI実装支援）。サービスサイトリニューアル。料金・契約数の記載なし。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000317.000036924.html",
+     "title": "TalentX、RPOを軸とするコンサルティング事業を「タレントアクイジション（TA）・パートナー」として刷新",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "事業刷新の内容"
+    }
+   ],
+   "fact_vs_inference_note": "verdict・reasonは評価（推論）。facts_confirmedは本文記載の事実。",
+   "release_ids": [
+    "R00111"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3396",
+   "entity": "株式会社フェリシモ",
+   "parent": "自社",
+   "entity_type": "自社",
+   "business_name": "メッセージフレンズ（アクリルキーホルダー）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-11-19（本文記載）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "月1セット1,400円（税別）の会として販売（本文）",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "本文に事業単体の数値なし",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存のカタログ・ウェブ通販の枠内での新商品（定期頒布の1商品）発売であり、新規事業としての仕組みの違い（B）や成功実績（A）は本文にない。単なる商品追加。",
+   "facts_confirmed": "2026-11-19に公式サイトで発売。〈2種セット〉月1セット1,400円（税別）の会。創立60周年「たったひとりのための商品企画」発の商品。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000004419.000012759.html",
+     "title": "「メッセージフレンズ」が一般発売へ",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "商品概要・価格・発売日"
+    }
+   ],
+   "fact_vs_inference_note": "verdict・reasonは評価（推論）。facts_confirmedは本文記載の事実。",
+   "release_ids": [
+    "R00119"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3697",
+   "entity": "株式会社SHIFT",
+   "parent": "自社",
+   "entity_type": "自社",
+   "business_name": "AI脆弱性診断を起点としたセキュリティ対策パッケージ",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026-12-02（発表日。提供開始日は本文に明示なし）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "本文に事業単体の数値なし",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存の自社ソリューション（DQS for リバースエンジニアリング等）と既存セキュリティ各サービスの組み合わせで、新規性（B）は本文だけでは断定できない。料金・有料契約・導入実績の記載がなく基本条件3も確認できない。除外と断定する根拠も不足のため保留。",
+   "facts_confirmed": "ソースコード提供のみで開始できるスポット型診断、最短1週間、基本サービス（脆弱性検出・優先順位整理・個人情報棚卸）、オプション（SBOM分析・不具合検出）。ISMAP準拠環境で提供。料金記載なし。",
+   "todo": "料金ページ・特設サイトでの価格、提供開始日、導入実績（有料）の確認。",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000196.000018724.html",
+     "title": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "サービス概要"
+    }
+   ],
+   "fact_vs_inference_note": "verdict・reasonは評価（推論）。facts_confirmedは本文記載の事実。",
+   "release_ids": [
+    "R00138"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3904",
+   "entity": "株式会社カヤック",
+   "parent": "自社",
+   "entity_type": "自社",
+   "business_name": "うんこミュージアムSEOUL",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2027-01-16（予定）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "本文に事業単体の数値なし",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存事業（うんこミュージアム）の海外ライセンス展開で、開業・チケット販売は2027年以降の予定（販売予定のみ）。新規事業ではなく、現時点で提供開始していない。",
+   "facts_confirmed": "2027-01-16にソウルで常設店オープン予定、チケット販売は2026-12-04開始予定。韓国WAYSBEへのライセンス提供。累計300万人来場（本文）。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001011.000014685.html",
+     "title": "「うんこミュージアムSEOUL」2027年1月16日オープン",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "開業予定・ライセンス提供"
+    }
+   ],
+   "fact_vs_inference_note": "verdict・reasonは評価（推論）。facts_confirmedは本文記載の事実。",
+   "release_ids": [
+    "R00147"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3936",
+   "entity": "株式会社グローバルウェイ",
+   "parent": "自社",
+   "entity_type": "自社",
+   "business_name": "MuleSoft Agent Fabric AIエージェント基盤PoC・導入支援サービス",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-12-02（発表日）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "本文に事業単体の数値なし",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "他社製品（MuleSoft）の導入・PoC支援で、費用・範囲は対象ごとの個別提案。標準化された価格・提供手順がなく、実質は既存の導入支援事業の延長（単なる再販・導入支援、AI導入）。",
+   "facts_confirmed": "PoCから本番導入までの支援。具体的な範囲・期間・費用は個別提案と本文に明記。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000429.000018764.html",
+     "title": "「MuleSoft Agent Fabric AIエージェント基盤PoC・導入支援サービス」を提供開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "サービス内容・個別提案の記載"
+    }
+   ],
+   "fact_vs_inference_note": "verdict・reasonは評価（推論）。facts_confirmedは本文記載の事実。",
+   "release_ids": [
+    "R00155"
+   ],
+   "final": null
+  }
+ ]
+}

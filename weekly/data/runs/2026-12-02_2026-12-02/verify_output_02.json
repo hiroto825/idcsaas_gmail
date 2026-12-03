@@ -1,0 +1,260 @@
+{
+ "batch": "02",
+ "cases": [
+  {
+   "company_code": "277A",
+   "entity": "グロービング株式会社",
+   "parent": "277A",
+   "entity_type": "自社",
+   "business_name": "Legora Japanとの戦略的パートナーシップ（AI-Native Consulting等）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未確認（構築に向けた取り組みの段階）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "",
+   "paid_evidence": "本文で有料提供の根拠は未確認",
+   "scalability": "未確認",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "提携の発表・今後の取組構想であり、有料提供開始・料金・受注実績の記載がない。基本条件2〜4（具体的商品・有料開始・展開性）を満たさない。単なる提携・将来計画は対象外。",
+   "facts_confirmed": "グロービングがLegora Japan（法務AI企業）と、M&A・DD・PMI等を起点とする戦略的パートナーシップの『構築を目指す』と発表（2026-12-02）。3つの想定取組を掲げるが、いずれも想定・今後の段階。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000062.000093540.html",
+     "title": "グロービング × Legora 戦略的パートナーシップの構築に向けた取り組み",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "グロービングがLegora Japan（法務AI企業）と、M&A・DD・PMI等を起点とする戦略的パートナーシップの『構築を目指す』と発表（2026-12-02）。3つの想定取組を掲げるが、いずれも想定・今後の段階。"
+    }
+   ],
+   "fact_vs_inference_note": "「提携・将来計画のみ」という判断は本文の表現（目指す・想定）に基づく評価。",
+   "release_ids": [
+    "R00072"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "281A",
+   "entity": "インフォメティス株式会社",
+   "parent": "281A",
+   "entity_type": "自社",
+   "business_name": "BridgeLAB DR（需要側調整力・デマンドレスポンス基盤）",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認（本文に提供開始日の記載なし）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "",
+   "paid_evidence": "本文で有料提供の根拠は未確認",
+   "scalability": "未確認",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "本リリースは投資家向けの市場環境・成長戦略の解説（説明動画の解説）で、新規事業の提供開始発表ではない。BridgeLAB DRの累計申込30社超（2026-10-15公表と記載）、中国電力の商用家庭向けDR採用（2026-04-15公表）等の言及はあるが、有料契約・料金・事業単体の売上等は本文で確認できず、基本条件3・Aの根拠が不足。除外とは断定できないため保留。",
+   "facts_confirmed": "NILM技術を核にBridgeLAB DRを展開、累計申込社数30社超（2026-10-15公表とリリース内に記載）、東京電力PGとの合弁エナジーゲートウェイ経由で旧一電5社と協業。申込社数の有料内訳・料金は未記載。",
+   "todo": "2026-10-15公表のBridgeLAB DR関連リリース、同サービスの料金・契約形態、中国電力の商用DRサービス採用（2026-04-15）の内容を一次情報で確認。URLは本文内の記載のみで未閲覧。",
+   "current_status": "未確認",
+   "service_url": "https://www.informetis.com/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000079.000012366.html",
+     "title": "「電力の価値」が変わる ― AI・データセンター時代の需給調整市場の本質",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "NILM技術を核にBridgeLAB DRを展開、累計申込社数30社超（2026-10-15公表とリリース内に記載）、東京電力PGとの合弁エナジーゲートウェイ経由で旧一電5社と協業。申込社数の有料内訳・料金は未記載。"
+    }
+   ],
+   "fact_vs_inference_note": "申込社数は参考実績扱い。事業として成立しているかは未確認で、評価は保留とした。",
+   "release_ids": [
+    "R00078"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3092",
+   "entity": "株式会社ZOZO",
+   "parent": "3092",
+   "entity_type": "自社",
+   "business_name": "ZOZOTOWN 商品選びサポート生成AI機能",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-12-02（ZOZOTOWNブラウザ版で提供開始）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "",
+   "paid_evidence": "本文で有料提供の根拠は未確認",
+   "scalability": "未確認",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存サービスZOZOTOWNへの生成AI機能追加であり、独立した新規事業ではない。利用者への課金・料金の記載もなく、基本条件3を満たさない。対象外の『単なるAI導入・機能追加』に該当。",
+   "facts_confirmed": "ZOZOTOWN上で商品に関する質問への回答、レビュー要約、類似商品検索、商品比較ができる生成AI機能を2026-12-02から提供（ブラウザ版、アプリ版は今後予定、利用回数制限あり、要ログイン）。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "https://zozo.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000635.000096287.html",
+     "title": "ZOZOTOWN、商品選びをサポートする生成AI機能を提供開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "ZOZOTOWN上で商品に関する質問への回答、レビュー要約、類似商品検索、商品比較ができる生成AI機能を2026-12-02から提供（ブラウザ版、アプリ版は今後予定、利用回数制限あり、要ログイン）。"
+    }
+   ],
+   "fact_vs_inference_note": "『機能追加』という判断は本文に基づく評価。",
+   "release_ids": [
+    "R00092"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3135",
+   "entity": "株式会社マーケットエンタープライズ",
+   "parent": "3135",
+   "entity_type": "自社",
+   "business_name": "「おいくら」埼玉県伊奈町との連携",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-12-02（伊奈町との連携開始。「おいくら」自体の開始時期は未確認）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "",
+   "paid_evidence": "本文で有料提供の根拠は未確認",
+   "scalability": "未確認",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存の「おいくら」に自治体1件（伊奈町）が連携した発表で、新規事業ではない。町民・町の費用負担なしと記載があり、この連携自体の新たな有料提供・収益モデルも本文から確認できない。単一自治体との連携は新規事業の基準を満たさない。",
+   "facts_confirmed": "伊奈町と協定を締結し、町HPから「おいくら」の一括査定申込が可能になる（2026-12-02）。町民の利用・町の費用負担とも無料。「おいくら」の累計利用者は約177万人（2026年6月末時点）。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "https://oikura.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000583.000015239.html",
+     "title": "埼玉県伊奈町が不要品リユース事業で「おいくら」と連携を開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "伊奈町と協定を締結し、町HPから「おいくら」の一括査定申込が可能になる（2026-12-02）。町民の利用・町の費用負担とも無料。「おいくら」の累計利用者は約177万人（2026年6月末時点）。"
+    }
+   ],
+   "fact_vs_inference_note": "『既存事業の顧客拡大のみ』という判断は本文に基づく評価。",
+   "release_ids": [
+    "R00097"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "3187",
+   "entity": "株式会社ミラタップ",
+   "parent": "3187",
+   "entity_type": "自社",
+   "business_name": "AI社員（接客アバター）／ミラタップ アバターデザインコンテスト",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "AI社員「美楽 ニーナ」は2026-04-01入社（展示スペースで接客）。ショールームでの新アバター接客開始時期は未定",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "未確認",
+   "origin_assets": "",
+   "paid_evidence": "本文で有料提供の根拠は未確認",
+   "scalability": "未確認",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "本リリースはアバターデザインの一般公募（コンテスト）の告知であり、新規事業の提供開始ではない。AI社員は自社ショールームの接客手段で、外部顧客への有料提供・料金の記載がなく社内業務改善に近い。基本条件3・4を満たさない。",
+   "facts_confirmed": "2026-04-01にAI社員「美楽 ニーナ」が入社し「ウェルビーみのお HDC BOX」の常設展示スペースで質問対応。2026-12-02から接客アバター8名のデザインを公募（応募2026-12-02〜12-20）。接客開始時期は未定。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "https://www.miratap.co.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000232.000016209.html",
+     "title": "ミラタップ初のAI社員が“後輩”を募集",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "2026-04-01にAI社員「美楽 ニーナ」が入社し「ウェルビーみのお HDC BOX」の常設展示スペースで質問対応。2026-12-02から接客アバター8名のデザインを公募（応募2026-12-02〜12-20）。接客開始時期は未定。"
+    }
+   ],
+   "fact_vs_inference_note": "『社内業務改善・接客手段』という判断は本文に基づく評価。",
+   "release_ids": [
+    "R00101"
+   ],
+   "final": null
+  }
+ ]
+}
