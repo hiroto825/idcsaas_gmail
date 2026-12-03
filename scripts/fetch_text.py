@@ -16,8 +16,12 @@ if "pdf" in ctype or data[:4] == b"%PDF":
 else:
     from bs4 import BeautifulSoup
     enc = None
+    mh = re.search(r'charset=([\w-]+)', ctype)
     m = re.search(rb'charset=["\']?([\w-]+)', data[:3000])
-    if m: enc = m.group(1).decode()
+    if mh: enc = mh.group(1)
+    elif m: enc = m.group(1).decode()
+    if data[:2] == b"\x1f\x8b":
+        import gzip; data = gzip.decompress(data)
     soup = BeautifulSoup(data, "html.parser", from_encoding=enc)
     for t in soup(["script", "style", "noscript", "svg"]): t.decompose()
     title = soup.title.get_text(strip=True) if soup.title else ""
