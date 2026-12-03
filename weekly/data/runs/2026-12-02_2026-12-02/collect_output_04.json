@@ -1,0 +1,253 @@
+{
+ "batch": "04",
+ "records": [
+  {
+   "release_ids": [
+    "R00108",
+    "R00109"
+   ],
+   "collect": true,
+   "company_code": "324A",
+   "entity": "株式会社ブッキングリゾート",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "愛犬同伴宿泊予約サイト「いぬやど」（新規掲載：INU邸 SKY TERRACE SUWA／ドッグファーストコテージ SAKURAの家）",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "有料（料金非公表）",
+   "price": "本文に宿泊料金の記載なし",
+   "numbers": "",
+   "hints": "既存の宿泊予約サイト「いぬやど」への施設追加掲載（新規掲載2施設）。新事業としての新規性は薄い可能性。有料根拠は宿泊予約だが料金記載なし",
+   "note": "2件は同一サービス（いぬやど）への施設追加のため統合",
+   "final": {
+    "organization_name": "株式会社ブッキングリゾート",
+    "url": "pet-inu-yado.com",
+    "location": "日本",
+    "summary": "愛犬同伴専用の宿泊予約サイト「いぬやど」に、長野・諏訪の1日5組限定ヴィラ「INU邸 SKY TERRACE SUWA」と石川・能登の天然温泉付きコテージ「SAKURAの家」を新たに掲載した",
+    "assets": "",
+    "customer": "愛犬と一緒に泊まれる宿を探す飼い主",
+    "problem": "",
+    "value": "愛犬同伴に特化した宿泊施設を専用サイトで探して予約できる",
+    "features": "<1.愛犬同伴宿泊施設の掲載・予約>\n高級旅館、ホテル、バケーションレンタル、グランピングなど愛犬同伴で泊まれる施設を掲載する予約サイト。\n\n<2.INU邸 SKY TERRACE SUWA>\n1日5組限定の一棟貸切で、専用プライベートドッグランを備える施設。\n\n<3.SAKURAの家>\nバリアフリー設計の一棟貸切コテージで、天然温泉の浴槽とフェンス付きプライベートドッグガーデンを備える。",
+    "uniqueness": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000819.000052784.html",
+     "title": "【いぬやど新掲載】INU邸 SKY TERRACE SUWA",
+     "published": "2026-12-02",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000844.000052784.html",
+     "title": "【いぬやど新掲載】SAKURAの家",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00111"
+   ],
+   "collect": true,
+   "company_code": "330A",
+   "entity": "株式会社TalentX",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "タレントアクイジション（TA）・パートナー",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "有料（料金非公表）",
+   "price": "本文に料金の記載なし",
+   "numbers": "",
+   "hints": "既存のRPO・採用コンサル事業のブランド刷新と、HRDX・AI実装支援（FDE方式）への領域拡張。コンサル型で料金非公表。自社プラットフォームMyTalent Platformとの組み合わせ",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社TalentX",
+    "url": "mytalent.jp/consulting/",
+    "location": "日本",
+    "summary": "採用コンサルティング・RPO事業を「タレントアクイジション・パートナー」として刷新し、採用戦略の策定・実行から、AI・データを活用した業務変革（HRDX・AI実装）までを支援する",
+    "assets": "自社の採用プラットフォーム「MyTalent Platform」の開発・提供、採用戦略・実行支援で培った知見",
+    "customer": "採用課題を抱える企業",
+    "problem": "採用戦略の策定、採用実務、システム導入、データ活用が個別に進められ、施策やシステムが分断されている",
+    "value": "戦略と実行の両面から、テクノロジーやデータ活用まで見据えた採用支援を受けられ、成果や知見が社内に蓄積される",
+    "features": "<1.採用コンサルティング・RPO>\n人材要件・採用KPIの設計から、採用ブランディング、母集団形成、選考プロセス改善、採用実務の支援・代行までを担う。\n\n<2.HRDX・AI実装支援>\n複数システムのデータ連携、MyTalent Platformや既存人事システムのカスタマイズ、AIを活用した業務プロセスの構築を支援する。\n\n<3.FDEのアプローチ>\n自社エンジニアが採用現場に入り、顧客と協業して要件整理からデータ連携設計、AI実装・定着まで伴走する。",
+    "uniqueness": "従来は採用戦略、実務、システム導入、データ活用が個別に進められがちだった。TalentXは戦略・実行・テクノロジー導入・定着を一貫して支援する形にした（本文から言える範囲）。"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000317.000036924.html",
+     "title": "TalentX、RPOを軸とするコンサルティング事業を「タレントアクイジション（TA）・パートナー」として刷新",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00114"
+   ],
+   "collect": true,
+   "company_code": "3352",
+   "entity": "株式会社バッファロー",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "4ポートUSB Type-Cバスパワーハブ BSH4U100C1PSV",
+   "category": "新商品",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "有料（料金非公表）",
+   "price": "オープン価格（希望小売価格の記載なし）",
+   "numbers": "",
+   "hints": "既存製品カテゴリの新型番（周辺機器）。新規性・業界転用の手がかりは本文になし",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バッファロー",
+    "url": "",
+    "location": "日本",
+    "summary": "USB PDパススルー給電（最大85W）と最大10Gbpsのデータ転送に対応した4ポートUSB Type-Cバスパワーハブを出荷開始",
+    "assets": "",
+    "customer": "ノートPC利用者",
+    "problem": "薄型ノートPCは搭載ポート数が限られ、電源アダプターを接続すると利用できるポートが埋まる",
+    "value": "充電しながらUSB Type-C機器を増設できる",
+    "features": "<1.PDパススルー給電>\n4つのType-Cポートのうち1つがUSB PD対応で、パソコンへ最大85Wで給電しながら残り3ポートに機器を接続できる。\n\n<2.最大10Gbps転送>\n外付けSSDなど大容量データの転送に対応（規格値）。\n\n<3.アルミ筐体とポート間隔>\n放熱性に優れたアルミ素材を採用し、ポート間隔を約9.7mmとして幅のある機器も接続しやすくした。",
+    "uniqueness": "従来は薄型ノートPCで電源アダプター接続時にポートが埋まる課題があった。本商品は給電しながら3ポートを増設できる。"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000561.000017378.html",
+     "title": "ノートPCを充電しながらUSB Type-C機器を増設できる最大10Gbps対応4ポートUSBハブ",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00115"
+   ],
+   "collect": true,
+   "company_code": "3352",
+   "entity": "株式会社バッファロー",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "USB接続ヘッドセット BSHSUH200シリーズ",
+   "category": "新商品",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "有料（料金非公表）",
+   "price": "オープン価格",
+   "numbers": "",
+   "hints": "既存製品カテゴリの新型番（周辺機器）。新規性・業界転用の手がかりは本文になし",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バッファロー",
+    "url": "",
+    "location": "日本",
+    "summary": "40mm大口径ドライバーと折りたたみ構造を採用した、USB Type-A接続の両耳ヘッドバンド式ヘッドセットを出荷開始",
+    "assets": "",
+    "customer": "PC・ゲーム機の利用者",
+    "problem": "",
+    "value": "",
+    "features": "<1.40mm大口径ドライバー>\nチャットやゲームで臨場感ある音質を得られる。\n\n<2.USB接続>\n3.5mm接続よりノイズに強く、クリアな音声で会話できる。\n\n<3.ボリュームコントローラ>\nマイクミュート、スピーカーミュート、音量調整を手元で操作できる（PS5ではミュートのみ動作）。",
+    "uniqueness": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000556.000017378.html",
+     "title": "しっかり聞こえる40mmドライバー、折りたたみ構造のUSB接続ヘッドセット",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00117"
+   ],
+   "collect": true,
+   "company_code": "3352",
+   "entity": "株式会社バッファロー",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "Type-C対応USBメモリー RUF3-BCシリーズ",
+   "category": "新商品",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "有料（料金あり）",
+   "price": "256GB 11,110円、128GB 6,160円、64GB 3,850円（税込、32GBは未確認・本文冒頭で省略）",
+   "numbers": "",
+   "hints": "既存製品カテゴリの新型番（周辺機器）。新規性・業界転用の手がかりは本文になし",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バッファロー",
+    "url": "",
+    "location": "日本",
+    "summary": "USB 3.2(Gen1)・Type-C対応のUSBメモリー（256/128/64/32GB）を出荷開始",
+    "assets": "",
+    "customer": "Type-C端子搭載機器の利用者",
+    "problem": "パソコン・スマホの容量不足",
+    "value": "挿すだけで保存・バックアップできる",
+    "features": "<1.Type-C直接接続>\n変換アダプター不要でパソコン・タブレット・スマートフォンに接続できる。\n\n<2.写真バックアップアプリ対応>\n公式アプリ「写真バックアップ」（無料）でスマホの写真・ビデオをバックアップできる。\n\n<3.保護キャップとストラップホール>\n使用時にキャップを反対側に装着して紛失を防ぐ。",
+    "uniqueness": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000558.000017378.html",
+     "title": "スマホ・PCの容量不足に挿すだけかんたん保存。Type-C対応USBメモリー「RUF3-BCシリーズ」",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00119"
+   ],
+   "collect": true,
+   "company_code": "3396",
+   "entity": "株式会社フェリシモ",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "メッセージフレンズ アクリルキーホルダー〈2種セット〉",
+   "category": "新商品",
+   "stage": "提供中",
+   "launch_date": "2026-11-19",
+   "paid": "有料（料金あり）",
+   "price": "月1セット 1,400円（税込1,540円）の頒布会",
+   "numbers": "",
+   "hints": "「たったひとりのための商品企画プロジェクト」発の商品。場面緘黙の子ども向けコミュニケーション支援。C.C.P（障がいのある人の個性を活かすプロジェクト）の一環。新規性・転用の手がかりは薄い",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社フェリシモ",
+    "url": "",
+    "location": "日本",
+    "summary": "言葉の代わりに気持ちを伝えるアクリルキーホルダー「メッセージフレンズ」。場面緘黙の娘を持つ母の応募から生まれ、2026年11月19日に公式ショッピングサイトで発売した",
+    "assets": "自社の通販事業と、C.C.P（チャレンジド・クリエイティブ・プロジェクト）の企画の仕組み",
+    "customer": "場面緘黙などで言葉が出にくい子ども・その家族、ギフト購入者",
+    "problem": "とっさに声が出ず周囲と気軽にコミュニケーションを取りにくい",
+    "value": "思いを伝えたい場面でキーホルダーを見せるだけで気持ちを伝えられる",
+    "features": "<1.10種類のメッセージキャラクター>\nイラストレーターおおうち ひなこさん作のキャラクターが、それぞれ異なる気持ちを伝えるメッセージを持つ。\n\n<2.キーホルダー仕様>\nバッグやポーチに付けて持ち歩ける。\n\n<3.2種セット頒布とポストカード>\n月1回2種ずつ届け、10種類を印刷したポストカード台紙が付く。",
+    "uniqueness": "従来は個別の顧客の困りごとに特化した商品化は難しかった。フェリシモは、ひとりの応募を企画化して一般発売した（本文から言える範囲）。"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000004419.000012759.html",
+     "title": "メッセージフレンズ一般発売",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}
