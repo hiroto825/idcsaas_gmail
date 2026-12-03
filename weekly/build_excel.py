@@ -44,6 +44,8 @@ def sheet(ws, header, rows, widths=None, freeze="B2"):
     for i in range(1, len(header) + 1):
         ws.column_dimensions[get_column_letter(i)].width = (widths or {}).get(i, 24)
     ws.freeze_panes = freeze
+    if len(header) > 2:
+        ws.auto_filter.ref = ws.dimensions
 
 
 start, end = relj.get("period", ["", ""])
