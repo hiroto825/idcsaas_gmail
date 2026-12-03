@@ -216,7 +216,7 @@
    "note": "低のため追加ページは開かず",
    "final": {
     "organization_name": "東日本旅客鉄道株式会社",
-    "url": "jreast.co.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000001568.000017557.html",
     "location": "日本（首都圏）",
     "summary": "モバイルSuicaのままタッチせずに改札を通れるウォークスルー改札を、2027年4月に14駅で体験導入し、2028年春に山手線全駅・成田空港・羽田空港各駅など40駅へ本格導入する",
     "assets": "改札機設備と山手線・空港駅のネットワーク、モバイルSuica（UWB通信技術を採用、開発パートナーはソニー・フェリカネットワークス・JR東日本メカトロニクス）",
@@ -302,7 +302,7 @@
    "note": "JR東海の公式URLは本文に記載がなく未確認のため空欄。",
    "final": {
     "organization_name": "東海旅客鉄道株式会社",
-    "url": "",
+    "url": "https://prtimes.jp/main/html/rd/p/000000109.000160429.html",
     "location": "日本（東海地域から順次）",
     "summary": "廃車となった東海道新幹線車両から高純度アルミを再生し、LIXILの循環型低炭素アルミ「PremiAL」シリーズとしてビルサッシ・カーテンウォールに展開する資源循環の仕組みを構築した",
     "assets": "廃車になった東海道新幹線車両のアルミ、JR東海グループとジェイアール東海商事の素材回収・商流、LIXILの約30年のアルミリサイクル技術",
@@ -345,7 +345,7 @@
    "note": "他社向けの価格・導入社数は記載なし。専用ページのURLは本文に記載なく未確認",
    "final": {
     "organization_name": "広島電鉄株式会社",
-    "url": "",
+    "url": "https://www.hiroden.co.jp/hiroden-shift/index.html",
     "location": "日本",
     "summary": "電車・バス乗務員の勤務割り当てを支援するシステム「ヒロデン・シフト」をアルジェブラテクノロジーズと共同開発し、2025年7月から全営業所で運用、2026年11月から国際興業向けなど同業他社への製品化に着手した",
     "assets": "運輸業で培った業務見直しの手法と標準ルール、全営業所での運用実績、スタートアップのアルジェブラテクノロジーズとの共同開発",
@@ -362,6 +362,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000010.000110741.html",
      "title": "【広島電鉄】勤務編成支援システム(ヒロデン・シフト)を共同開発。同業他社向けの開発にも着手しました！",
      "published": "2026-11-27",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.hiroden.co.jp/hiroden-shift/index.html",
+     "title": "勤務編成支援システム｜勤務編成作業を効率化",
+     "published": "",
      "body_read": true
     }
    ]
@@ -388,7 +395,7 @@
    "note": "「リユースのサカイ」との連携は順次実施",
    "final": {
     "organization_name": "株式会社SRP",
-    "url": "",
+    "url": "https://prtimes.jp/main/html/rd/p/000000095.000050616.html",
     "location": "日本（福島県・山形県が中心）",
     "summary": "サカイ引越センターが新設したグループ会社SRPが、東都クリエートの「オーディン」を中心とするリユース事業の一部を承継し、2026年12月1日に事業を開始した",
     "assets": "「オーディン」の店舗基盤とリユースのノウハウ、サカイ引越センターグループの顧客基盤・物流ネットワーク、「リユースのサカイ」ブランド",
@@ -517,7 +524,7 @@
    "note": "公式URLは本文に実在確認できたものがないため空欄。",
    "final": {
     "organization_name": "九州旅客鉄道株式会社（運営：株式会社ゆびとま）",
-    "url": "",
+    "url": "https://kyuragi-station-office.skmo.workers.dev/",
     "location": "日本（佐賀県唐津市・唐津線厳木駅）",
     "summary": "JR九州の「ekinico」の一環として、地域密着企業の株式会社ゆびとまが唐津線厳木駅の駅舎を拠点に、事務所、コワーキングスペース、情報発信拠点「ふるさと魅力発信局Qラジ」を整備する",
     "assets": "無人駅などにぎわいを失った駅舎の遊休スペース（厳木駅）、地域団体・厳木高校との連携実績",
@@ -534,6 +541,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000001466.000037933.html",
      "title": "厳木駅で地域メディア発の拠点づくり「Qragi」がスタート",
      "published": "2026-11-18",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://kyuragi-station-office.skmo.workers.dev/",
+     "title": "Qragi｜JR唐津線 厳木駅 駅舎内のコワーキング・シェアオフィス",
+     "published": "",
      "body_read": true
     }
    ]
@@ -560,7 +574,7 @@
    "note": "開業日は「今冬」とのみ",
    "final": {
     "organization_name": "九州旅客鉄道株式会社",
-    "url": "",
+    "url": "https://prtimes.jp/main/html/rd/p/000001469.000037933.html",
     "location": "日本（宮崎県都城市・日豊本線西都城駅）",
     "summary": "JR九州のekinicoとして、西都城駅の旧待合所に交流・体験型の複合カフェ「mingles mart」を今冬開業し、2026年12月5日に開業プレイベントを行う",
     "assets": "西都城駅の旧待合所（遊休スペース）、ekinicoの取り組み、都城市地域プロジェクトマネージャーとの協働",
@@ -646,7 +660,7 @@
    "note": "開業は2027年春",
    "final": {
     "organization_name": "九州旅客鉄道株式会社",
-    "url": "",
+    "url": "https://beppu1911.jrkyushu.co.jp",
     "location": "日本（大分県別府市・東別府駅）",
     "summary": "明治44年築の別府市指定有形文化財・東別府駅の駅舎を改修した、1日1組限定の一棟貸しのステーションホテルを2027年春に開業する",
     "assets": "築100年超の東別府駅舎（市指定有形文化財）、浜脇・別府の飲食店との連携",
@@ -663,6 +677,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000001481.000037933.html",
      "title": "「THE STATION HOTEL BEPPU 1911」ブランドロゴ・ムービーを公開",
      "published": "2026-12-01",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://beppu1911.jrkyushu.co.jp",
+     "title": "BEPPU 1911",
+     "published": "",
      "body_read": true
     }
    ]
@@ -954,7 +975,7 @@
    "note": "詳細・URLは本文に記載なし（TDnetのPDFのみ）",
    "final": {
     "organization_name": "Recovery International株式会社",
-    "url": "",
+    "url": "https://kyodonewsprwire.jp/release/202611099709",
     "location": "日本",
     "summary": "自社で培った訪問看護の高稼働率オペレーションと経営効率化ノウハウをAIに組み込み、スケジュール・シフトを自動生成するSaaS『C+Route』を他の訪問看護事業所に提供する",
     "assets": "訪問看護事業の運営で培った高稼働率オペレーションと経営効率化のノウハウ",
@@ -971,6 +992,13 @@
      "url": "https://www.release.tdnet.info/inbs/140120261117582386.pdf",
      "title": "新たな事業の開始に関するお知らせ",
      "published": "2026-11-18",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://kyodonewsprwire.jp/release/202611099709",
+     "title": "複雑なスケジュール調整をAIが自動化。訪問看護特化型AIスケジュールシステム『C+Route』、11月18日提供開始",
+     "published": "",
      "body_read": true
     }
    ]
