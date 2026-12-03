@@ -1,0 +1,260 @@
+{
+ "batch": "01",
+ "cases": [
+  {
+   "company_code": "1431",
+   "entity": "株式会社Lib Work",
+   "parent": "1431 Lib Work（自社）",
+   "entity_type": "自社",
+   "business_name": "土を主原料とした3Dプリント土壁による震災復興住宅の先導的実証プロジェクト",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "国交省『次世代住宅プロジェクト2026（第2回）』採択の実証プロジェクト。新築1棟の実証住宅で、3Dプリント工事は2027年1〜2月予定、実証期間は2028年度まで、実証後に震災復興住宅として販売する計画。実証段階かつ販売予定のみで基本条件3・4を満たさない（助成採択のみも対象外）。",
+   "facts_confirmed": "採択内容：新築戸建1棟（熊本県宇土市）、木造＋3Dプリント土壁（非構造部材）。材料技術は特許第7784587号（Lib Earth House model B の開発で培った技術）。完成住宅は一定期間モデルハウスとして運用後に販売する計画（本文）。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000185.000022440.html",
+     "title": "3Dプリント土壁を活用した震災復興住宅の実証プロジェクトが採択",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "実証・採択の内容、2027年工事予定、販売は計画段階であること"
+    }
+   ],
+   "fact_vs_inference_note": "実証段階・販売計画のみという判定は本文記載に基づく。",
+   "release_ids": [
+    "R00001"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "2371",
+   "entity": "株式会社LCL",
+   "parent": "カカクコム（2371）",
+   "entity_type": "子会社",
+   "business_name": "バス比較なび 旅行保険代理店事業",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "既存の高速バス比較サービス『バス比較なび』に旅行保険の取扱いを追加するもので、新規事業というより既存サービスへの機能追加。保険は他社商品の代理店取扱い（再販に近い）で、自社資産の転用や従来比の工夫、有料実績・料金体系も本文に記載がない。",
+   "facts_confirmed": "LCL（カカクコムグループ）が『バス比較なび』で旅行保険の取扱いを開始し、バス予約・手配と合わせて保険申込が可能になった（本文）。料金・契約数・保険引受会社の詳細は本文に見当たらない。",
+   "todo": "",
+   "current_status": "提供中",
+   "service_url": "https://www.bushikaku.net",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001073.000001455.html",
+     "title": "LCL、「バス比較なび」において旅行保険代理店事業を開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "旅行保険取扱い開始の事実"
+    }
+   ],
+   "fact_vs_inference_note": "『機能追加・再販』は本文の記述から読み取った評価（推論）。",
+   "release_ids": [
+    "R00035"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "2433",
+   "entity": "株式会社博報堂",
+   "parent": "博報堂DYホールディングス（2433）",
+   "entity_type": "子会社",
+   "business_name": "博報堂B2Bソリューションズ",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "未確認",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "グループ横断プロジェクトの発足と調査結果（2026年9月実施、計2,582名）の発表が中心。具体的なサービス内容・料金・有料提供開始・契約実績が本文から確認できず、基本条件2〜4を判定できない。基準外の確認もできないため保留。",
+   "facts_confirmed": "2026-12-02に博報堂グループ横断プロジェクト『博報堂B2Bソリューションズ』を発足。『日本のB2B企業イメージ調査』第1弾（調査期間2026-09-17〜22、対象2,582名・45社）の結果を公表。サービスメニュー・料金の記載は本文に見当たらない。",
+   "todo": "プロジェクト公式ページ等でサービスメニュー・料金・提供開始日・受注実績の有無を確認。単なる調査・コンサル看板であれば除外。",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001269.000008062.html",
+     "title": "博報堂、B2B企業のビジネス成長をフルファネルで支援する「博報堂B2Bソリューションズ」を発足",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "プロジェクト発足と調査結果の公表"
+    }
+   ],
+   "fact_vs_inference_note": "『確認できない』は本文範囲内の話で、追加ページは開いていない。",
+   "release_ids": [
+    "R00039"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "2462",
+   "entity": "株式会社ライク",
+   "parent": "2462 ライク（自社）",
+   "entity_type": "自社",
+   "business_name": "開業代行（YourLike）",
+   "verdict": "保留",
+   "region": "日本（全国対応と記載）",
+   "launch_date": "2026-12-02",
+   "target_customer_problem": "ピラティス・ジム・カフェ・サロン等の開業者。物件・内装・機材・集客の相手が別々で、総額が見えず、機材費が高い。",
+   "offering_value": "窓口1本化と総額見積の先出し、機材の工場直輸入による低価格化、組み立て設置まで自社対応。",
+   "revenue_model": "開業代行手数料（標準30万円〜）＋機材販売・設置費＋広告運用月額等",
+   "origin_assets": "自社運営の業務用機材輸入・卸『YourLike』と中国工場調達網",
+   "paid_evidence": "本文に料金表あり（開始日2026-12-02）。開業代行の契約実績は未確認。",
+   "scalability": "全国対応・業種横断の共通メニュー（標準／機材だけ／まるごと）。複数顧客実績は機材納品のみ。",
+   "ingenuity": "機材輸入の失敗経験（送料・粗悪品・工場見極め・木箱処理）を踏まえた直輸入＋検品＋設置の一体提供と、開業全体の窓口一本化。",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "取引・提供構造の変更／自社資産の転用",
+    "comparison": "国内機材（1台50〜60万円との記載）・複数業者への個別発注",
+    "difference": "工場直輸入の機材と開業手配を1窓口・総額先出しで提供",
+    "effect": "機材は1台約10万円の実績（開業代行自体の効果は未確認）"
+   },
+   "reason": "2026-12-02に開業代行を開始し、本文に料金（標準30万円・まるごと初期50万円〜、いずれも税別）を掲載。物件・内装・機材・集客を窓口1本化し、機材は自社運営の輸入卸YourLikeで中国工場から直接仕入れる点はB（取引・提供構造／自社資産転用）候補。ただし(1)開業代行そのものの受注・有料契約実績が本文・公式ページにない（導入事例は機材納品のみ）、(2)公式ページの料金表記『400,000円〜』とリリース『標準300,000円』が不一致、(3)物件・内装は提携会社への取次ぎで、取りまとめ(単なる仲介)との差が実績で示されていない、ため保留。",
+   "facts_confirmed": "開業代行を2026-12-02開始。料金：標準300,000円（税別）、機材だけ企画料0円、まるごと初期500,000円〜（広告運用月33,000円〜、工事費・機材費等は別見積）。機材はYourLike経由で中国工場から直接仕入れ（公式ページ：1,910社中532社の工場から直接仕入れ）。導入実績：O2GYMにマルチスミスマシン13台を1台約10万円（送料・税別）、Lady coreにリフォーマー12台（いずれも機材納品）。国内の同等品との価格比較例は2026年11月時点・国内通販の同等仕様品（同一商品ではない）。",
+   "todo": "開業代行そのものの受注件数・有料契約を確認。公式ページ（400,000円〜）とリリース（標準300,000円）の料金差を確認。YourLike機材卸の売上・取引社数の推移（A）を確認。",
+   "current_status": "提供中",
+   "service_url": "https://yourlike.co/kaigyo/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000002.000195348.html",
+     "title": "1台50万円のジムマシンを約10万円で届けた株式会社ライク、...「開業代行」を開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "開業代行の内容・料金・機材導入事例"
+    }
+   ],
+   "fact_vs_inference_note": "B候補は評価（推論）。価格比較は同社による事例であり第三者検証はない。",
+   "release_ids": [
+    "R00045"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "265A",
+   "entity": "Hmcomm株式会社",
+   "parent": "265A Hmcomm（自社）",
+   "entity_type": "自社",
+   "business_name": "Voice AI Agent Platform ZBOX",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026年12月中旬以降（予定）",
+   "target_customer_problem": "",
+   "offering_value": "",
+   "revenue_model": "",
+   "origin_assets": "",
+   "paid_evidence": "",
+   "scalability": "",
+   "ingenuity": "",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "本文が『提供予定』『2026年12月中旬以降を予定』『対象構成の技術検証完了が前提』『価格・時期は変更あり』と明記しており、販売予定のみ・商品化途上で基本条件3・4を満たさない。月額98,000円〜は予定価格で、ハードウェア・導入・保守は個別見積。",
+   "facts_confirmed": "QNAP社との協業で商品化中の企業向けオンプレミスAI基盤。予定月額利用料98,000円〜（税別）、提供開始2026年12月中旬以降予定。最終機種・構成は技術検証後に確定（本文）。",
+   "todo": "提供開始後に正式発売・有料契約の実績が出た時点で再確認。",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000247.000033941.html",
+     "title": "Hmcomm、QNAP製品を活用した企業向けAI基盤 Voice AI Agent Platform ZBOX 月額9万8千円から提供予定",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "予定価格・予定提供時期・技術検証が前提であること"
+    }
+   ],
+   "fact_vs_inference_note": "除外理由は本文の『予定』記載に基づく。",
+   "release_ids": [
+    "R00061"
+   ],
+   "final": null
+  }
+ ]
+}

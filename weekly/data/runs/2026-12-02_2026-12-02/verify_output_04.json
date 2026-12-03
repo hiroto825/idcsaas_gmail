@@ -1,0 +1,260 @@
+{
+ "batch": "04",
+ "cases": [
+  {
+   "company_code": "4071",
+   "entity": "株式会社プラスアルファ・コンサルティング",
+   "parent": "自社（4071）",
+   "entity_type": "自社",
+   "business_name": "マイナビ Talent Base Care+（医療・介護特化タレントマネジメントシステム、マイナビとの共同開発）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2027年4月頃（提供開始予定）",
+   "target_customer_problem": "医療機関・介護事業者の採用から育成・配置・定着までの人材・組織課題",
+   "offering_value": "タレントパレット医療・介護版「HIcare Wellness」にマイナビの採用・育成ノウハウを融合しワンストップ提供（計画）",
+   "revenue_model": "未確認",
+   "origin_assets": "タレントパレット／HIcare Wellness、マイナビの採用支援・人材育成ノウハウ",
+   "paid_evidence": "なし（提供開始は2027年4月頃の予定）",
+   "scalability": "将来計画のみで未確認",
+   "ingenuity": "未確認",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "本文で提供開始が2027年4月頃の予定と明記されており、販売予定のみ（基本条件3・4を満たさない）。契約締結の発表であり正式な有料提供は始まっていない。",
+   "facts_confirmed": "2026-12-02付リリース本文を確認。PACとマイナビが提供に向けた契約を締結、提供開始は2027年4月頃予定、HIcare Wellnessをベースにした共同開発プロダクト。",
+   "todo": "2027年の提供開始後に料金・導入実績を確認",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000356.000023180.html",
+     "title": "PAC、マイナビと「マイナビ Talent Base Care+」の提供に向け契約を締結",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "提供開始は2027年4月頃予定、共同開発の位置づけ"
+    }
+   ],
+   "fact_vs_inference_note": "事実は本文記載。除外判断は基本条件3（有料提供開始前）に基づく評価。",
+   "release_ids": [
+    "R00164"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "4203",
+   "entity": "住友ベークライト株式会社",
+   "parent": "自社（4203）",
+   "entity_type": "自社",
+   "business_name": "超短パルスレーザーフルカット対応 高耐久ダイシングテープ",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "未確認（2026年度中の上市を目指す）",
+   "target_customer_problem": "先端半導体メーカーのダイシング工程（超短パルスレーザーフルカット）",
+   "offering_value": "レーザー加工条件下でも切断されない高耐久ダイシングテープ（帯電防止仕様も同等耐久）",
+   "revenue_model": "未確認",
+   "origin_assets": "独自の材料設計技術、既存ダイシングテープ（帯電防止タイプ等）の開発実績",
+   "paid_evidence": "なし（複数の半導体メーカーで評価中、2026年度中の上市を目指す段階）",
+   "scalability": "未確認（評価段階）",
+   "ingenuity": "既存の自社製品の性能向上（新規事業ではなく製品開発）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "新製品の開発発表で、評価進行中・上市は2026年度中を目指す段階。販売開始前であり、既存事業の製品開発に当たるため基準外。",
+   "facts_confirmed": "2026-12-02付リリース本文を確認。複数の半導体メーカーで評価中、2026年度中の上市を目指す。",
+   "todo": "上市後も既存事業の製品追加の扱い",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000072.000121956.html",
+     "title": "超短パルスレーザーフルカットに対応した高耐久ダイシングテープを開発",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "開発品の特長、評価中・2026年度中上市目標"
+    }
+   ],
+   "fact_vs_inference_note": "事実は本文記載。除外判断は評価。",
+   "release_ids": [
+    "R00173"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "4259",
+   "entity": "株式会社Exa Enterprise AI",
+   "parent": "株式会社エクサウィザーズ（4259）",
+   "entity_type": "子会社",
+   "business_name": "株主総会 質疑応答支援AIサービス",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "2026年12月2日に提供開始を発表（導入相談受付開始。利用は2027年4〜6月の総会）",
+   "target_customer_problem": "上場企業の株主総会事務局。質疑応答で数百問の想定問答から短時間で回答案を探す負担",
+   "offering_value": "株主の発言をリアルタイム文字化・要約し、登録した想定問答から回答案を作成、参照元と担当部署を表示（確認と判断は人）",
+   "revenue_model": "コンサルティング型契約（AI提供＋企業ごとの導入支援）。料金は本文に記載なし",
+   "origin_assets": "エクサウィザーズ自身の2026年6月定時株主総会で実践した仕組みと、複数社の個社プロジェクト支援で得た知見",
+   "paid_evidence": "有料契約・料金の記載なし（コンサルティング型契約とのみ記載）",
+   "scalability": "導入手順（最大3回の調整と導入確認会）は共通化されているが、導入社数・料金は未確認",
+   "ingenuity": "自社総会での実運用知見を外販化。ただし他の導入支援型AI提供との差は本文のみでは未確認",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "導入社数・売上の記載なし（過去の個社プロジェクト実績は複数社とのみ）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "自社資産の転用",
+    "comparison": "未確認",
+    "difference": "自社総会での運用知見を転用との記載はあるが従来比の効果数値なし",
+    "effect": "未確認"
+   },
+   "reason": "導入相談受付開始の段階で、有料契約・料金・導入社数が本文で確認できない。収録に必要な有料提供の根拠が不足。除外とは断定せず保留。",
+   "facts_confirmed": "2026-12-02付リリース本文を確認。導入は2027年1月頃準備開始、3月末完了、4〜6月の総会で利用。",
+   "todo": "公式サービスページ・料金・導入実績の確認、有料契約の根拠確認",
+   "current_status": "提供中（導入相談受付中）",
+   "service_url": "https://exawizards.com/exabase/ir-assistant",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000529.000030192.html",
+     "title": "エクサウィザーズグループが、株主総会で実践した質疑応答支援AIの導入支援を開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "サービス概要、コンサルティング型契約、導入スケジュール"
+    }
+   ],
+   "fact_vs_inference_note": "事実は本文記載。保留理由は有料根拠の不足であり非該当の判断ではない。",
+   "release_ids": [
+    "R00178"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "4378",
+   "entity": "株式会社CINC",
+   "parent": "自社（4378）",
+   "entity_type": "自社",
+   "business_name": "AIsearchmap（AI検索対策ツール）／AIsearchmap BPO",
+   "verdict": "保留",
+   "region": "日本",
+   "launch_date": "AIsearchmapの無料モニタリングプランは2026年5月18日開始。有料プランの開始日は未確認",
+   "target_customer_problem": "企業のAI検索（GEO/LLMO）上での自社・競合の言及状況の把握と改善施策",
+   "offering_value": "AIの回答内の言及状況・引用元を定期計測・可視化。実行支援サービス（BPO）も提供",
+   "revenue_model": "AIsearchmap 月額1万円〜（14日間無料トライアルあり）、BPO 月額19.8万円（税別、初期費用0円、最低契約期間6か月）",
+   "origin_assets": "CINCのSEOツール（Keywordmap）・コンサルティングの知見とデータ解析技術",
+   "paid_evidence": "料金は本文に記載（月額1万円〜／19.8万円）。ただし有料契約数・有料開始時期は未確認",
+   "scalability": "共通のツールとして提供。導入260社は無料プラン導入の累計であり有料数ではない",
+   "ingenuity": "無料モニタリングプランで現状把握から入る段階的導入。従来比の効果は未確認",
+   "A": {
+    "judgement": "参考実績あり",
+    "viewpoint": "契約数拡大（参考）",
+    "evidence": "累計導入260社（2026年11月16日時点）。ただし無料モニタリングプラン（2026年5月18日〜11月30日）の導入数で、有料内訳・推移は不明",
+    "period": "2026-05-18〜2026-11-16"
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "料金は確認できるが、有料契約数・有料開始時期・既存ツールとの差が本文で確認できず、実績は無料プランの導入数のみ。AにもBにも認定できないため保留。",
+   "facts_confirmed": "2026-12-02付リリース本文を確認。導入260社は無料プラン導入数、2026年12月1日から14日間無料トライアルに移行。",
+   "todo": "サービスサイトで有料開始時期・有料契約数、新規事業としての位置づけを確認",
+   "current_status": "提供中",
+   "service_url": "https://aisearchmap.jp/",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000516.000019378.html",
+     "title": "AI検索対策ツール「AIsearchmap」累計導入社数が260社を突破",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "導入社数の定義、料金、BPOサービス"
+    }
+   ],
+   "fact_vs_inference_note": "事実は本文記載。参考実績の扱いは評価。",
+   "release_ids": [
+    "R00187"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "4385",
+   "entity": "株式会社メルカリ",
+   "parent": "自社（4385）",
+   "entity_type": "自社",
+   "business_name": "mercari0（Q by mercari0／T by mercari0）",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026年12月2日（ベータサービス提供開始）",
+   "target_customer_problem": "フリマ利用者の商品探し（Q）、トレーディングカードの相場確認（T）",
+   "offering_value": "利用履歴に基づくAI会話型商品提案（Q）、メルカリでの売れた価格に基づくトレカ現在価値表示（T）",
+   "revenue_model": "本文に料金・収益モデルの記載なし（購入・出品はメルカリ上で行う）",
+   "origin_assets": "メルカリの国内累計出品数50億品超（2026年1月時点）の売買データと既存アカウント",
+   "paid_evidence": "なし（有料提供の記載なし）",
+   "scalability": "ベータサービスであり正式提供前。内容変更・終了の可能性が明記されている",
+   "ingenuity": "既存メルカリへのAI機能・新サービスの試行。従来比の効果は未確認",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "ベータ段階で、本文に料金・有料提供の記載がなく、変更・終了もあり得ると明記された試行。基準外の段階（実証段階・機能追加的）。",
+   "facts_confirmed": "2026-12-02付リリース本文を確認。第一弾としてQ・Tをベータで提供、A・L・Pはコンセプト段階。",
+   "todo": "正式サービス化・有料化された場合に再確認",
+   "current_status": "提供中（ベータ）",
+   "service_url": "https://zero.ai.mercari.com",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000599.000026386.html",
+     "title": "メルカリ、新しいAIサービスを\"かたち\"にする場「mercari0」を始動",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "ベータサービスの内容、利用規約上の位置づけ"
+    }
+   ],
+   "fact_vs_inference_note": "事実は本文記載。除外判断は評価。",
+   "release_ids": [
+    "R00189"
+   ],
+   "final": null
+  }
+ ]
+}
