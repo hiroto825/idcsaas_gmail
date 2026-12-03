@@ -1,1045 +1,1066 @@
 {
- "batch": "08",
- "records": [
-  {
-   "release_ids": [
-    "R04074"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "新規参入だが、自社AI制作技術の転用や課金の仕組みは本文で弱い",
-   "company_code": "3656",
-   "entity": "KLab株式会社",
-   "parent": "KLab株式会社（3656）",
-   "entity_type": "自社",
-   "business_name": "AI生成縦型ショートアニメ制作・配信「魔法泥棒ラン」",
-   "category": "新規事業・新会社",
-   "stage": "開発中",
-   "launch_date": "2026年〜2027年にかけて世界配信予定",
-   "paid": "不明",
-   "price": "",
-   "numbers": "世界100カ国以上への配信を予定（実績値の記載なし）",
-   "hints": "モバイルゲーム事業の制作・AI技術(Actag.ai)を縦型ドラマ市場へ転用＝B候補／収益化・課金の記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "KLab株式会社",
-    "url": "",
-    "location": "日本",
-    "summary": "モバイルゲーム事業を主力とするKLabが、AI生成3DCGによる縦型ショートアニメ（マイクロドラマ）の制作・配信事業に参入し、第1作「魔法泥棒ラン」をSNS・動画配信で世界配信する新規事業",
-    "assets": "独自開発のAI制作基盤「Actag.ai」、AIクリエイター向け登録制度「KLab AI GUILD」、企業向けAI動画の受託制作の実績",
-    "customer": "世界のSNS・動画配信プラットフォームの視聴者（縦型ショートドラマ視聴者）",
-    "problem": "AI制作アニメは顔が似るなどAI特有の課題があり、マイクロドラマは質の高い脚本・演出が求められる段階に移っている",
-    "value": "人間のアーティストが描いたキャラクターと3DCGで、劇場向け品質のAI生成アニメを低コストで制作・配信する",
-    "features": "<1.AI生成3DCG縦型アニメの制作>\n独自開発の「Actag.ai」で高品質・低コストにアニメを制作する。\n\n<2.マイクロドラマの型に沿った構成>\n1話ごとに逆転やクリフハンガーを配置し、シーズン1〜6の構成を想定する。\n\n<3.グローバル配信>\nSNSや動画配信プラットフォームを通じて世界100カ国以上に配信する予定。",
-    "uniqueness": "KLabは主戦場のモバイルゲーム市場が成熟する中、自社のAI制作技術をゲーム以外の縦型ショートアニメの制作・配信に転用した。",
-    "trafic": "非公表（トレーラー公開段階で、視聴数・売上の記載なし）"
-   },
-   "sources": [
+  "batch": "08",
+  "records": [
     {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000958.000006348.html",
-     "title": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入",
-     "published": "2026-11-30",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04076"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "有事用コンセンタ窓口の新メニュー。既存BPO事業のメニュー追加",
-   "company_code": "3657",
-   "entity": "ポールトゥウィン株式会社",
-   "parent": "ポールトゥウィンホールディングス（3657）",
-   "entity_type": "子会社",
-   "business_name": "エマージェンシーコンタクトセンターサービス",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-11-01",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "",
-   "hints": "既存のコンタクトセンター運営を有事向けに商品化＝既存サービスの派生／料金記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "ポールトゥウィン株式会社",
-    "url": "",
-    "location": "日本",
-    "summary": "情報漏洩・リコール等の有事に備え、平時に問い合わせ窓口の準備を行い、有事には最短2営業日で窓口を開設・運営するサービス",
-    "assets": "",
-    "customer": "事故・リコール等に備える企業",
-    "problem": "有事発生後に窓口を手配すると、フリーダイヤル発番等が間に合わず問い合わせが集中する",
-    "value": "",
-    "features": "<1.平時の準備>\nフリーダイヤル取得・維持、FAQ・応対マニュアル整備。\n\n<2.最短2営業日での窓口開設・運営>\n有事の連絡から最短2営業日で窓口を開設する。",
-    "uniqueness": "",
-    "trafic": "非公表（提供開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000150.000084748.html",
-     "title": "ポールトゥウィン、最短2営業日で問い合わせ窓口を開設する「エマージェンシーコンタクトセンターサービス」を提供開始",
-     "published": "2026-11-12",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04105"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "提携発表が中心。第一弾は飲料開発でお手本のタイプではない",
-   "company_code": "3660",
-   "entity": "株式会社アイスタイル",
-   "parent": "アイスタイル（3660）",
-   "entity_type": "共同",
-   "business_name": "JAPAN FOOD BEAUTY ALLIANCE",
-   "category": "提携・共同開発",
-   "stage": "発表のみ",
-   "launch_date": "2026-11-18（第一弾商品発売）",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "@cosmeの生活者データ等を食×美容へ展開する提携＝A/B候補だが仕組みは具体性弱／課金記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社アイスタイル",
-    "url": "",
-    "location": "日本",
-    "summary": "アイスタイル、ドットミー、エームサービス、三井物産が、食と美容・健康をつなぐインナービューティー市場の形成を目指す戦略的提携",
-    "assets": "アイスタイルの美容関心層の生活者データ、ドットミーの商品企画・開発力、エームサービスの受託運営食堂、三井物産の食品・素材メーカーネットワーク",
-    "customer": "美容に関心の高い生活者、食品メーカー",
-    "problem": "",
-    "value": "",
-    "features": "<1.商品開発>\n第一弾として2026年11月18日に腸活サポートのインナーケアドリンクを発売。\n\n<2.食体験の提供>\nTokyo Beauty Week 2026や、エームサービス運営の社員食堂での限定メニュー。",
-    "uniqueness": "",
-    "trafic": "非公表（提携締結直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000539.000005126.html",
-     "title": "アイスタイル、ドットミー、エームサービス、三井物産が戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
-     "published": "2026-11-09",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04154"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "共同開発の個別最適サプリを定期便で提供。ただしクラファン段階",
-   "company_code": "3665",
-   "entity": "株式会社エニグモ",
-   "parent": "エニグモ（3665）",
-   "entity_type": "共同",
-   "business_name": "FloraX（フローラックス）",
-   "category": "新商品",
-   "stage": "発表のみ",
-   "launch_date": "2026-11-16（クラファン開始）。一般発売日は未記載",
-   "paid": "有料（料金あり）",
-   "price": "一般発売時の定期便月額8,980円、検査キット単体19,800円等。クラファンはこれらより最大36％おトク",
-   "numbers": "",
-   "hints": "腸内フローラ検査データによるパーソナライズ定期便＝課金の仕組み(サブスク)。BUYMA運営会社の新規領域／自社資産転用は弱い",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社エニグモ",
-    "url": "",
-    "location": "日本",
-    "summary": "エニグモとサイキンソーが共同開発し、腸内フローラのWeb分析・検査結果に応じて組み合わせを変えるパーソナライズ腸活サプリの定期便",
-    "assets": "サイキンソーの腸内フローラ検査データ（25万件超）。エニグモはBUYMA運営で、サプリ事業は新領域",
-    "customer": "腸活の選び方に迷う一般消費者",
-    "problem": "腸活商品が多く、自分に合うか分からず、続けても手応えが分からない",
-    "value": "分析結果に応じてプレバイオティクスの組み合わせを選び、定期的なWeb分析で見直しながら続けられる",
-    "features": "<1.Web分析・腸内フローラ検査>\n12問・約3分のWeb分析か、郵送のマイキンソー検査で腸内の傾向を可視化する。\n\n<2.CORE＋4フェーズのプレバイオティクス>\n31種類の菌を配合した共通のCOREに、結果に応じたプレバイオティクスを組み合わせて届ける。\n\n<3.定期的な見直し>\nマイページでWeb分析を受け直し、組み合わせを更新する（フェーズが変わっても月額は同じ）。",
-    "uniqueness": "従来の腸活サプリは特定の菌やエサを足すものが中心だった。FloraXは分析結果に応じて組み合わせを選び、定期的な再分析で見直しながら続ける定期便にした。",
-    "trafic": "非公表（クラウドファンディング開始直後、目標金額100万円）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000395.000012678.html",
-     "title": "腸活迷子に、終止符を。エニグモとサイキンソーが共同開発したパーソナライズ腸活サプリ「FloraX」、一般発売に先駆けCAMPFIREでクラウドファンディングを開始",
-     "published": "2026-11-24",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04189"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "新会社への事業承継・本格始動。自社ゲーム運営ノウハウのKカルチャー転用",
-   "company_code": "3668",
-   "entity": "CEiRL株式会社",
-   "parent": "コロプラ（3668）",
-   "entity_type": "子会社",
-   "business_name": "CEiRL Kカルチャー・エンターテインメント事業",
-   "category": "新規事業・新会社",
-   "stage": "提供中",
-   "launch_date": "2026-12-01",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "ゲーム運営のファンコミュニティ知見を韓国アーティスト育成事業へ＝B候補／収益モデル記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "CEiRL株式会社",
-    "url": "",
-    "location": "日本",
-    "summary": "コロプラの100％子会社CEiRLが、K-POPを含むKカルチャーのIP創出・権利獲得からコンテンツ企画・展開までを一貫して手がけるエンターテインメント事業",
-    "assets": "コロプラのゲーム開発・運営で培った技術力、企画・開発力、ファンコミュニティ運営ノウハウと、韓国企業への投資で築いた現地ネットワーク",
-    "customer": "K-POPなどKカルチャーのファン",
-    "problem": "",
-    "value": "",
-    "features": "<1.IPの創出・権利獲得から展開まで一貫>\n<2.デジタルとリアルの両面での展開>\n<3.ボーイズグループ「OVUS」のデビュー支援>\n2027年1月のグローバルデビューに向け、ミュージックフィルムを10週連続公開中。",
-    "uniqueness": "コロプラは自社のゲーム運営ノウハウと韓国企業への投資で得た知見を、K-POP関連事業に使い、会社分割で新会社に集約した。",
-    "trafic": "非公表（本格始動日の発表、実績値の記載なし）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000002097.000004473.html",
-     "title": "CEiRL株式会社、K-POPを含むKカルチャーを軸としたエンターテインメント事業を本格始動！",
-     "published": "2026-12-01",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04217"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "協業で共有在庫を仕入れる新取引。自社整備履歴データ活用は一部",
-   "company_code": "3673",
-   "entity": "株式会社ブロードリーフ",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "共有在庫サービス マーケットプレイス（車両）",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-12-01",
-   "paid": "無料",
-   "price": "初期費用・会費無料（仕入にはオークネットグループの会員登録が必要）",
-   "numbers": "",
-   "hints": "整備履歴データ「くるまカルテ」を中古車取引に転用／整備事業者が在庫なしで車販に参入＝取引の仕組み変更",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社ブロードリーフ",
-    "url": "next.broadleaf.co.jp",
-    "location": "日本",
-    "summary": "自動車整備・鈑金事業者向けクラウド『.cシリーズ』上で、オークネットの共有在庫市場の約8万台から在庫を持たずに中古車を仕入れ、販売できるサービス",
-    "assets": "整備事業者向けクラウド『.cシリーズ』の顧客基盤と整備履歴データ。オークネットの共有在庫市場と提携",
-    "customer": "自動車整備・鈑金事業者、部品商、リサイクル事業者",
-    "problem": "仕入資金の負担、在庫リスク、査定ノウハウ、納車後トラブルへの懸念で車販に踏み出しにくい",
-    "value": "顧客から相談を受けてから在庫なしで車両を仕入れられ、整備履歴・カード払い・保証もそろう",
-    "features": "<1.在庫を持たない仕入>\n『.cシリーズ』上で約8万台の中古車を検索・仕入手配できる。\n\n<2.整備履歴「くるまカルテ」>\n保有する整備履歴データと車両情報を照合して提供する。\n\n<3.クレジットカード決済と保証>\n約1〜2カ月の支払い猶予と、中古車保証サービスを付帯できる。",
-    "uniqueness": "従来、整備事業者が中古車を売るには仕入資金と在庫を抱える必要があった。本サービスは既存クラウドの上で共有在庫から仕入れる形にし、整備履歴データも合わせて提供する。",
-    "trafic": "非公表（提供開始日の発表、利用社数の記載なし。掲載車両は約8万台＝オークネット共有在庫市場の掲載数）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000094.000046133.html",
-     "title": "ブロードリーフ、オークネットと協業し『共有在庫サービス』の提供を開始",
-     "published": "2026-12-01",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04225"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "子会社が地方事業者と共同でライブコマースを始める新事業の第1弾",
-   "company_code": "3674",
-   "entity": "株式会社SynaBiz",
-   "parent": "オークファン（3674）",
-   "entity_type": "子会社",
-   "business_name": "あきたマルシェ（TikTok Shop）／地方創生ライブコマース",
-   "category": "新規事業・新会社",
-   "stage": "提供中",
-   "launch_date": "2026-11-20",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "",
-   "hints": "自社のライブ配信・販売ノウハウを地域事業者の販路に転用＝B候補／収益配分は不明",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社SynaBiz（オークファン100％子会社）",
-    "url": "",
-    "location": "日本（秋田県産品を全国へ）",
-    "summary": "SynaBizが秋田のIT企業エスツーと、TikTok Shopとライブ配信アカウント「あきたマルシェ」を共同運営し、秋田県産品を全国に販売する地方創生ライブコマース",
-    "assets": "SynaBizのライブ配信・販売ノウハウ、エスツーの地域の生産者とのつながり",
-    "customer": "全国の消費者、県産品の販路を求める秋田の生産者・事業者",
-    "problem": "県外消費者に継続して届ける販路をつくることが生産者の課題",
-    "value": "地域の人の声で産品を紹介するライブ配信で販路をつくる",
-    "features": "<1.TikTokライブでの販売>\nお米や水産物などをTikTok Shopで順次販売する。\n\n<2.地域事業者との共同運営>\nエスツーと店舗・アカウントを共同運営する。\n\n<3.全国展開>\n第1弾の秋田から各地の事業者へ広げる。",
-    "uniqueness": "SynaBizが培ったライブ配信・販売ノウハウを、地域事業者の生産者ネットワークと組み合わせ、地域産品の全国向け販路にした。",
-    "trafic": "非公表（開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000546.000008833.html",
-     "title": "【オークファングループ×株式会社エスツー】秋田発のライブコマースを共同展開｜地方創生プロジェクト第1弾",
-     "published": "2026-11-20",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04227"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存の広告運用代行の入口となる無料診断。新しい仕組みとは言えない",
-   "company_code": "3674",
-   "entity": "株式会社オークファン",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "無料Amazon運用診断",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-11-27",
-   "paid": "無料",
-   "price": "無料（オンライン60分）",
-   "numbers": "",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社オークファン",
-    "url": "ec-support.aucfan.com",
-    "location": "日本",
-    "summary": "Amazon出品の法人向けに、広告・商品ページ・採算をオンライン60分で確認し改善の優先順位を提案する無料診断",
-    "assets": "2026年4月開始のAmazon広告運用代行サービスの知見",
-    "customer": "Amazonで販売する法人",
-    "problem": "広告以外にも課題があり、何から改善すべきか分からない",
-    "value": "",
-    "features": "<1.60分の診断>\nヒアリング20分、運用状況確認20分、改善提案20分。\n\n<2.チェックシート>\n6分野・30項目の課題分析シートを配布。",
-    "uniqueness": "",
-    "trafic": "非公表（提供開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000548.000008833.html",
-     "title": "オークファン、Amazon出品者向けに「無料Amazon運用診断」を開始。広告・商品ページ・採算を60分で確認し、改善の優先順位を提案",
-     "published": "2026-11-27",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04235"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "自社の動画制作ノウハウの新メニュー。仕組みの新しさは弱い",
-   "company_code": "3675",
-   "entity": "株式会社クロス・プロップワークス",
-   "parent": "クロス・マーケティンググループ（3675）",
-   "entity_type": "子会社",
-   "business_name": "資料動画化サービス",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-11",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "",
-   "hints": "自社で資料を動画化してきたノウハウを外販＝B弱／料金記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社クロス・プロップワークス",
-    "url": "",
-    "location": "日本",
-    "summary": "営業資料・導入事例などの既存資料を、撮影なしで解説動画にするサービス",
-    "assets": "マーケティング活動で資料を動画化してきたノウハウ",
-    "customer": "BtoBの営業・マーケティング担当企業",
-    "problem": "資料が読まれず、動画は制作工数が大きい",
-    "value": "手持ちの資料だけで解説動画を作れる",
-    "features": "<1.資料を渡すだけ>\n<2.シナリオ・絵コンテで合意してから制作>\n<3.生成AIで作業工程を高速化>",
-    "uniqueness": "",
-    "trafic": "非公表（提供開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000272.000071371.html",
-     "title": "【新サービス】手持ちの営業資料を、撮影なしで解説動画に。「資料動画化サービス」を提供開始",
-     "published": "2026-11-18",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04252"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "データ売買の新たな取引の仕組みを実証中。まだ実証段階",
-   "company_code": "3680",
-   "entity": "合同会社Nonagon Capital",
-   "parent": "ホットリンク（3680）",
-   "entity_type": "子会社",
-   "business_name": "NonagonLink データ流通基盤（AIエージェントのステーブルコイン決済実証）",
-   "category": "実証・PoC",
-   "stage": "実証中",
-   "launch_date": "2026年11月〜2027年2月（実証期間）",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "小口のデータ購入を可能にする取引の仕組み＝取引の仕組み変更候補／実証のみ・有料根拠なし",
-   "note": "Nonagon Capitalはホットリンクグループの会社と本文にある（持分比率は未確認）",
-   "final": {
-    "organization_name": "合同会社Nonagon Capital（ホットリンクグループ）",
-    "url": "",
-    "location": "日本・米国",
-    "summary": "ホットリンクとNonagon Capitalが共同開発したデータ流通基盤「NonagonLink」で、AIエージェントが円建てステーブルコインで対価を払ってデータを購入する取引を、大学・事業者4者と実証する",
-    "assets": "ホットリンクのデータ事業と、Nonagon Capitalのブロックチェーン・AIエージェント決済領域の知見",
-    "customer": "データを保有する研究機関・事業者、データを必要とする事業者",
-    "problem": "データ提供には長期契約や高額費用が必要で、小口販売ではコストを賄いにくい",
-    "value": "AIエージェントが必要な分だけ有償データを取得でき、提供側も小口で販売できる",
-    "features": "<1.AIエージェントによるデータ購入>\n検索から決済・取得・分析までを一連で検証する。\n\n<2.円建てステーブルコイン決済>\nx402規格との組み合わせで少額決済を行う。\n\n<3.コンソーシアム型の実証>\n大分大学・成城大学・琉球大学の研究者と国内大手事業者の計4者が参加。",
-    "uniqueness": "従来、価値あるデータは長期契約や一括販売が中心だった。本実証はAIエージェントが少額の対価でデータを必要な分だけ買う商流を検証する。",
-    "trafic": "非公表（2026年11月〜2027年2月に実証中、報告書は2027年春以降に公表予定）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000458.000002235.html",
-     "title": "ホットリンクグループのNonagon Capital、国立大学や国内大手事業者を含む4者とコンソーシアム型の実証実験を11月より開始",
-     "published": "2026-11-17",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04257"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "合弁会社の設立。サービスの課金や仕組みの具体性は本文で弱い",
-   "company_code": "3683",
-   "entity": "株式会社ラウムジャパン",
-   "parent": "サイバーリンクス（3683）",
-   "entity_type": "共同",
-   "business_name": "AI顔認証を活用した本人確認サービス",
-   "category": "新規事業・新会社",
-   "stage": "開発中",
-   "launch_date": "",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "自社のJPKI(公的個人認証)事業と韓国RAUMSOFTの顔認証を組み合わせる合弁＝B候補／サービス提供時期・料金は未記載",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社ラウムジャパン（サイバーリンクスと韓国RAUMSOFTの合弁）",
-    "url": "",
-    "location": "日本",
-    "summary": "サイバーリンクスと韓国RAUMSOFTの合弁会社が、AI顔認証「HancomAUTH」と公的個人認証サービス（JPKI）を連携し、金融・公共分野に本人確認サービスを提供する",
-    "assets": "サイバーリンクスのJPKIをはじめとするトラストサービス事業、RAUMSOFTのAI顔認証技術",
-    "customer": "金融機関・公共分野・民間企業",
-    "problem": "",
-    "value": "",
-    "features": "<1.AI顔認証>\nライブネス検知やディープフェイク対策機能を備える。\n\n<2.JPKI連携>\nマイナンバーカードを使う公的個人認証と連携する。",
-    "uniqueness": "",
-    "trafic": "非公表（合弁会社設立の発表段階）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000081.000076099.html",
-     "title": "サイバーリンクスとRAUMSOFT、AI顔認証を活用した本人確認サービスの提供に向け合弁会社を設立",
-     "published": "2026-11-05",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04264"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "提携による国内GPU推論の提供。技術・サービス提供が中心で仕組みの新しさは弱い",
-   "company_code": "3687",
-   "entity": "株式会社フィックスターズ",
-   "parent": "",
-   "entity_type": "共同",
-   "business_name": "FastMetal 国内GPU高速推論AIサービス",
-   "category": "提携・共同開発",
-   "stage": "提供中",
-   "launch_date": "2026-11-05",
-   "paid": "有料（料金あり）",
-   "price": "トークン購入による従量課金（詳細は fastmetal.jp/pricing）",
-   "numbers": "",
-   "hints": "自社の推論最適化技術を外部AIゲートウェイ経由で提供＝B弱",
-   "note": "FastMetalは国際調達情報の運営",
-   "final": {
-    "organization_name": "株式会社フィックスターズ",
-    "url": "www.fixstars.com/ja/products-services/inference-cloud",
-    "location": "日本",
-    "summary": "フィックスターズが管理する国内GPUサーバー上のAIモデルを、国際調達情報のAIゲートウェイ「FastMetal」経由のAPIで高速に使えるサービス",
-    "assets": "フィックスターズの推論最適化技術と国内GPUサーバー",
-    "customer": "データを国内に置いたままAIを業務に組み込みたい企業",
-    "problem": "",
-    "value": "",
-    "features": "<1.国内処理>\n<2.推論最適化による高速化>\n<3.API・トークン購入で当日から利用>",
-    "uniqueness": "",
-    "trafic": "非公表（提供開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000094.000027784.html",
-     "title": "フィックスターズとファストメタル、国内GPUサーバーで高速推論AIサービスの提供を開始",
-     "published": "2026-11-05",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04271"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "啓発・セミナー事業の子会社設立のみ。事業の仕組みは弱い",
-   "company_code": "368A",
-   "entity": "株式会社FertiLink（仮称）",
-   "parent": "北里（368A）",
-   "entity_type": "子会社",
-   "business_name": "FertiLink（不妊治療の啓発・学会運営）",
-   "category": "新規事業・新会社",
-   "stage": "発表のみ",
-   "launch_date": "2026年12月設立予定",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "",
-   "note": "TDnetの子会社設立のお知らせ（本文はPDF）",
-   "final": {
-    "organization_name": "株式会社FertiLink（仮称）",
-    "url": "",
-    "location": "日本",
-    "summary": "北里が100％出資し、生殖医療・妊孕性の情報提供・普及啓発や学会・セミナーの企画運営を行う子会社",
-    "assets": "",
-    "customer": "不妊治療の患者、医療従事者",
-    "problem": "",
-    "value": "",
-    "features": "<1.啓発・教育事業>\n<2.学会・セミナーの企画運営>",
-    "uniqueness": "",
-    "trafic": "非公表（設立前）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://www.release.tdnet.info/inbs/140120261113578651.pdf",
-     "title": "子会社の設立に関するお知らせ",
-     "published": "2026-11-13",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04283"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "吸収合併した会社の知見とAI・データ基盤で内製化を支援する新サービス",
-   "company_code": "3690",
-   "entity": "株式会社イルグルム",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "インハウス支援",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-11-18",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "アタラは100社以上のインハウス化を支援（本文）",
-   "hints": "自社の広告計測データ基盤とアタラの知見を内製化支援に転用／料金記載なし",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社イルグルム",
-    "url": "yrglm.co.jp/lp/inhouse/",
-    "location": "日本",
-    "summary": "広告運用を代行するAIエージェントの構築、成果・判断理由を蓄積するデータ基盤の整備、運用人材の育成を一体で支援するサービス",
-    "assets": "2026年10月に吸収合併したアタラの広告運用・業務設計の知見（100社以上のインハウス化支援）と、広告効果測定「アドエビス」のデータ基盤",
-    "customer": "広告運用の自社運用化を進める企業",
-    "problem": "自社運用の担当者を育てる時間が足りず、施策の判断理由が個人にとどまる",
-    "value": "AIで運用業務を効率化し、手順書とともに引き渡して自社運用を定着させる",
-    "features": "<1.広告運用AIエージェントの構築>\n<2.データ基盤の整備>\n<3.人材育成と伴走>",
-    "uniqueness": "従来は広告運用を代行・外注する形が中心だった。本サービスはAIエージェントとデータ基盤を作って顧客に引き渡し、自社で運用できる体制を支援する。",
-    "trafic": "非公表（提供開始直後。対象業務の工数約60％削減は試算値）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000488.000009812.html",
-     "title": "イルグルム、広告運用業務をAIで自動化し、自社で運用・改善できる体制を構築する「インハウス支援」を開始～広告運用を構成する112のタスクを分析し、業務のAI化を推進。対象業務の工数約60％削減を試算～",
-     "published": "2026-11-18",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04292"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "既存の農薬散布代行サービスの続報（面積・契約実績の拡大）",
-   "company_code": "3694",
-   "entity": "株式会社オプティム",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "ピンポイントタイム散布サービス",
-   "category": "実績・続報",
-   "stage": "提供中",
-   "launch_date": "2027年度分の申込受付開始（2026-11-06発表）",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "2026年度の散布面積約45,000ha（前年度比約1.4倍）、26府県134市町村、136の防除組合・JA等、約20,000名の生産者、300ドローンパイロットチーム、約167,200圃場（見込み）",
-   "hints": "自社のAI・IoT技術と散布計画の特許技術をドローン散布の受託に転用／続報",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社オプティム",
-    "url": "www.optim.co.jp",
-    "location": "日本",
-    "summary": "AI・IoT技術を使い、ドローンによる農薬散布の計画・割り当てから実施までを請け負う、共同防除向けのAX（AI Transformation）サービス",
-    "assets": "オプティムのAI・IoT技術と、パイロット評価・圃場割り当てなど4つの散布受託向け特許技術",
-    "customer": "防除組合・JA・生産者、散布を担うドローンパイロット・販売パートナー",
-    "problem": "防除組合では申込書の集計や段取りなど事務作業が大きく、担い手の確保も難しくなっている",
-    "value": "申込から散布計画までシステムで一元化し、適期に多数の圃場を回れる",
-    "features": "<1.セルフサービス機能>\n圃場地図の修正や追加注文を顧客が行える。\n\n<2.散布計画のスマホ確認>\n<3.パイロット評価と圃場割り当て（特許技術）>\n実績データでパイロットの生産性を評価し、担当圃場と経路を決める。",
-    "uniqueness": "従来、共同防除の運営は事務作業が多く担い手の経験に頼っていた。本サービスは実績データによる割り当てなどを特許技術で自動化し、散布を請け負う形にした。",
-    "trafic": "2026年度散布面積約45,000ha、136の防除組合・JA等、生産者約20,000名（2026年度見込み）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000038.000133293.html",
-     "title": "国内シェアNo.1※1 ドローン農薬散布AXサービス「ピンポイントタイム散布サービス」、2026年度の散布面積は約45,000ha※2、前年度比約1.4倍に拡大",
-     "published": "2026-11-06",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04296"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "農作業発注PFをECに刷新。既存の新規事業の続報で仕組みの新しさは中程度",
-   "company_code": "3694",
-   "entity": "株式会社オプティム",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "Agri Buddy Store（旧アグリポン）",
-   "category": "機能追加・リニューアル",
-   "stage": "提供中",
-   "launch_date": "2026-11-17",
-   "paid": "有料（料金非公表）",
-   "price": "生産者が希望の単価で利用（金額の記載なし）",
-   "numbers": "ドローン農薬散布の2026年度延べ散布面積約45,000ha（見込み）",
-   "hints": "共同購入で農作業代行を発注する取引PF／名称変更と対象拡大",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社オプティム",
-    "url": "agri-buddy-store.optim.co.jp",
-    "location": "日本",
-    "summary": "生産者がスマートフォン・PCから農薬散布やトラクター作業などの農作業代行を申込め、周辺地域の申込をまとめる共同購入も使えるスマート農業サービスEC",
-    "assets": "約45,000haのドローン散布サービス基盤と、スマート農業プラットフォーム「Agri Buddy」",
-    "customer": "個人の生産者",
-    "problem": "労働力不足や高齢化で、個別の生産者がすべての設備やノウハウを持つ栽培が難しくなっている",
-    "value": "共通の操作で必要な農作業を選んで発注でき、生産者が経営に専念できる",
-    "features": "<1.農作業代行の発注>\n水稲・果樹・野菜の農薬・肥料散布、ドローンでの遮光剤散布、トラクター作業。\n\n<2.共同購入>\n周辺地域の申込をまとめて作業する。",
-    "uniqueness": "従来は組合・JA単位の発注が中心だった。個人がスマホで農作業を購入できるECに刷新し、地域の需要を集約する仕組みを維持した。",
-    "trafic": "非公表（アグリポン経由の申込数の記載なし。ドローン散布は2026年度約45,000ha見込み＝関連サービス全体）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000040.000133293.html",
-     "title": "農作業発注プラットフォーム「アグリポン」を、スマート農業サービスECサイト「Agri Buddy Store」へ刷新",
-     "published": "2026-11-17",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04300"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存AIポータルへの新プラン追加で機能追加の位置づけ",
-   "company_code": "3694",
-   "entity": "株式会社オプティム",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "OPTiM Support & Growth Portal ITSM・LCMプラン",
-   "category": "機能追加・リニューアル",
-   "stage": "提供開始予定",
-   "launch_date": "2026-12-01（相談・見積受付開始）",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "MDM市場16年連続シェアNo.1（本文の自社表記）",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社オプティム",
-    "url": "",
-    "location": "日本",
-    "summary": "AIポータルに情シス・ITサービス事業者向けの問い合わせ対応と端末の調達から廃棄までの管理（ITSM・LCM）を加えた新プラン",
-    "assets": "MDM「OPTiM Biz」と遠隔サポート機能",
-    "customer": "情シス部門、ITサービス事業者",
-    "problem": "",
-    "value": "",
-    "features": "<1.問い合わせ・申請ワークフロー>\n<2.資産管理台帳機能>\n<3.MDM・遠隔サポートとの連携>",
-    "uniqueness": "",
-    "trafic": "非公表（発表直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000042.000133293.html",
-     "title": "AIポータル「OPTiM Support & Growth Portal」、情シス・ITサービス事業者向けに「ITSM・LCMプラン」を発表",
-     "published": "2026-12-01",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04316"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "公共向けの診断サービス。自社技術の用途展開だが仕組みの新しさは弱い",
-   "company_code": "3697",
-   "entity": "株式会社SHIFT",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "公共向け第三者セキュリティ診断サービス",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-11-11",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "累計15,000件以上のセキュリティ支援実績（2025年12月時点・SHIFT全体）",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社SHIFT",
-    "url": "",
-    "location": "日本",
-    "summary": "AWS Security Agent等によるソースコードAI解析と自律型ペネトレーションテストを専門家の検証と組み合わせ、公共団体のシステム脆弱性診断から是正検収まで支援するサービス",
-    "assets": "セキュリティ支援の累計15,000件以上の実績と知見",
-    "customer": "中央省庁・地方公共団体",
-    "problem": "",
-    "value": "",
-    "features": "<1.AIによるコード解析・ペネトレーションテスト>\n<2.専門家による分析・検証>\n<3.是正検収・継続的な脆弱性管理>",
-    "uniqueness": "",
-    "trafic": "累計15,000件以上のセキュリティ支援実績（2025年12月時点・SHIFT全体で当サービス単体ではない）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000190.000018724.html",
-     "title": "政府統一基準群・DS-221に準拠し、AIによるソースコード診断と自律型ペネトレーションテストを実施する「公共向け第三者セキュリティ診断サービス」の提供を開始",
-     "published": "2026-11-11",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04323"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存SOCの高度化版の新サービス。仕組みの新しさは弱い",
-   "company_code": "3697",
-   "entity": "株式会社SHIFT",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "次世代SOCサービス「SOC-AQ」",
-   "category": "新サービス",
-   "stage": "提供中",
-   "launch_date": "2026-12-01",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社SHIFT",
-    "url": "",
-    "location": "日本",
-    "summary": "AIエージェントとセキュリティ専門家が連携し、監視・通知にとどまらず影響範囲の把握や対応支援まで行う次世代SOCサービス",
-    "assets": "",
-    "customer": "企業のセキュリティ担当部門",
-    "problem": "",
-    "value": "",
-    "features": "<1.AIと専門家の協働>\n<2.影響範囲把握・対応支援>",
-    "uniqueness": "",
-    "trafic": "非公表（提供開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000195.000018724.html",
-     "title": "AIとセキュリティ専門家の協働により、SOCの役割を運用支援まで拡張する次世代SOCサービス「SOC-AQ」の提供を開始",
-     "published": "2026-12-01",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04366"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "保有する低圧太陽光物件を蓄電所へ用途転換する新事業の契約",
-   "company_code": "3726",
-   "entity": "株式会社フォーシーズHD",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "低圧系統用蓄電所事業",
-   "category": "新規事業・新会社",
-   "stage": "開発中",
-   "launch_date": "",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "保有する低圧太陽光発電所物件を低圧蓄電所として活用＝A候補／契約金額・料金根拠は未確認",
-   "note": "TDnet本文（PDF）の冒頭は取得できず、事業の背景部分から整理",
-   "final": {
-    "organization_name": "株式会社フォーシーズHD",
-    "url": "",
-    "location": "日本",
-    "summary": "ネクスタとの包括売買契約により、保有する低圧太陽光発電所物件等を活用した低圧系統用蓄電所事業に参入する",
-    "assets": "保有している低圧太陽光発電所物件、用地取得・開発の取り組み",
-    "customer": "需給調整市場・容量市場に参加する電力関連の取引先",
-    "problem": "",
-    "value": "",
-    "features": "<1.蓄電池設備の調達から系統連系までの枠組み>\n<2.保有太陽光物件の蓄電所への転用>",
-    "uniqueness": "",
-    "trafic": "非公表（事業参入の発表段階）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://www.release.tdnet.info/inbs/140120261113580245.pdf",
-     "title": "株式会社ネクスタとの系統用蓄電池設備における包括売買契約締結及び 低圧系統用蓄電所事業への取り組みについてのお知らせ",
-     "published": "2026-11-13",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04367"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存契約の合意書締結。新サービスではなく債権保全の話",
-   "company_code": "3726",
-   "entity": "株式会社フォーシーズHD",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "低圧太陽光発電事業（HINA社との合意書）",
-   "category": "その他",
-   "stage": "発表のみ",
-   "launch_date": "",
-   "paid": "不明",
-   "price": "",
-   "numbers": "対象119物件（前渡金約894百万円は評価損を特別損失計上）",
-   "hints": "",
-   "note": "既存契約の整理が主。新事業・サービスには当たらない可能性が高い",
-   "final": {
-    "organization_name": "株式会社フォーシーズHD",
-    "url": "",
-    "location": "日本",
-    "summary": "HINA社との既存の太陽光設備売買契約の合意内容を書面化し、完成・引渡しと販売による収益化を進める",
-    "assets": "",
-    "customer": "",
-    "problem": "",
-    "value": "",
-    "features": "",
-    "uniqueness": "",
-    "trafic": "非公表（既存契約の整理）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://www.release.tdnet.info/inbs/140120261113580247.pdf",
-     "title": "株式会社HINAとの既存契約に関する合意書締結及び 今後の低圧太陽光発電事業展開についてのお知らせ",
-     "published": "2026-11-13",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04375"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存製品DENBAの販売チャネル追加。新しい仕組みは弱い",
-   "company_code": "3726",
-   "entity": "株式会社フォーシーズHD",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "DENBA Health のサロン導入",
-   "category": "実績・続報",
-   "stage": "提供中",
-   "launch_date": "2026-11-17",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社フォーシーズHD",
-    "url": "",
-    "location": "日本",
-    "summary": "アセアンビューティとの業務提携に基づき、エステサロン「ベルルミエール」でDENBA製品の店頭販売とDENBA Healthの空間導入を始める",
-    "assets": "",
-    "customer": "エステサロン運営企業とその利用者",
-    "problem": "",
-    "value": "",
-    "features": "<1.店頭販売>\n<2.サロン空間への導入>",
-    "uniqueness": "",
-    "trafic": "非公表（開始直後）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000103.000172254.html",
-     "title": "アセアンビューティ社と新規事業を本格展開開始！エステサロン「ベルルミエール」に「DENBA Health」を導入",
-     "published": "2026-11-17",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04393"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存ツールの自治体向け提供。顧客拡大のみで新しい仕組みは弱い",
-   "company_code": "3744",
-   "entity": "サイオステクノロジー株式会社",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "グルージェントシリーズ（自治体向け）",
-   "category": "機能追加・リニューアル",
-   "stage": "提供中",
-   "launch_date": "2026-11-05",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "",
-   "hints": "",
-   "note": "",
-   "final": {
-    "organization_name": "サイオステクノロジー株式会社",
-    "url": "",
-    "location": "日本",
-    "summary": "Google Workspaceを日本の組織・業務慣行向けに拡張するアドオンツールを、地方自治体向けに本格提供",
-    "assets": "LGWAN対応など民間向けの実績",
-    "customer": "地方自治体",
-    "problem": "",
-    "value": "",
-    "features": "<1.共有アドレス帳>\n<2.グループスケジューラ>\n<3.ワークフロー>",
-    "uniqueness": "",
-    "trafic": "非公表（自治体向け提供開始時点）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000052.000063993.html",
-     "title": "サイオステクノロジー、Google Workspace(TM)拡張ツール「グルージェントシリーズ」を地方自治体向けに本格提供開始",
-     "published": "2026-11-05",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R04405",
-    "R04406"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "既存の医療機関との取引網を使った医薬品販売の新事業開始（統合）",
-   "company_code": "3750",
-   "entity": "ADRバイオメディカルホールディングス株式会社",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "医薬品・医療用品の販売事業",
-   "category": "新規事業・新会社",
-   "stage": "提供開始予定",
-   "launch_date": "2026-12",
-   "paid": "有料（料金非公表）",
-   "price": "",
-   "numbers": "2027年3月期に中期計画の売上高を約350百万円上回る見込み（計画値）",
-   "hints": "細胞治療事業で築いた医療機関・クリニックとの取引関係を医薬品販売に転用＝A候補",
-   "note": "TDnet版（R04405）とPR TIMES版（R04406）を統合",
-   "final": {
-    "organization_name": "ADRバイオメディカルホールディングス株式会社",
-    "url": "",
-    "location": "日本",
-    "summary": "医療機関・クリニックのニーズに応じ、国内外のメーカーから医薬品・医療用品を調達して提供する販売事業",
-    "assets": "細胞治療・再生医療の事業活動で構築した医療機関・クリニック等との取引関係",
-    "customer": "医療機関、クリニック",
-    "problem": "",
-    "value": "",
-    "features": "<1.医薬品・医療用品の調達・販売>",
-    "uniqueness": "",
-    "trafic": "非公表（2026年12月開始予定）"
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000029.000072610.html",
-     "title": "新たな事業の開始に関するお知らせ",
-     "published": "2026-11-18",
-     "body_read": true
+      "release_ids": [
+        "R04074"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "新規参入だが、自社AI制作技術の転用や課金の仕組みは本文で弱い",
+      "company_code": "3656",
+      "entity": "KLab株式会社",
+      "parent": "KLab株式会社（3656）",
+      "entity_type": "自社",
+      "business_name": "AI生成縦型ショートアニメ制作・配信「魔法泥棒ラン」",
+      "category": "新規事業・新会社",
+      "stage": "開発中",
+      "launch_date": "2026年〜2027年にかけて世界配信予定",
+      "paid": "不明",
+      "price": "",
+      "numbers": "世界100カ国以上への配信を予定（実績値の記載なし）",
+      "hints": "モバイルゲーム事業の制作・AI技術(Actag.ai)を縦型ドラマ市場へ転用＝B候補／収益化・課金の記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "KLab株式会社",
+        "url": "",
+        "location": "日本",
+        "summary": "モバイルゲーム事業を主力とするKLabが、AI生成3DCGによる縦型ショートアニメ（マイクロドラマ）の制作・配信事業に参入し、第1作「魔法泥棒ラン」をSNS・動画配信で世界配信する新規事業",
+        "assets": "独自開発のAI制作基盤「Actag.ai」、AIクリエイター向け登録制度「KLab AI GUILD」、企業向けAI動画の受託制作の実績",
+        "customer": "世界のSNS・動画配信プラットフォームの視聴者（縦型ショートドラマ視聴者）",
+        "problem": "AI制作アニメは顔が似るなどAI特有の課題があり、マイクロドラマは質の高い脚本・演出が求められる段階に移っている",
+        "value": "人間のアーティストが描いたキャラクターと3DCGで、劇場向け品質のAI生成アニメを低コストで制作・配信する",
+        "features": "<1.AI生成3DCG縦型アニメの制作>\n独自開発の「Actag.ai」で高品質・低コストにアニメを制作する。\n\n<2.マイクロドラマの型に沿った構成>\n1話ごとに逆転やクリフハンガーを配置し、シーズン1〜6の構成を想定する。\n\n<3.グローバル配信>\nSNSや動画配信プラットフォームを通じて世界100カ国以上に配信する予定。",
+        "uniqueness": "KLabは主戦場のモバイルゲーム市場が成熟する中、自社のAI制作技術をゲーム以外の縦型ショートアニメの制作・配信に転用した。",
+        "trafic": "非公表（トレーラー公開段階で、視聴数・売上の記載なし）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000958.000006348.html",
+          "title": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入",
+          "published": "2026-11-30",
+          "body_read": true
+        }
+      ]
     },
     {
-     "id": 2,
-     "url": "https://www.release.tdnet.info/inbs/140120261118582796.pdf",
-     "title": "新たな事業の開始に関するお知らせ",
-     "published": "2026-11-18",
-     "body_read": true
+      "release_ids": [
+        "R04076"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "有事用コンセンタ窓口の新メニュー。既存BPO事業のメニュー追加",
+      "company_code": "3657",
+      "entity": "ポールトゥウィン株式会社",
+      "parent": "ポールトゥウィンホールディングス（3657）",
+      "entity_type": "子会社",
+      "business_name": "エマージェンシーコンタクトセンターサービス",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-11-01",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "",
+      "hints": "既存のコンタクトセンター運営を有事向けに商品化＝既存サービスの派生／料金記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "ポールトゥウィン株式会社",
+        "url": "",
+        "location": "日本",
+        "summary": "情報漏洩・リコール等の有事に備え、平時に問い合わせ窓口の準備を行い、有事には最短2営業日で窓口を開設・運営するサービス",
+        "assets": "",
+        "customer": "事故・リコール等に備える企業",
+        "problem": "有事発生後に窓口を手配すると、フリーダイヤル発番等が間に合わず問い合わせが集中する",
+        "value": "",
+        "features": "<1.平時の準備>\nフリーダイヤル取得・維持、FAQ・応対マニュアル整備。\n\n<2.最短2営業日での窓口開設・運営>\n有事の連絡から最短2営業日で窓口を開設する。",
+        "uniqueness": "",
+        "trafic": "非公表（提供開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000150.000084748.html",
+          "title": "ポールトゥウィン、最短2営業日で問い合わせ窓口を開設する「エマージェンシーコンタクトセンターサービス」を提供開始",
+          "published": "2026-11-12",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04105"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "提携発表が中心。第一弾は飲料開発でお手本のタイプではない",
+      "company_code": "3660",
+      "entity": "株式会社アイスタイル",
+      "parent": "アイスタイル（3660）",
+      "entity_type": "共同",
+      "business_name": "JAPAN FOOD BEAUTY ALLIANCE",
+      "category": "提携・共同開発",
+      "stage": "発表のみ",
+      "launch_date": "2026-11-18（第一弾商品発売）",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "@cosmeの生活者データ等を食×美容へ展開する提携＝A/B候補だが仕組みは具体性弱／課金記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社アイスタイル",
+        "url": "",
+        "location": "日本",
+        "summary": "アイスタイル、ドットミー、エームサービス、三井物産が、食と美容・健康をつなぐインナービューティー市場の形成を目指す戦略的提携",
+        "assets": "アイスタイルの美容関心層の生活者データ、ドットミーの商品企画・開発力、エームサービスの受託運営食堂、三井物産の食品・素材メーカーネットワーク",
+        "customer": "美容に関心の高い生活者、食品メーカー",
+        "problem": "",
+        "value": "",
+        "features": "<1.商品開発>\n第一弾として2026年11月18日に腸活サポートのインナーケアドリンクを発売。\n\n<2.食体験の提供>\nTokyo Beauty Week 2026や、エームサービス運営の社員食堂での限定メニュー。",
+        "uniqueness": "",
+        "trafic": "非公表（提携締結直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000539.000005126.html",
+          "title": "アイスタイル、ドットミー、エームサービス、三井物産が戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
+          "published": "2026-11-09",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04154"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "共同開発の個別最適サプリを定期便で提供。ただしクラファン段階",
+      "company_code": "3665",
+      "entity": "株式会社エニグモ",
+      "parent": "エニグモ（3665）",
+      "entity_type": "共同",
+      "business_name": "FloraX（フローラックス）",
+      "category": "新商品",
+      "stage": "発表のみ",
+      "launch_date": "2026-11-16（クラファン開始）。一般発売日は未記載",
+      "paid": "有料（料金あり）",
+      "price": "一般発売時の定期便月額8,980円、検査キット単体19,800円等。クラファンはこれらより最大36％おトク",
+      "numbers": "",
+      "hints": "腸内フローラ検査データによるパーソナライズ定期便＝課金の仕組み(サブスク)。BUYMA運営会社の新規領域／自社資産転用は弱い",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社エニグモ",
+        "url": "https://florax.me",
+        "location": "日本",
+        "summary": "エニグモとサイキンソーが共同開発し、腸内フローラのWeb分析・検査結果に応じて組み合わせを変えるパーソナライズ腸活サプリの定期便",
+        "assets": "サイキンソーの腸内フローラ検査データ（25万件超）。エニグモはBUYMA運営で、サプリ事業は新領域",
+        "customer": "腸活の選び方に迷う一般消費者",
+        "problem": "腸活商品が多く、自分に合うか分からず、続けても手応えが分からない",
+        "value": "分析結果に応じてプレバイオティクスの組み合わせを選び、定期的なWeb分析で見直しながら続けられる",
+        "features": "<1.Web分析・腸内フローラ検査>\n12問・約3分のWeb分析か、郵送のマイキンソー検査で腸内の傾向を可視化する。\n\n<2.CORE＋4フェーズのプレバイオティクス>\n31種類の菌を配合した共通のCOREに、結果に応じたプレバイオティクスを組み合わせて届ける。\n\n<3.定期的な見直し>\nマイページでWeb分析を受け直し、組み合わせを更新する（フェーズが変わっても月額は同じ）。",
+        "uniqueness": "従来の腸活サプリは特定の菌やエサを足すものが中心だった。FloraXは分析結果に応じて組み合わせを選び、定期的な再分析で見直しながら続ける定期便にした。",
+        "trafic": "非公表（クラウドファンディング開始直後、目標金額100万円）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000395.000012678.html",
+          "title": "腸活迷子に、終止符を。エニグモとサイキンソーが共同開発したパーソナライズ腸活サプリ「FloraX」、一般発売に先駆けCAMPFIREでクラウドファンディングを開始",
+          "published": "2026-11-24",
+          "body_read": true
+        },
+        {
+          "id": 2,
+          "url": "https://florax.me",
+          "title": "FloraX 公式サイト",
+          "published": "",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04189"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "新会社への事業承継・本格始動。自社ゲーム運営ノウハウのKカルチャー転用",
+      "company_code": "3668",
+      "entity": "CEiRL株式会社",
+      "parent": "コロプラ（3668）",
+      "entity_type": "子会社",
+      "business_name": "CEiRL Kカルチャー・エンターテインメント事業",
+      "category": "新規事業・新会社",
+      "stage": "提供中",
+      "launch_date": "2026-12-01",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "ゲーム運営のファンコミュニティ知見を韓国アーティスト育成事業へ＝B候補／収益モデル記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "CEiRL株式会社",
+        "url": "https://ceirl.co.jp/",
+        "location": "日本",
+        "summary": "コロプラの100％子会社CEiRLが、K-POPを含むKカルチャーのIP創出・権利獲得からコンテンツ企画・展開までを一貫して手がけるエンターテインメント事業",
+        "assets": "コロプラのゲーム開発・運営で培った技術力、企画・開発力、ファンコミュニティ運営ノウハウと、韓国企業への投資で築いた現地ネットワーク",
+        "customer": "K-POPなどKカルチャーのファン",
+        "problem": "",
+        "value": "ゲームの開発・運営で培った技術力・企画力・ファンコミュニティ運営ノウハウを活かし、K-POPを含むKカルチャーのIP創出から媒体企画・ライブ・ゲームまでを一貫して手がけ、ファンに新しいエンターテインメント体験を届ける",
+        "features": "<1.IPの創出・権利獲得から展開まで一貫>\n<2.デジタルとリアルの両面での展開>\n<3.ボーイズグループ「OVUS」のデビュー支援>\n2027年1月のグローバルデビューに向け、ミュージックフィルムを10週連続公開中。",
+        "uniqueness": "コロプラは自社のゲーム運営ノウハウと韓国企業への投資で得た知見を、K-POP関連事業に使い、会社分割で新会社に集約した。",
+        "trafic": "非公表（本格始動日の発表、実績値の記載なし）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000002097.000004473.html",
+          "title": "CEiRL株式会社、K-POPを含むKカルチャーを軸としたエンターテインメント事業を本格始動！",
+          "published": "2026-12-01",
+          "body_read": true
+        },
+        {
+          "id": 2,
+          "url": "https://ceirl.co.jp/",
+          "title": "CEiRL株式会社 公式サイト",
+          "published": "",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04217"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "協業で共有在庫を仕入れる新取引。自社整備履歴データ活用は一部",
+      "company_code": "3673",
+      "entity": "株式会社ブロードリーフ",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "共有在庫サービス マーケットプレイス（車両）",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-12-01",
+      "paid": "無料",
+      "price": "初期費用・会費無料（仕入にはオークネットグループの会員登録が必要）",
+      "numbers": "",
+      "hints": "整備履歴データ「くるまカルテ」を中古車取引に転用／整備事業者が在庫なしで車販に参入＝取引の仕組み変更",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社ブロードリーフ",
+        "url": "next.broadleaf.co.jp",
+        "location": "日本",
+        "summary": "自動車整備・鈑金事業者向けクラウド『.cシリーズ』上で、オークネットの共有在庫市場の約8万台から在庫を持たずに中古車を仕入れ、販売できるサービス",
+        "assets": "整備事業者向けクラウド『.cシリーズ』の顧客基盤と整備履歴データ。オークネットの共有在庫市場と提携",
+        "customer": "自動車整備・鈑金事業者、部品商、リサイクル事業者",
+        "problem": "仕入資金の負担、在庫リスク、査定ノウハウ、納車後トラブルへの懸念で車販に踏み出しにくい",
+        "value": "顧客から相談を受けてから在庫なしで車両を仕入れられ、整備履歴・カード払い・保証もそろう",
+        "features": "<1.在庫を持たない仕入>\n『.cシリーズ』上で約8万台の中古車を検索・仕入手配できる。\n\n<2.整備履歴「くるまカルテ」>\n保有する整備履歴データと車両情報を照合して提供する。\n\n<3.クレジットカード決済と保証>\n約1〜2カ月の支払い猶予と、中古車保証サービスを付帯できる。",
+        "uniqueness": "従来、整備事業者が中古車を売るには仕入資金と在庫を抱える必要があった。本サービスは既存クラウドの上で共有在庫から仕入れる形にし、整備履歴データも合わせて提供する。",
+        "trafic": "非公表（提供開始日の発表、利用社数の記載なし。掲載車両は約8万台＝オークネット共有在庫市場の掲載数）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000094.000046133.html",
+          "title": "ブロードリーフ、オークネットと協業し『共有在庫サービス』の提供を開始",
+          "published": "2026-12-01",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04225"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "子会社が地方事業者と共同でライブコマースを始める新事業の第1弾",
+      "company_code": "3674",
+      "entity": "株式会社SynaBiz",
+      "parent": "オークファン（3674）",
+      "entity_type": "子会社",
+      "business_name": "あきたマルシェ（TikTok Shop）／地方創生ライブコマース",
+      "category": "新規事業・新会社",
+      "stage": "提供中",
+      "launch_date": "2026-11-20",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "",
+      "hints": "自社のライブ配信・販売ノウハウを地域事業者の販路に転用＝B候補／収益配分は不明",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社SynaBiz（オークファン100％子会社）",
+        "url": "",
+        "location": "日本（秋田県産品を全国へ）",
+        "summary": "SynaBizが秋田のIT企業エスツーと、TikTok Shopとライブ配信アカウント「あきたマルシェ」を共同運営し、秋田県産品を全国に販売する地方創生ライブコマース",
+        "assets": "SynaBizのライブ配信・販売ノウハウ、エスツーの地域の生産者とのつながり",
+        "customer": "全国の消費者、県産品の販路を求める秋田の生産者・事業者",
+        "problem": "県外消費者に継続して届ける販路をつくることが生産者の課題",
+        "value": "地域の人の声で産品を紹介するライブ配信で販路をつくる",
+        "features": "<1.TikTokライブでの販売>\nお米や水産物などをTikTok Shopで順次販売する。\n\n<2.地域事業者との共同運営>\nエスツーと店舗・アカウントを共同運営する。\n\n<3.全国展開>\n第1弾の秋田から各地の事業者へ広げる。",
+        "uniqueness": "SynaBizが培ったライブ配信・販売ノウハウを、地域事業者の生産者ネットワークと組み合わせ、地域産品の全国向け販路にした。",
+        "trafic": "非公表（開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000546.000008833.html",
+          "title": "【オークファングループ×株式会社エスツー】秋田発のライブコマースを共同展開｜地方創生プロジェクト第1弾",
+          "published": "2026-11-20",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04227"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存の広告運用代行の入口となる無料診断。新しい仕組みとは言えない",
+      "company_code": "3674",
+      "entity": "株式会社オークファン",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "無料Amazon運用診断",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-11-27",
+      "paid": "無料",
+      "price": "無料（オンライン60分）",
+      "numbers": "",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社オークファン",
+        "url": "ec-support.aucfan.com",
+        "location": "日本",
+        "summary": "Amazon出品の法人向けに、広告・商品ページ・採算をオンライン60分で確認し改善の優先順位を提案する無料診断",
+        "assets": "2026年4月開始のAmazon広告運用代行サービスの知見",
+        "customer": "Amazonで販売する法人",
+        "problem": "広告以外にも課題があり、何から改善すべきか分からない",
+        "value": "",
+        "features": "<1.60分の診断>\nヒアリング20分、運用状況確認20分、改善提案20分。\n\n<2.チェックシート>\n6分野・30項目の課題分析シートを配布。",
+        "uniqueness": "",
+        "trafic": "非公表（提供開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000548.000008833.html",
+          "title": "オークファン、Amazon出品者向けに「無料Amazon運用診断」を開始。広告・商品ページ・採算を60分で確認し、改善の優先順位を提案",
+          "published": "2026-11-27",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04235"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "自社の動画制作ノウハウの新メニュー。仕組みの新しさは弱い",
+      "company_code": "3675",
+      "entity": "株式会社クロス・プロップワークス",
+      "parent": "クロス・マーケティンググループ（3675）",
+      "entity_type": "子会社",
+      "business_name": "資料動画化サービス",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-11",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "",
+      "hints": "自社で資料を動画化してきたノウハウを外販＝B弱／料金記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社クロス・プロップワークス",
+        "url": "",
+        "location": "日本",
+        "summary": "営業資料・導入事例などの既存資料を、撮影なしで解説動画にするサービス",
+        "assets": "マーケティング活動で資料を動画化してきたノウハウ",
+        "customer": "BtoBの営業・マーケティング担当企業",
+        "problem": "資料が読まれず、動画は制作工数が大きい",
+        "value": "手持ちの資料だけで解説動画を作れる",
+        "features": "<1.資料を渡すだけ>\n<2.シナリオ・絵コンテで合意してから制作>\n<3.生成AIで作業工程を高速化>",
+        "uniqueness": "",
+        "trafic": "非公表（提供開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000272.000071371.html",
+          "title": "【新サービス】手持ちの営業資料を、撮影なしで解説動画に。「資料動画化サービス」を提供開始",
+          "published": "2026-11-18",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04252"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "データ売買の新たな取引の仕組みを実証中。まだ実証段階",
+      "company_code": "3680",
+      "entity": "合同会社Nonagon Capital",
+      "parent": "ホットリンク（3680）",
+      "entity_type": "子会社",
+      "business_name": "NonagonLink データ流通基盤（AIエージェントのステーブルコイン決済実証）",
+      "category": "実証・PoC",
+      "stage": "実証中",
+      "launch_date": "2026年11月〜2027年2月（実証期間）",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "小口のデータ購入を可能にする取引の仕組み＝取引の仕組み変更候補／実証のみ・有料根拠なし",
+      "note": "Nonagon Capitalはホットリンクグループの会社と本文にある（持分比率は未確認）",
+      "final": {
+        "organization_name": "合同会社Nonagon Capital（ホットリンクグループ）",
+        "url": "https://nnglink.ai/",
+        "location": "日本・米国",
+        "summary": "ホットリンクとNonagon Capitalが共同開発したデータ流通基盤「NonagonLink」で、AIエージェントが円建てステーブルコインで対価を払ってデータを購入する取引を、大学・事業者4者と実証する",
+        "assets": "ホットリンクのデータ事業と、Nonagon Capitalのブロックチェーン・AIエージェント決済領域の知見",
+        "customer": "データを保有する研究機関・事業者、データを必要とする事業者",
+        "problem": "データ提供には長期契約や高額費用が必要で、小口販売ではコストを賄いにくい",
+        "value": "AIエージェントが必要な分だけ有償データを取得でき、提供側も小口で販売できる",
+        "features": "<1.AIエージェントによるデータ購入>\n検索から決済・取得・分析までを一連で検証する。\n\n<2.円建てステーブルコイン決済>\nx402規格との組み合わせで少額決済を行う。\n\n<3.コンソーシアム型の実証>\n大分大学・成城大学・琉球大学の研究者と国内大手事業者の計4者が参加。",
+        "uniqueness": "従来、価値あるデータは長期契約や一括販売が中心だった。本実証はAIエージェントが少額の対価でデータを必要な分だけ買う商流を検証する。",
+        "trafic": "非公表（2026年11月〜2027年2月に実証中、報告書は2027年春以降に公表予定）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000458.000002235.html",
+          "title": "ホットリンクグループのNonagon Capital、国立大学や国内大手事業者を含む4者とコンソーシアム型の実証実験を11月より開始",
+          "published": "2026-11-17",
+          "body_read": true
+        },
+        {
+          "id": 2,
+          "url": "https://nnglink.ai/",
+          "title": "NonagonLink 公式サイト",
+          "published": "",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04257"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "合弁会社の設立。サービスの課金や仕組みの具体性は本文で弱い",
+      "company_code": "3683",
+      "entity": "株式会社ラウムジャパン",
+      "parent": "サイバーリンクス（3683）",
+      "entity_type": "共同",
+      "business_name": "AI顔認証を活用した本人確認サービス",
+      "category": "新規事業・新会社",
+      "stage": "開発中",
+      "launch_date": "",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "自社のJPKI(公的個人認証)事業と韓国RAUMSOFTの顔認証を組み合わせる合弁＝B候補／サービス提供時期・料金は未記載",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社ラウムジャパン（サイバーリンクスと韓国RAUMSOFTの合弁）",
+        "url": "",
+        "location": "日本",
+        "summary": "サイバーリンクスと韓国RAUMSOFTの合弁会社が、AI顔認証「HancomAUTH」と公的個人認証サービス（JPKI）を連携し、金融・公共分野に本人確認サービスを提供する",
+        "assets": "サイバーリンクスのJPKIをはじめとするトラストサービス事業、RAUMSOFTのAI顔認証技術",
+        "customer": "金融機関・公共分野・民間企業",
+        "problem": "金融機関のデジタル化の進展に加え、公共分野や民間企業でも、安全性と利便性を両立した本人確認基盤へのニーズが高まっている",
+        "value": "マイナンバーカードを使うJPKIとAI顔認証を組み合わせ、日本の制度・運用要件に適合した本人確認サービスを金融機関や自治体などが利用できる",
+        "features": "<1.AI顔認証>\nライブネス検知やディープフェイク対策機能を備える。\n\n<2.JPKI連携>\nマイナンバーカードを使う公的個人認証と連携する。",
+        "uniqueness": "高精度な顔認証に加え、ライブネス検知・ディープフェイク対策機能を備えるHancomAUTHを、サイバーリンクスのJPKI関連サービスと技術連携させて提供する",
+        "trafic": "非公表（合弁会社設立の発表段階）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000081.000076099.html",
+          "title": "サイバーリンクスとRAUMSOFT、AI顔認証を活用した本人確認サービスの提供に向け合弁会社を設立",
+          "published": "2026-11-05",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04264"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "提携による国内GPU推論の提供。技術・サービス提供が中心で仕組みの新しさは弱い",
+      "company_code": "3687",
+      "entity": "株式会社フィックスターズ",
+      "parent": "",
+      "entity_type": "共同",
+      "business_name": "FastMetal 国内GPU高速推論AIサービス",
+      "category": "提携・共同開発",
+      "stage": "提供中",
+      "launch_date": "2026-11-05",
+      "paid": "有料（料金あり）",
+      "price": "トークン購入による従量課金（詳細は fastmetal.jp/pricing）",
+      "numbers": "",
+      "hints": "自社の推論最適化技術を外部AIゲートウェイ経由で提供＝B弱",
+      "note": "FastMetalは国際調達情報の運営",
+      "final": {
+        "organization_name": "株式会社フィックスターズ",
+        "url": "www.fixstars.com/ja/products-services/inference-cloud",
+        "location": "日本",
+        "summary": "フィックスターズが管理する国内GPUサーバー上のAIモデルを、国際調達情報のAIゲートウェイ「FastMetal」経由のAPIで高速に使えるサービス",
+        "assets": "フィックスターズの推論最適化技術と国内GPUサーバー",
+        "customer": "データを国内に置いたままAIを業務に組み込みたい企業",
+        "problem": "",
+        "value": "",
+        "features": "<1.国内処理>\n<2.推論最適化による高速化>\n<3.API・トークン購入で当日から利用>",
+        "uniqueness": "",
+        "trafic": "非公表（提供開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000094.000027784.html",
+          "title": "フィックスターズとファストメタル、国内GPUサーバーで高速推論AIサービスの提供を開始",
+          "published": "2026-11-05",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04271"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "啓発・セミナー事業の子会社設立のみ。事業の仕組みは弱い",
+      "company_code": "368A",
+      "entity": "株式会社FertiLink（仮称）",
+      "parent": "北里（368A）",
+      "entity_type": "子会社",
+      "business_name": "FertiLink（不妊治療の啓発・学会運営）",
+      "category": "新規事業・新会社",
+      "stage": "発表のみ",
+      "launch_date": "2026年12月設立予定",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "",
+      "note": "TDnetの子会社設立のお知らせ（本文はPDF）",
+      "final": {
+        "organization_name": "株式会社FertiLink（仮称）",
+        "url": "",
+        "location": "日本",
+        "summary": "北里が100％出資し、生殖医療・妊孕性の情報提供・普及啓発や学会・セミナーの企画運営を行う子会社",
+        "assets": "",
+        "customer": "不妊治療の患者、医療従事者",
+        "problem": "",
+        "value": "",
+        "features": "<1.啓発・教育事業>\n<2.学会・セミナーの企画運営>",
+        "uniqueness": "",
+        "trafic": "非公表（設立前）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.release.tdnet.info/inbs/140120261113578651.pdf",
+          "title": "子会社の設立に関するお知らせ",
+          "published": "2026-11-13",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04283"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "吸収合併した会社の知見とAI・データ基盤で内製化を支援する新サービス",
+      "company_code": "3690",
+      "entity": "株式会社イルグルム",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "インハウス支援",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-11-18",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "アタラは100社以上のインハウス化を支援（本文）",
+      "hints": "自社の広告計測データ基盤とアタラの知見を内製化支援に転用／料金記載なし",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社イルグルム",
+        "url": "yrglm.co.jp/lp/inhouse/",
+        "location": "日本",
+        "summary": "広告運用を代行するAIエージェントの構築、成果・判断理由を蓄積するデータ基盤の整備、運用人材の育成を一体で支援するサービス",
+        "assets": "2026年10月に吸収合併したアタラの広告運用・業務設計の知見（100社以上のインハウス化支援）と、広告効果測定「アドエビス」のデータ基盤",
+        "customer": "広告運用の自社運用化を進める企業",
+        "problem": "自社運用の担当者を育てる時間が足りず、施策の判断理由が個人にとどまる",
+        "value": "AIで運用業務を効率化し、手順書とともに引き渡して自社運用を定着させる",
+        "features": "<1.広告運用AIエージェントの構築>\n<2.データ基盤の整備>\n<3.人材育成と伴走>",
+        "uniqueness": "従来は広告運用を代行・外注する形が中心だった。本サービスはAIエージェントとデータ基盤を作って顧客に引き渡し、自社で運用できる体制を支援する。",
+        "trafic": "非公表（提供開始直後。対象業務の工数約60％削減は試算値）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000488.000009812.html",
+          "title": "イルグルム、広告運用業務をAIで自動化し、自社で運用・改善できる体制を構築する「インハウス支援」を開始～広告運用を構成する112のタスクを分析し、業務のAI化を推進。対象業務の工数約60％削減を試算～",
+          "published": "2026-11-18",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04292"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "既存の農薬散布代行サービスの続報（面積・契約実績の拡大）",
+      "company_code": "3694",
+      "entity": "株式会社オプティム",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "ピンポイントタイム散布サービス",
+      "category": "実績・続報",
+      "stage": "提供中",
+      "launch_date": "2027年度分の申込受付開始（2026-11-06発表）",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "2026年度の散布面積約45,000ha（前年度比約1.4倍）、26府県134市町村、136の防除組合・JA等、約20,000名の生産者、300ドローンパイロットチーム、約167,200圃場（見込み）",
+      "hints": "自社のAI・IoT技術と散布計画の特許技術をドローン散布の受託に転用／続報",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社オプティム",
+        "url": "www.optim.co.jp",
+        "location": "日本",
+        "summary": "AI・IoT技術を使い、ドローンによる農薬散布の計画・割り当てから実施までを請け負う、共同防除向けのAX（AI Transformation）サービス",
+        "assets": "オプティムのAI・IoT技術と、パイロット評価・圃場割り当てなど4つの散布受託向け特許技術",
+        "customer": "防除組合・JA・生産者、散布を担うドローンパイロット・販売パートナー",
+        "problem": "防除組合では申込書の集計や段取りなど事務作業が大きく、担い手の確保も難しくなっている",
+        "value": "申込から散布計画までシステムで一元化し、適期に多数の圃場を回れる",
+        "features": "<1.セルフサービス機能>\n圃場地図の修正や追加注文を顧客が行える。\n\n<2.散布計画のスマホ確認>\n<3.パイロット評価と圃場割り当て（特許技術）>\n実績データでパイロットの生産性を評価し、担当圃場と経路を決める。",
+        "uniqueness": "従来、共同防除の運営は事務作業が多く担い手の経験に頼っていた。本サービスは実績データによる割り当てなどを特許技術で自動化し、散布を請け負う形にした。",
+        "trafic": "2026年度散布面積約45,000ha、136の防除組合・JA等、生産者約20,000名（2026年度見込み）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000038.000133293.html",
+          "title": "国内シェアNo.1※1 ドローン農薬散布AXサービス「ピンポイントタイム散布サービス」、2026年度の散布面積は約45,000ha※2、前年度比約1.4倍に拡大",
+          "published": "2026-11-06",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04296"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "農作業発注PFをECに刷新。既存の新規事業の続報で仕組みの新しさは中程度",
+      "company_code": "3694",
+      "entity": "株式会社オプティム",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "Agri Buddy Store（旧アグリポン）",
+      "category": "機能追加・リニューアル",
+      "stage": "提供中",
+      "launch_date": "2026-11-17",
+      "paid": "有料（料金非公表）",
+      "price": "生産者が希望の単価で利用（金額の記載なし）",
+      "numbers": "ドローン農薬散布の2026年度延べ散布面積約45,000ha（見込み）",
+      "hints": "共同購入で農作業代行を発注する取引PF／名称変更と対象拡大",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社オプティム",
+        "url": "agri-buddy-store.optim.co.jp",
+        "location": "日本",
+        "summary": "生産者がスマートフォン・PCから農薬散布やトラクター作業などの農作業代行を申込め、周辺地域の申込をまとめる共同購入も使えるスマート農業サービスEC",
+        "assets": "約45,000haのドローン散布サービス基盤と、スマート農業プラットフォーム「Agri Buddy」",
+        "customer": "個人の生産者",
+        "problem": "労働力不足や高齢化で、個別の生産者がすべての設備やノウハウを持つ栽培が難しくなっている",
+        "value": "共通の操作で必要な農作業を選んで発注でき、生産者が経営に専念できる",
+        "features": "<1.農作業代行の発注>\n水稲・果樹・野菜の農薬・肥料散布、ドローンでの遮光剤散布、トラクター作業。\n\n<2.共同購入>\n周辺地域の申込をまとめて作業する。",
+        "uniqueness": "従来は組合・JA単位の発注が中心だった。個人がスマホで農作業を購入できるECに刷新し、地域の需要を集約する仕組みを維持した。",
+        "trafic": "非公表（アグリポン経由の申込数の記載なし。ドローン散布は2026年度約45,000ha見込み＝関連サービス全体）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000040.000133293.html",
+          "title": "農作業発注プラットフォーム「アグリポン」を、スマート農業サービスECサイト「Agri Buddy Store」へ刷新",
+          "published": "2026-11-17",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04300"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存AIポータルへの新プラン追加で機能追加の位置づけ",
+      "company_code": "3694",
+      "entity": "株式会社オプティム",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "OPTiM Support & Growth Portal ITSM・LCMプラン",
+      "category": "機能追加・リニューアル",
+      "stage": "提供開始予定",
+      "launch_date": "2026-12-01（相談・見積受付開始）",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "MDM市場16年連続シェアNo.1（本文の自社表記）",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社オプティム",
+        "url": "",
+        "location": "日本",
+        "summary": "AIポータルに情シス・ITサービス事業者向けの問い合わせ対応と端末の調達から廃棄までの管理（ITSM・LCM）を加えた新プラン",
+        "assets": "MDM「OPTiM Biz」と遠隔サポート機能",
+        "customer": "情シス部門、ITサービス事業者",
+        "problem": "",
+        "value": "",
+        "features": "<1.問い合わせ・申請ワークフロー>\n<2.資産管理台帳機能>\n<3.MDM・遠隔サポートとの連携>",
+        "uniqueness": "",
+        "trafic": "非公表（発表直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000042.000133293.html",
+          "title": "AIポータル「OPTiM Support & Growth Portal」、情シス・ITサービス事業者向けに「ITSM・LCMプラン」を発表",
+          "published": "2026-12-01",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04316"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "公共向けの診断サービス。自社技術の用途展開だが仕組みの新しさは弱い",
+      "company_code": "3697",
+      "entity": "株式会社SHIFT",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "公共向け第三者セキュリティ診断サービス",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-11-11",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "累計15,000件以上のセキュリティ支援実績（2025年12月時点・SHIFT全体）",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社SHIFT",
+        "url": "",
+        "location": "日本",
+        "summary": "AWS Security Agent等によるソースコードAI解析と自律型ペネトレーションテストを専門家の検証と組み合わせ、公共団体のシステム脆弱性診断から是正検収まで支援するサービス",
+        "assets": "セキュリティ支援の累計15,000件以上の実績と知見",
+        "customer": "中央省庁・地方公共団体",
+        "problem": "",
+        "value": "",
+        "features": "<1.AIによるコード解析・ペネトレーションテスト>\n<2.専門家による分析・検証>\n<3.是正検収・継続的な脆弱性管理>",
+        "uniqueness": "",
+        "trafic": "累計15,000件以上のセキュリティ支援実績（2025年12月時点・SHIFT全体で当サービス単体ではない）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000190.000018724.html",
+          "title": "政府統一基準群・DS-221に準拠し、AIによるソースコード診断と自律型ペネトレーションテストを実施する「公共向け第三者セキュリティ診断サービス」の提供を開始",
+          "published": "2026-11-11",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04323"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存SOCの高度化版の新サービス。仕組みの新しさは弱い",
+      "company_code": "3697",
+      "entity": "株式会社SHIFT",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "次世代SOCサービス「SOC-AQ」",
+      "category": "新サービス",
+      "stage": "提供中",
+      "launch_date": "2026-12-01",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社SHIFT",
+        "url": "",
+        "location": "日本",
+        "summary": "AIエージェントとセキュリティ専門家が連携し、監視・通知にとどまらず影響範囲の把握や対応支援まで行う次世代SOCサービス",
+        "assets": "",
+        "customer": "企業のセキュリティ担当部門",
+        "problem": "",
+        "value": "",
+        "features": "<1.AIと専門家の協働>\n<2.影響範囲把握・対応支援>",
+        "uniqueness": "",
+        "trafic": "非公表（提供開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000195.000018724.html",
+          "title": "AIとセキュリティ専門家の協働により、SOCの役割を運用支援まで拡張する次世代SOCサービス「SOC-AQ」の提供を開始",
+          "published": "2026-12-01",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04366"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "保有する低圧太陽光物件を蓄電所へ用途転換する新事業の契約",
+      "company_code": "3726",
+      "entity": "株式会社フォーシーズHD",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "低圧系統用蓄電所事業",
+      "category": "新規事業・新会社",
+      "stage": "開発中",
+      "launch_date": "",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "保有する低圧太陽光発電所物件を低圧蓄電所として活用＝A候補／契約金額・料金根拠は未確認",
+      "note": "TDnet本文（PDF）の冒頭は取得できず、事業の背景部分から整理",
+      "final": {
+        "organization_name": "株式会社フォーシーズHD",
+        "url": "",
+        "location": "日本",
+        "summary": "ネクスタとの包括売買契約により、保有する低圧太陽光発電所物件等を活用した低圧系統用蓄電所事業に参入する",
+        "assets": "保有している低圧太陽光発電所物件、用地取得・開発の取り組み",
+        "customer": "需給調整市場・容量市場に参加する電力関連の取引先",
+        "problem": "再生可能エネルギーの出力は天候や時間帯で変動し、電力の需給バランス維持のため蓄電池の活用が重要になっている。2026年度から低圧蓄電池も需給調整市場に参加できるようになった",
+        "value": "保有する低圧太陽光発電所物件を低圧蓄電所として活用できる状態に整備し、売電または販売で収益を得て、保有資産の価値向上につなげる（1物件あたり平均約1,000万円の利益を見込む）",
+        "features": "<1.蓄電池設備の調達から系統連系までの枠組み>\n<2.保有太陽光物件の蓄電所への転用>",
+        "uniqueness": "ネクスタとの包括契約で113物件分の設計・調達・設置・系統連系までを一括取得し、太陽光工事で支払済みの前渡金（1物件あたり約750万円）を蓄電所の建設費用に充当する",
+        "trafic": "非公表（事業参入の発表段階）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.release.tdnet.info/inbs/140120261113580245.pdf",
+          "title": "株式会社ネクスタとの系統用蓄電池設備における包括売買契約締結及び 低圧系統用蓄電所事業への取り組みについてのお知らせ",
+          "published": "2026-11-13",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04367"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存契約の合意書締結。新サービスではなく債権保全の話",
+      "company_code": "3726",
+      "entity": "株式会社フォーシーズHD",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "低圧太陽光発電事業（HINA社との合意書）",
+      "category": "その他",
+      "stage": "発表のみ",
+      "launch_date": "",
+      "paid": "不明",
+      "price": "",
+      "numbers": "対象119物件（前渡金約894百万円は評価損を特別損失計上）",
+      "hints": "",
+      "note": "既存契約の整理が主。新事業・サービスには当たらない可能性が高い",
+      "final": {
+        "organization_name": "株式会社フォーシーズHD",
+        "url": "",
+        "location": "日本",
+        "summary": "HINA社との既存の太陽光設備売買契約の合意内容を書面化し、完成・引渡しと販売による収益化を進める",
+        "assets": "",
+        "customer": "",
+        "problem": "",
+        "value": "",
+        "features": "",
+        "uniqueness": "",
+        "trafic": "非公表（既存契約の整理）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://www.release.tdnet.info/inbs/140120261113580247.pdf",
+          "title": "株式会社HINAとの既存契約に関する合意書締結及び 今後の低圧太陽光発電事業展開についてのお知らせ",
+          "published": "2026-11-13",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04375"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存製品DENBAの販売チャネル追加。新しい仕組みは弱い",
+      "company_code": "3726",
+      "entity": "株式会社フォーシーズHD",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "DENBA Health のサロン導入",
+      "category": "実績・続報",
+      "stage": "提供中",
+      "launch_date": "2026-11-17",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社フォーシーズHD",
+        "url": "",
+        "location": "日本",
+        "summary": "アセアンビューティとの業務提携に基づき、エステサロン「ベルルミエール」でDENBA製品の店頭販売とDENBA Healthの空間導入を始める",
+        "assets": "",
+        "customer": "エステサロン運営企業とその利用者",
+        "problem": "",
+        "value": "",
+        "features": "<1.店頭販売>\n<2.サロン空間への導入>",
+        "uniqueness": "",
+        "trafic": "非公表（開始直後）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000103.000172254.html",
+          "title": "アセアンビューティ社と新規事業を本格展開開始！エステサロン「ベルルミエール」に「DENBA Health」を導入",
+          "published": "2026-11-17",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04393"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存ツールの自治体向け提供。顧客拡大のみで新しい仕組みは弱い",
+      "company_code": "3744",
+      "entity": "サイオステクノロジー株式会社",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "グルージェントシリーズ（自治体向け）",
+      "category": "機能追加・リニューアル",
+      "stage": "提供中",
+      "launch_date": "2026-11-05",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "",
+      "hints": "",
+      "note": "",
+      "final": {
+        "organization_name": "サイオステクノロジー株式会社",
+        "url": "",
+        "location": "日本",
+        "summary": "Google Workspaceを日本の組織・業務慣行向けに拡張するアドオンツールを、地方自治体向けに本格提供",
+        "assets": "LGWAN対応など民間向けの実績",
+        "customer": "地方自治体",
+        "problem": "",
+        "value": "",
+        "features": "<1.共有アドレス帳>\n<2.グループスケジューラ>\n<3.ワークフロー>",
+        "uniqueness": "",
+        "trafic": "非公表（自治体向け提供開始時点）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000052.000063993.html",
+          "title": "サイオステクノロジー、Google Workspace(TM)拡張ツール「グルージェントシリーズ」を地方自治体向けに本格提供開始",
+          "published": "2026-11-05",
+          "body_read": true
+        }
+      ]
+    },
+    {
+      "release_ids": [
+        "R04405",
+        "R04406"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "既存の医療機関との取引網を使った医薬品販売の新事業開始（統合）",
+      "company_code": "3750",
+      "entity": "ADRバイオメディカルホールディングス株式会社",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "医薬品・医療用品の販売事業",
+      "category": "新規事業・新会社",
+      "stage": "提供開始予定",
+      "launch_date": "2026-12",
+      "paid": "有料（料金非公表）",
+      "price": "",
+      "numbers": "2027年3月期に中期計画の売上高を約350百万円上回る見込み（計画値）",
+      "hints": "細胞治療事業で築いた医療機関・クリニックとの取引関係を医薬品販売に転用＝A候補",
+      "note": "TDnet版（R04405）とPR TIMES版（R04406）を統合",
+      "final": {
+        "organization_name": "ADRバイオメディカルホールディングス株式会社",
+        "url": "",
+        "location": "日本",
+        "summary": "医療機関・クリニックのニーズに応じ、国内外のメーカーから医薬品・医療用品を調達して提供する販売事業",
+        "assets": "細胞治療・再生医療の事業活動で構築した医療機関・クリニック等との取引関係",
+        "customer": "医療機関、クリニック",
+        "problem": "",
+        "value": "医療機関・クリニックが必要とする医薬品・医療用品を、国内外のメーカーから調達して提供してもらえる",
+        "features": "<1.医薬品・医療用品の調達・販売>",
+        "uniqueness": "",
+        "trafic": "非公表（2026年12月開始予定）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000072610.html",
+          "title": "新たな事業の開始に関するお知らせ",
+          "published": "2026-11-18",
+          "body_read": true
+        },
+        {
+          "id": 2,
+          "url": "https://www.release.tdnet.info/inbs/140120261118582796.pdf",
+          "title": "新たな事業の開始に関するお知らせ",
+          "published": "2026-11-18",
+          "body_read": true
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
