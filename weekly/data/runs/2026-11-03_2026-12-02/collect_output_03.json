@@ -1,0 +1,975 @@
+{
+ "batch": "03",
+ "records": [
+  {
+   "release_ids": [
+    "R01233"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存ジムのスパ改装と限定50名の新会員プラン。転用や課金変更は弱い",
+   "company_code": "2378",
+   "entity": "株式会社ルネサンス（運営）／東急不動産（事業主）",
+   "parent": "ルネサンス（2378）",
+   "entity_type": "自社",
+   "business_name": "CARAPPO GYM & BATH HOUSE",
+   "category": "機能追加・リニューアル",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-14",
+   "paid": "有料（料金あり）",
+   "price": "BATH HOUSEメンバー（限定50名）入会金33,000円・月会費28,000円（税込）",
+   "numbers": "",
+   "hints": "既存施設の改装＋銭湯運営会社との協業。新プランは月額だが施設リニューアルが主＝低",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社ルネサンス",
+    "url": "carappo-official.com",
+    "location": "日本",
+    "summary": "総合ウェルビーイング施設「CARAPPO 虎ノ門ヒルズ」のSPAエリアを、銭湯「堀田湯」との協業で温浴・サウナを目的に通う「BATH HOUSE」へ刷新し、限定50名の月額メンバーを募集する",
+    "assets": "ルネサンスのフィットネス運営の知見と、東急不動産が事業主の虎ノ門ヒルズ内施設",
+    "customer": "サウナ・温浴ファン、既存会員",
+    "problem": "多くのジムのスパは運動後に汗を流すための付帯設備にとどまっている",
+    "value": "ジム・サウナ・セルフケアをつなぎ、温浴とサウナを目的に通える",
+    "features": "<1.BATH HOUSEメンバー（限定50名）>\n2026年12月14日から募集する月額会員プラン（入会金33,000円・月会費28,000円、税込）。\n\n<2.Farm to Spaのサウナ>\n薬草・ハーブを使った「KU:」「MU:」の2種のサウナを提供し、アウフグースやアイスバスを順次導入する。",
+    "uniqueness": "従来のジムのスパは運動後の付帯設備だった。温浴運営の堀田湯などと組み、温浴・サウナを目的に通う場所へ位置づけを変えた。",
+    "trafic": "非公表（2026年12月14日開始予定・会員数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000477.000027019.html",
+     "title": "CARAPPOが温浴を目的に通うウェルビーイング拠点へ進化",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01267"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "薬局承継の人材マッチングの新サービス。新しい仕組みだが資産転用は弱い",
+   "company_code": "2413",
+   "entity": "エムスリーキャリア株式会社",
+   "parent": "エムスリー（2413）",
+   "entity_type": "子会社",
+   "business_name": "おためし承継",
+   "category": "新サービス",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-01",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "1〜3年の協働期間を置く承継マッチング。取引の仕組みの変更。既存の薬剤師登録基盤の転用か本文では不明",
+   "note": "料金の記載なし",
+   "final": {
+    "organization_name": "エムスリーキャリア株式会社",
+    "url": "m3career.com",
+    "location": "日本",
+    "summary": "後継者不在の調剤薬局オーナーと独立希望の薬剤師をつなぎ、1〜3年の協働期間を経て相性を確認してから株式・事業譲渡を行う承継マッチングサービス",
+    "assets": "薬剤師の人材紹介・調剤薬局の事業承継マッチングの経験と専任チーム、独立希望の薬剤師の登録者（本文より）",
+    "customer": "後継者不在の調剤薬局オーナー、独立希望の若手・中堅薬剤師",
+    "problem": "面談や条件だけで事業を譲ると、譲渡後にスタッフ離職や処方元ドクター・患者との関係悪化が起きる不安がある",
+    "value": "現場で一緒に働いて人柄と相性を確かめてから譲渡でき、買い手の薬剤師も経営を学びながら独立準備ができる",
+    "features": "<1.協働期間（1〜3年）>\n独立希望の薬剤師が対象薬局で勤務し、双方が相性を確認する期間。\n\n<2.双方合意での承継実行>\n定期面談で合意した場合のみ株式譲渡・事業譲渡を実行し、合わなければ進めない選択もできる。\n\n<3.専任チームの伴走>\n相談から承継まで専任チームが一貫して支援する。",
+    "uniqueness": "一般的な事業譲渡は契約締結とほぼ同時に経営体制が切り替わる。おためし承継は、承継前に1〜3年の協働期間を設ける仕組みにし、ミスマッチを避ける。薬局経営者の46.0%が協働期間に前向きとの自社調査結果を示している。",
+    "trafic": "非公表（2026年12月1日提供開始・実績の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000035.000040067.html",
+     "title": "エムスリーキャリア、独立希望の薬剤師と働いて託す「おためし承継」を開始",
+     "published": "2026-11-17",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01307"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存の観光交通情報サイトへの冬季専用サイト追加。機能追加の範囲",
+   "company_code": "2428",
+   "entity": "ウェルネット株式会社",
+   "parent": "ウェルネット（2428）",
+   "entity_type": "自社",
+   "business_name": "ぐるっと北海道 冬季アクティビティ専用サイト",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2026-12-01",
+   "paid": "有料（料金非公表）",
+   "price": "リフト券等を販売（料金の記載なし）",
+   "numbers": "北海道内約50スキー場掲載、11スキー場でデジタルリフト券等を販売（2026年12月時点）",
+   "hints": "マイナンバーカード認証の道民割デジタルチケットは新しいが既存サイトの拡張",
+   "note": "",
+   "final": {
+    "organization_name": "ウェルネット株式会社",
+    "url": "gurutto.hokkaido-maas.jp",
+    "location": "日本（北海道）",
+    "summary": "北海道観光・交通情報サイト「ぐるっと北海道」に、スキー場を探す・行く・買うを一つにする冬季アクティビティ専用サイトを開設",
+    "assets": "MaaSサイト「ぐるっと北海道」と、チケット販売・決済・QR発行・清算を一体で担う「アルタイルトリプルスタークラウド」",
+    "customer": "北海道でスキー等をする旅行者・道民、スキー場・交通事業者",
+    "problem": "",
+    "value": "スキー場の検索、アクセス調査、チケット購入までを一連で行える",
+    "features": "<1.道民割デジタルチケット>\nマイナンバーカード認証で道民を確認し、札幌藻岩山スキー場のリフト券・レンタル券を割引販売。\n\n<2.約50スキー場の検索>\nエリア・最寄り空港・条件で探せる。",
+    "uniqueness": "",
+    "trafic": "掲載スキー場約50、チケット販売対象11スキー場（2026年12月時点。利用実績は非公表）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000018.000134921.html",
+     "title": "「ぐるっと北海道」に冬季アクティビティ専用サイトがオープン！北海道の冬を「探す・行く・買う」までひとつに",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01331"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "IP商品の企画からEC販売まで一括の新サービス。第1弾発売直後で仕組みは本文のみ",
+   "company_code": "2433",
+   "entity": "株式会社博報堂",
+   "parent": "博報堂DYホールディングス（2433）",
+   "entity_type": "自社",
+   "business_name": "別注商会",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-20",
+   "paid": "有料（料金あり）",
+   "price": "第1弾 天賞堂オリジナルクウォーツウォッチ 54,780円（税込）、各モデル300個限定・受注生産",
+   "numbers": "",
+   "hints": "広告会社のプロデュース力をIP商品の企画・EC直販に転用＝転用型候補",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社博報堂",
+    "url": "betchu.shop",
+    "location": "日本",
+    "summary": "さまざまなカルチャーやIPを題材にした商品を、パートナーシップ構築・企画・デザインから自社EC販売まで一気通貫でプロデュースする新サービス",
+    "assets": "博報堂のクリエイティビティとコンテンツビジネス領域のプロデュース力、自社ECプラットフォーム",
+    "customer": "自社IPや製品の別注化を望むIPホルダー・作り手、こだわりの一品を求めるファン",
+    "problem": "",
+    "value": "ファンや作り手の想いを商品づくりに活かした特別な一品を、企画から販売まで一括で届けられる",
+    "features": "<1.企画・デザインの一貫提供>\nIPの魅力を紐解き、協業先のこだわりと掛け合わせて商品を企画・デザインする。\n\n<2.自社ECでの直接販売>\n受注生産方式で生活者へ直接販売し、開発秘話などの発信も予定する。\n\n<3.第1弾の鉄道腕時計>\n天賞堂と協業した引退鉄道車両モチーフの腕時計5モデル。",
+    "uniqueness": "従来のIP商品はロゴやキャラクターを製品にあしらうものが中心だった。別注商会は、コンテンツの文脈を意匠に昇華させる企画・デザインから自社EC販売までを一貫して手がける。",
+    "trafic": "非公表（2026年11月20日に第1弾を発売した直後・販売数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001259.000008062.html",
+     "title": "博報堂、IP商品の企画・デザインからEC販売まで手掛ける新サービス「別注商会」を開始",
+     "published": "2026-11-20",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01339"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "新組織発足と調査結果の発表。事業の仕組みの説明が弱い",
+   "company_code": "2433",
+   "entity": "株式会社博報堂",
+   "parent": "博報堂DYホールディングス（2433）",
+   "entity_type": "自社",
+   "business_name": "博報堂B2Bソリューションズ",
+   "category": "新規事業・新会社",
+   "stage": "提供中",
+   "launch_date": "2026-12-02",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "調査対象2,582名（2026年9月調査）",
+   "hints": "グループ横断プロジェクト発足と調査発表が中心",
+   "note": "本文冒頭のみ確認",
+   "final": {
+    "organization_name": "株式会社博報堂",
+    "url": "",
+    "location": "日本",
+    "summary": "B2B企業の課題解決とビジネス成長を生活者発想とフルファネルで支援する博報堂グループ横断プロジェクトを発足",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（発足直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001269.000008062.html",
+     "title": "博報堂、B2B企業のビジネス成長をフルファネルで支援する「博報堂B2Bソリューションズ」を発足　「日本のB2B企業イメージ調査」第1弾-AI時代の企業選択編-を発表",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01346"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "PR会社とSNS会社の共同事業の新サービス。リリース素材の動画化は新しいが提供開始直後",
+   "company_code": "2436",
+   "entity": "共同ピーアール株式会社／株式会社サイバー・バズ（共同事業）",
+   "parent": "共同ピーアール（2436）",
+   "entity_type": "共同",
+   "business_name": "ショートプレス",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-16",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "自社のメディアリレーション力と他社の動画運用ノウハウの組み合わせ＝共同",
+   "note": "",
+   "final": {
+    "organization_name": "共同ピーアール株式会社",
+    "url": "shortpress.jp",
+    "location": "日本",
+    "summary": "企業のプレスリリースを起点に縦型ショート動画を制作・配信し、メディア露出とSNS拡散を同時に行う共同事業のPRサービス",
+    "assets": "共同ピーアールのメディアリレーションとPRストーリー設計力、サイバー・バズの縦型ショート動画制作・運用ノウハウ（累計10億再生超のアカウント運用実績）",
+    "customer": "広報・マーケティング担当者のいる企業",
+    "problem": "ショート動画の企画に時間や手間がかかり、何を投稿すればよいかわからない",
+    "value": "既存のプレスリリースを素材に、企画ゼロからの負担なく動画化してメディア露出とSNS拡散を同時に進められる",
+    "features": "<1.パブリシティとSNS拡散の同時展開>\n記者向けの発信と並行して公式SNSや専用サイトでショート動画を配信する。\n\n<2.リリースを企画の起点にした制作>\n新商品・調査・周年などの発表内容に合わせて動画を制作。\n\n<3.広告配信と二次利用>\nSNS広告での再生設計に対応し、動画は自社サイト等で二次利用できる。",
+    "uniqueness": "従来は動画の企画を一から立ち上げる必要があった。ショートプレスはプレスリリースそのものを企画の起点にして、広報とショート動画をつなぐ。",
+    "trafic": "非公表（サービスサイト公開直後・導入社数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000017.000023376.html",
+     "title": "共同ピーアール株式会社と株式会社サイバー・バズ、共同事業として“PR視点”のショート動画PRサービス「ショートプレス」のサービスサイトを公開",
+     "published": "2026-11-16",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01355"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "空中ディスプレイ技術の検証インタビュー。サービス化の話がない",
+   "company_code": "2438",
+   "entity": "株式会社アスカネット",
+   "parent": "アスカネット（2438）",
+   "entity_type": "自社",
+   "business_name": "ASKA3D 光学バー（料金所）",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "自社技術の別用途展開の検証段階（転用型候補）だが事業化の記載なし",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社アスカネット",
+    "url": "",
+    "location": "日本",
+    "summary": "空中ディスプレイ技術「ASKA3D」を高速道路料金所の物理バーに替える「光学バー」として、ネクスコ・トール北関東が検証した事例インタビュー",
+    "assets": "空中ディスプレイ技術「ASKA3D」",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（検証段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000200.000018498.html",
+     "title": "高速道路の料金所の物理バーを補う新たな可能性。アスカネットの空中ディスプレイ技術をNEXCO東日本グループが検証",
+     "published": "2026-11-17",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01375"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "国の基金事業の販売実証。サービスとして提供する話ではない",
+   "company_code": "2440",
+   "entity": "株式会社ぐるなび",
+   "parent": "ぐるなび（2440）",
+   "entity_type": "自社",
+   "business_name": "未来の土そだち（バイオ炭農産物）",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-11-01",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "食品スーパー3店舗で販売実証（2026年11月）",
+   "hints": "環境価値評価システムを農研機構と共同開発し、農産物にラベルを付ける。NEDO事業",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社ぐるなび",
+    "url": "",
+    "location": "日本",
+    "summary": "バイオ炭を施用した農産物に環境価値評価システムによる適合マーク「未来の土そだち」を付け、千葉・茨城の食品スーパー3店舗で販売実証",
+    "assets": "ぐるなびと農研機構が共同開発した環境価値評価システム",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001705.000001511.html",
+     "title": "バイオ炭を施用して生産した農産物「未来の土そだち(R)」千葉・茨城の食品スーパーで販売実証を実施中",
+     "published": "2026-11-24",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01401"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "既存の広告メニューをAI検索対策向けに再設計。売り方の変更だが既存媒体の延長",
+   "company_code": "2454",
+   "entity": "株式会社オールアバウト",
+   "parent": "オールアバウト（2454）",
+   "entity_type": "自社",
+   "business_name": "All About メディアパートナーサービス",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-09",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "約900名のガイド、約18万本の記事、月間約2,400万人が利用（本文時点）",
+   "hints": "自社媒体・専門家ネットワークをAIO/LLMO支援へ転用＝転用型候補",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社オールアバウト",
+    "url": "allabout.co.jp",
+    "location": "日本",
+    "summary": "総合情報サイト「All About」の専門家ガイドによる発信力を活かし、生成AIの回答で企業が言及・引用されるよう、記事の企画・制作から言及状況の計測までを支援するAIO/LLMO支援サービス",
+    "assets": "All About（2001年開設、約900名の専門家ガイド・約18万本の記事・月間約2,400万人）と、タイアップ広告で培った企業の情報発信支援のノウハウ",
+    "customer": "生成AI時代に自社・商品がAIに言及されることを求める企業のマーケティング担当",
+    "problem": "生成AIの回答の中で自社や商品がどう取り上げられるかが新たな関心事で、従来のSEOだけでは対応しにくい",
+    "value": "第三者の専門家メディアへの掲載でAIに引用されやすい情報を発信し、言及・引用状況を計測して効果を確認できる",
+    "features": "<1.専門家ガイドによる記事>\n実名の専門家が解説・体験コメントを執筆する。\n\n<2.AIへの問いから逆算した企画と記事構造>\nプロンプトから逆算してテーマを設計し、結論先出し・FAQ・構造化データなど引用されやすい形に整える。\n\n<3.生成AI上の言及・引用の計測>\n施策前後で企業名が挙がった割合などを計測しレポートする。",
+    "uniqueness": "従来はタイアップ広告として掲載し効果は流入などで測っていた。既存の広告メニューをAIO/LLMOの観点で再設計し、生成AI上での効果計測を加えた。",
+    "trafic": "非公表（提供開始直後・導入社数の記載なし）。媒体規模：月間約2,400万人（媒体全体）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000176.000001207.html",
+     "title": "総合情報サイト「All About」、企業のAIO/LLMO（生成AI検索対策）を支援する「All About メディアパートナーサービス」を提供開始",
+     "published": "2026-11-09",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01420",
+    "R01423"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "オンライン＋豪州の新しい学位モデル。大学の新プログラムで提携中心",
+   "company_code": "2464",
+   "entity": "株式会社Aoba-BBT（ビジネス・ブレークスルー大学）",
+   "parent": "Aoba-BBT（2464）",
+   "entity_type": "自社",
+   "business_name": "BBT大学×BOND大学 新しい大学モデル",
+   "category": "新サービス",
+   "stage": "提供開始予定",
+   "launch_date": "2027-04",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "定員15名前後（第1期）",
+   "hints": "既存のMBA共同運営の提携先と編入学協定を締結",
+   "note": "料金の記載は先頭部分に見当たらない",
+   "final": {
+    "organization_name": "株式会社Aoba-BBT（ビジネス・ブレークスルー大学）",
+    "url": "",
+    "location": "日本",
+    "summary": "1年次を日本でオンライン、続く1年4カ月を豪州BOND大学のキャンパスで学び、最短2年4カ月でBOND大学の経営学士号を取得できる大学モデル",
+    "assets": "BBT大学のオンライン教育と、BOND大学との25年にわたるMBA共同運営の関係",
+    "customer": "海外の学位取得を考える個人、高校の進路指導担当者、留学あっせん事業者",
+    "problem": "",
+    "value": "日本でのオンライン学習と豪州での学習を組み合わせ、短期間で海外の学士号を取得できる",
+    "features": "<1.編入学・単位移行協定>\nBBT大学の1年次単位を、BOND大学の卒業要件240CPのうち80CPに読み替えて認定。\n\n<2.2027年4月入学の第1期募集>\n定員15名前後。2026年11月27日・28日に説明会を実施。",
+    "uniqueness": "",
+    "trafic": "非公表（第1期は2027年4月入学予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000462.000059894.html",
+     "title": "AI時代の潮流を先取りした「新しい大学モデル」を開始！日本でオンライン1年＋豪州キャンパス1年4カ月、最短2年4カ月で海外経営学士号を取得",
+     "published": "2026-11-09",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000465.000059894.html",
+     "title": "【日本でオンライン1年＋豪州1年4カ月、最短2年4カ月で海外経営学士号へ】BBT大学×BOND大学「新しい大学モデル」",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01435",
+    "R01436"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "JCL子会社化と一体で外国人材紹介の新会社を設立。教育網を人材紹介に転用",
+   "company_code": "246A",
+   "entity": "株式会社GLOBAL PORTA（仮称）",
+   "parent": "アスア（246A）",
+   "entity_type": "子会社",
+   "business_name": "グローバルHR事業（GLOBAL PORTA）",
+   "category": "新規事業・新会社",
+   "stage": "開発中",
+   "launch_date": "",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "日本語教育機関の留学生接点を人材紹介に転用し紹介収益をグループ内に取り込む＝転用型候補。有料職業紹介は許可取得後",
+   "note": "JCL子会社化の補足資料はPDF冒頭のみ確認。入力のcode 246Aはアスア",
+   "final": {
+    "organization_name": "株式会社GLOBAL PORTA（仮称）",
+    "url": "",
+    "location": "日本（京都府京都市予定）",
+    "summary": "株式会社JCLの在籍留学生と教育機関ネットワークを活用し、外国人材の有料職業紹介・登録支援・教育支援を行う、アスア100%出資の新会社（2026年12月設立予定）",
+    "assets": "子会社化する株式会社JCLの日本語教育事業と在籍留学生との接点、教育機関ネットワーク",
+    "customer": "人手不足の企業（物流業界など）、留学生",
+    "problem": "企業は単発の人材紹介でなく必要な人材を継続的・安定的に確保できる仕組みを求めている",
+    "value": "留学生の日本語能力や適性を踏まえたマッチングで、人材紹介と定着支援を一体で提供する",
+    "features": "<1.留学生アルバイト紹介>\n最初に始める事業。有料職業紹介は厚生労働大臣の許可取得後に開始。\n\n<2.正社員・特定技能の紹介と定着支援>\n登録支援業務や定着支援へ段階的に拡大する。",
+    "uniqueness": "従来は外部事業者が獲得していた紹介収益を、教育機関の留学生との接点を持つグループ内に取り込む収益モデルにする。将来は他の日本語教育機関へ展開する。",
+    "trafic": "非公表（設立前・2026年12月設立予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261113578197.pdf",
+     "title": "新会社設立に関するお知らせ",
+     "published": "2026-11-13",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.release.tdnet.info/inbs/140120261113578499.pdf",
+     "title": "株式会社JCLの子会社化及び新会社設立に関する補足説明資料",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01481"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "広告データ活用の共同実証。サービスとして提供する話ではない",
+   "company_code": "2489",
+   "entity": "アドウェイズ／UNICORN株式会社（TimeTreeと共同）",
+   "parent": "アドウェイズ（2489）",
+   "entity_type": "共同",
+   "business_name": "TimeTree予定データの文脈情報広告実証",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-11-04",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "他社の1st Partyデータを広告配信へ活用する実証",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社アドウェイズ",
+    "url": "",
+    "location": "日本",
+    "summary": "カレンダーアプリ「TimeTree」の予定データを個人と結びつかない文脈情報に変換して広告配信に活用する共同実証",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000296.000033008.html",
+     "title": "アドウェイズグループとTimeTree、「文脈情報」を起点とした次世代広告取引の共同実証を開始 ～予定データを個人と結びつかない形で変換し、広告配信への活用を目指す～",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01485"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "海外ECの公式パートナー認定による出品・運営の代行。新規性は弱い",
+   "company_code": "2489",
+   "entity": "株式会社アドウェイズ",
+   "parent": "アドウェイズ（2489）",
+   "entity_type": "自社",
+   "business_name": "POIZON向け越境EC支援",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-13",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "代行型の支援サービス",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社アドウェイズ",
+    "url": "",
+    "location": "日本",
+    "summary": "中国発ファッションEC「POIZON」の公式パートナーとして、日本企業の出品・販売運営・SNS施策・データ分析を一気通貫で支援",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（認定直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000299.000033008.html",
+     "title": "アドウェイズ、中国発ファッションECプラットフォーム「POIZON」の公式パートナーに認定。日本企業の中国向け販売を、出品から運営、SNS施策まで一気通貫で支援",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01504",
+    "R01514"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "スーパーの移動販売車の新地域開業（フランチャイズ拠点拡大）",
+   "company_code": "2497",
+   "entity": "株式会社いなげや",
+   "parent": "ユナイテッド・スーパーマーケット・ホールディングス（2497）",
+   "entity_type": "子会社",
+   "business_name": "移動スーパーとくし丸 いなげや号",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-11-11",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "いなげやの稼働台数は計35台（東京16・神奈川12・埼玉7、2026年11月36号車開業前後）",
+   "hints": "とくし丸フランチャイズの拠点拡大。34号車（相模原市）と36号車（北本市）を統合",
+   "note": "34号車(R01514)の本文は詳細未確認",
+   "final": {
+    "organization_name": "株式会社いなげや",
+    "url": "",
+    "location": "日本",
+    "summary": "移動スーパー「とくし丸」のフランチャイズで、いなげやが店舗を拠点に買物弱者向けの移動販売車を運行する事業（36号車を北本市、34号車を相模原市で開業）",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "稼働台数35台（東京16台・神奈川12台・埼玉7台、2026年11月9日のリリース時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000178.000135992.html",
+     "title": "「移動スーパーとくし丸 いなげや36号車」北本市で開業のお知らせ",
+     "published": "2026-11-09",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000182.000135992.html",
+     "title": "「移動スーパーとくし丸 いなげや34号車」相模原市緑区・中央区で開業のお知らせ",
+     "published": "2026-11-25",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01508"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "スーパーのソーシャルギフト販売。通常の商品販売チャネルの追加",
+   "company_code": "2497",
+   "entity": "株式会社マルエツ",
+   "parent": "ユナイテッド・スーパーマーケット・ホールディングス（2497）",
+   "entity_type": "子会社",
+   "business_name": "OKUROKKA（マルエツ ソーシャルギフト）",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-16",
+   "paid": "有料（料金あり）",
+   "price": "2,500円以下のカジュアルギフトから年末ギフトまで1,000点以上",
+   "numbers": "取扱1,000点以上",
+   "hints": "住所を知らない相手へLINE等で贈れる仕組み",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社マルエツ",
+    "url": "",
+    "location": "日本",
+    "summary": "贈る相手の住所を知らなくてもLINEやメールで受取用URLを送ってギフトを贈れるソーシャルギフト「OKUROKKA」を開始",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（取扱1,000点以上・受付は2026年12月13日まで）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000183.000135992.html",
+     "title": "マルエツ初！ LINEやメールで手軽に贈れる「ソーシャルギフト」12月13日まで好評受付中",
+     "published": "2026-11-16",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01560"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "地域・大学とのノンアルカクテル共同開発。既存プロジェクトの続報",
+   "company_code": "2502",
+   "entity": "スマドリ株式会社",
+   "parent": "アサヒグループホールディングス（2502）",
+   "entity_type": "子会社",
+   "business_name": "松本スマートドリンキングプロジェクト オリジナルモクテル",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-11",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "モクテル4種類",
+   "hints": "",
+   "note": "",
+   "final": {
+    "organization_name": "スマドリ株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "松本大学の学生や地元事業者と、地元素材を使ったオリジナルモクテル4種類を共同開発し、松本市内の飲食店で順次提供",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001596.000016166.html",
+     "title": "松本大学や地域事業者とオリジナルモクテル4種類を共同開発　11月から松本市内の飲食店で順次提供開始",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01581"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "グループ内の事業系ペットボトル回収・再資源化の取り組み。サービス提供ではない",
+   "company_code": "2503",
+   "entity": "キリンビバレッジ株式会社",
+   "parent": "キリンホールディングス（2503）",
+   "entity_type": "子会社",
+   "business_name": "事業系ペットボトルの国内循環モデル（ボトルtoボトル）",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-10",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "中国・四国・九州の8県21拠点、協力回収事業者13社",
+   "hints": "",
+   "note": "",
+   "final": {
+    "organization_name": "キリンビバレッジ株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "キリンビバックスから出る事業系ペットボトルを、回収事業者・再資源化事業者と連携して回収から再資源化まで一元管理し、ボトルtoボトルで国内循環させる",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "8県21拠点・協力回収事業者13社（2026年10月開始）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001664.000073077.html",
+     "title": "事業系ペットボトルの国内循環モデルを構築　動静脈連携により、中国・四国・九州8県21拠点で「ボトルtoボトル」の取り組みを開始",
+     "published": "2026-11-11",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01597"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "健康啓発の取り組み拡大と認定制度。事業としての仕組みの記載が弱い",
+   "company_code": "2503",
+   "entity": "キリンホールディングス株式会社",
+   "parent": "キリンホールディングス（2503）",
+   "entity_type": "自社",
+   "business_name": "免疫ケア推進園",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2025-06",
+   "paid": "無料",
+   "price": "記載なし",
+   "numbers": "累計10,169園（2026年11月時点）",
+   "hints": "累計園数の拡大と認定モデル園制度の開始",
+   "note": "",
+   "final": {
+    "organization_name": "キリンホールディングス株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "免疫ケアに取り組む幼稚園・保育園を対象とした「免疫ケア推進園」が累計1万園を超え、2026年11月に「認定モデル園」制度を開始",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "累計10,169園（2026年11月時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001679.000073077.html",
+     "title": "「免疫ケア推進園」全国累計1万園突破！「認定モデル園」制度を開始し、園と家庭で子どもの健康習慣を支える環境づくりを強化",
+     "published": "2026-11-27",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01641"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存商品の冷凍自販機の設置先拡大。商品販路の拡大にとどまる",
+   "company_code": "2586",
+   "entity": "株式会社フルッタフルッタ",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "アサイー冷凍自動販売機（三井のリパーク設置）",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-11-27",
+   "paid": "有料（料金非公表）",
+   "price": "記載なし",
+   "numbers": "首都圏の三井のリパークに順次設置",
+   "hints": "無人店舗パッケージとしてフランチャイズ展開も視野",
+   "note": "フルッタフルッタ自体が入力の上場企業",
+   "final": {
+    "organization_name": "株式会社フルッタフルッタ",
+    "url": "",
+    "location": "日本",
+    "summary": "冷凍アサイー商品の冷凍自動販売機を首都圏の「三井のリパーク」に設置",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（設置台数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000278.000024416.html",
+     "title": "コインパーキング初！首都圏の「三井のリパーク」にフルッタフルッタのアサイー冷凍自動販売機が続々登場～いつでもどこでも手軽に本格アサイーを～",
+     "published": "2026-11-27",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01662"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "共同のトラックラウンド輸送の稼働発表。物流効率化の取り組み",
+   "company_code": "2587",
+   "entity": "サントリーグループ（ダイキン工業・ユニ・チャームグループと共同）",
+   "parent": "サントリーホールディングス（親会社。入力のcode 2587はサントリーBF）",
+   "entity_type": "共同",
+   "business_name": "トラックのラウンド輸送",
+   "category": "提携・共同開発",
+   "stage": "提供中",
+   "launch_date": "2026-11",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "年間トラック運行台数約360台削減、CO2約260トン削減の見込み",
+   "hints": "共同物流。提供サービスではない",
+   "note": "PR TIMES掲載元はサントリーHD。親会社の上場コードは入力と異なる",
+   "final": {
+    "organization_name": "サントリーホールディングス株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "サントリーグループ・ダイキン工業・ユニ・チャームグループが関東・東北・関西を結ぶトラックのラウンド輸送を共同で本格稼働",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "削減見込み：年間トラック約360台・CO2約260トン（目標値）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001659.000042435.html",
+     "title": "ダイキン工業、ユニ・チャームグループとのトラックのラウンド輸送を開始",
+     "published": "2026-11-26",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01677"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "自動販売機の実証実験。サービス提供の話ではない",
+   "company_code": "2590",
+   "entity": "ダイドードリンコ株式会社",
+   "parent": "ダイドーグループホールディングス（2590）",
+   "entity_type": "子会社",
+   "business_name": "次世代自動販売機「HAKU」",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-11-02",
+   "paid": "不明",
+   "price": "記載なし",
+   "numbers": "",
+   "hints": "",
+   "note": "",
+   "final": {
+    "organization_name": "ダイドードリンコ株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "商品サンプルやボタンのない次世代自動販売機「HAKU」を、トヨタ・ウーブン・シティ区域外の静岡県2か所で2027年3月末まで実証",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000401.000021555.html",
+     "title": "Toyota Woven Cityの区域外で次世代自動販売機「HAKU」の実証実験を開始　ダイドードリンコが「広域三島圏つながる移動プロジェクト」に参画",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R01684"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "新食品ブランドの新商品。応援購入での発売で仕組みの新しさは弱い",
+   "company_code": "2593",
+   "entity": "株式会社伊藤園",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "MUFFIN STOCK（BLOOM Deli 第二弾）",
+   "category": "新商品",
+   "stage": "提供開始予定",
+   "launch_date": "2026-11-12",
+   "paid": "有料（料金非公表）",
+   "price": "応援購入の価格は本文で確認できず",
+   "numbers": "",
+   "hints": "飲料会社の食品ブランド参入。Makuakeで先行販売",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社伊藤園",
+    "url": "",
+    "location": "日本",
+    "summary": "水と混ぜて電子レンジで加熱するだけでできたてマフィンが食べられる菌活ブランド商品を、Makuakeの応援購入で2026年11月12日から販売",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（応援購入開始前）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000181.000046014.html",
+     "title": "飲料の枠を超えた新たな挑戦。「MUFFIN STOCK」が新登場！応援購入サービス「Makuake」にて11月12日（木）よりプロジェクトスタート",
+     "published": "2026-11-05",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}
