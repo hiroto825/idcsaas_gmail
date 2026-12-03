@@ -1,0 +1,681 @@
+{
+ "batch": "14",
+ "records": [
+  {
+   "collect": true,
+   "note": "",
+   "price": "契約会社単位の年間契約。AIチャットへの問合せ件数・ユーザー数でプランを選ぶ。料金はトライアル申込後に個別案内（公式LP）",
+   "numbers": "",
+   "launch_date": "2026-11-05",
+   "hints": "Salesforce導入支援で得た運用負荷の知見を自社AI製品に転用／SI受託から製品（年間契約）へ。仕組みの新しさは本文上は限定的",
+   "final": {
+    "organization_name": "株式会社TIERO",
+    "url": "rheo-aio.com",
+    "location": "日本",
+    "summary": "既存のCRMや業務システムを置き換えず、AIがシステム間のデータと業務をつなぎ、運用・保守・改善の工数を減らすAIオーケストレーションシステム「rheo」を販売するミガロHD子会社の事業",
+    "assets": "Salesforce等のCRM/SFA導入・運用支援で得たシステム導入後の運用・保守・改善の知見。ミガロホールディングス（5535）の子会社（2025年10月設立）",
+    "customer": "CRM/SFAや基幹システムなど複数の業務システムを使い、システム間の転記・突合や導入後の運用・保守に手間がかかっている企業",
+    "problem": "システムごとにデータと業務が分断され、つなぎ目の転記・突合・例外対応を人が担っている。導入後の運用・保守・改善に工数と専門人材が必要",
+    "value": "既存システムを改修・リプレイスせずにAIが業務全体をつなぎ、運用・保守・改善の作業工数を削減できる。正確性が必要な処理はシステム側で制御する",
+    "features": "<1.既存システムをつなぐ連携機能>\nCRM/SFA・業務システム・基幹システムに点在するデータと業務プロセスを接続する。公式LPによればSalesforce、Slack、Box、Google Workspace、スマレジ、JUST.DBと接続済み。\n\n<2.システム側での正確性担保>\nデータ取得・計算・権限・承認などの処理は生成AIに任せずシステム側で制御し、書き込みを伴う操作は承認を経たときだけ実行する。\n\n<3.運用・保守・改善の支援>\n導入後の運用・保守・改善の定型作業をAIで支援・自動化し、効果画面で削減時間などを確認できる。",
+    "uniqueness": "従来、TIEROはCRM/SFAの導入支援などを請け負うSI会社で、導入後の運用・保守・改善は顧客の工数と専門人材に依存していた。rheoはその運用負荷の知見をもとに、契約会社単位の年間契約のAIプラットフォームとして提供する形にした。ただし本文からは従来のSI収益との違いや導入効果の実績は確認できない。",
+    "trafic": "非公表（提供開始直後。導入社数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000416.000130175.html",
+     "title": "TIERO、AIオーケストレーションシステム「rheo（レオ）」を提供開始",
+     "published": "2026-11-05",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://rheo-aio.com/lp/index.html",
+     "title": "rheo | 静的なシステムに、流れを。",
+     "published": "",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08253"
+   ],
+   "fit": "中",
+   "fit_reason": "新サービス開始だが、AI SI会社の自社製品化で転用・課金の新しさは弱い",
+   "company_code": "5535",
+   "entity": "株式会社TIERO",
+   "parent": "ミガロホールディングス（5535）",
+   "entity_type": "子会社",
+   "business_name": "AIオーケストレーションシステム「rheo（レオ）」",
+   "category": "新サービス",
+   "stage": "提供中",
+   "paid": "有料（料金非公表）"
+  },
+  {
+   "collect": true,
+   "note": "",
+   "price": "実証への参加費は無料。顔認証決済は決済額5%オフ、先着1,000名に500円分クーポン。実証期間中の店舗決済手数料はDXYZが負担",
+   "numbers": "FreeiD導入503棟（2026年11月末時点、DXYZ公式サイト）。協力店約40店、うち顔認証決済12店",
+   "launch_date": "2026-11-21（実証3日間。事業化は2027年夏を目指す）",
+   "hints": "マンション向け顔認証ID（FreeiD）を商店街の決済へ別用途展開＝B候補／実証のため有料根拠なし",
+   "final": {
+    "organization_name": "DXYZ株式会社",
+    "url": "dxyz.co.jp",
+    "location": "日本（東京都品川区 戸越銀座商店街）",
+    "summary": "マンションのエントランス等で使われてきた顔認証IDプラットフォーム「FreeiD」を商店街の決済に広げ、顔だけで会計できる「FreeiD Pay」を戸越銀座商店街で実証し、2027年夏の事業化を目指すミガロHDグループの取り組み",
+    "assets": "マンション等の住まいを中心に展開してきた顔認証IDプラットフォーム「FreeiD」（導入503棟、2026年11月末時点）。ミガロホールディングス（5535）のグループ会社DXYZ",
+    "customer": "商店街・商業施設の来街者と加盟店。住まいで顔認証を使う居住者",
+    "problem": "住まいで使われてきた顔認証が、商店街や商業施設など街の中では使えない。商店街では来街者の回遊と店舗での決済の使い勝手を高めたい",
+    "value": "FreeiDに顔を登録した来街者は、協力店で顔だけで支払いができ、AIによるまち歩きルート提案も受けられる",
+    "features": "<1.顔認証決済「FreeiD Pay」>\n協力店の決済端末（三井住友カードのstera terminal standard向けアプリ、顔認証決済端末PayPad Plus）で顔だけで会計する機能。1回の決済上限は1万円、5,000円以上はPINコード入力。\n\n<2.AIによるまち歩き提案>\n顔撮影とアンケート回答から、TIEROのAIが商店街のおすすめルートを提案する機能。\n\n<3.実証特典>\n実証期間中は決済額5%オフと、先着1,000名への500円分クーポン配布を行う。",
+    "uniqueness": "FreeiDの顔認証はこれまで住まい（マンションのエントランスや共用施設）が中心だった。DXYZはこれを商店街の店舗決済に展開し、住まいからまちへ顔認証の利用場面を広げる。実証の結果を踏まえ2027年夏の事業化を目指すとしており、現時点では3日間の実証で、料金体系や有料利用の実績は未公表。",
+    "trafic": "FreeiD導入503棟、導入企業・取引先100社以上（DXYZ公式サイト、2026年11月末／10月末時点。FreeiD Pay単体の実績は非公表）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000419.000130175.html",
+     "title": "ミガログループのDXYZとTIEROが戸越銀座商店街で顔認証決済「FreeiD Pay」…実証事業",
+     "published": "2026-11-06",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.dxyz.co.jp/",
+     "title": "DXYZ株式会社",
+     "published": "",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08256"
+   ],
+   "fit": "中",
+   "fit_reason": "自社顔認証IDを住まいから商店街決済へ展開。実証段階で事業化は2027年夏予定",
+   "company_code": "5535",
+   "entity": "DXYZ株式会社（TIEROと共同実証）",
+   "parent": "ミガロホールディングス（5535）",
+   "entity_type": "子会社",
+   "business_name": "顔認証決済「FreeiD Pay」（戸越銀座商店街での実証事業「顔ダケで、買い物。」）",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "paid": "無料"
+  },
+  {
+   "collect": true,
+   "note": "",
+   "price": "宿 鹿の角は一泊3万円～（本文）。予約はAirbnb経由および自社サイトAlbaBase",
+   "numbers": "空き家・訳あり物件の相談が全国で年間26,000件超（本文）。民泊の運営棟数・予約数は記載なし",
+   "launch_date": "2026-11-04（宿 鹿の角開業）／2026-11-11（AlbaBase開設）",
+   "hints": "買取再販事業で取得した空き家をリノベして民泊運営へ転用＝B候補／OTA依存から自社直販チャネルへ",
+   "final": {
+    "organization_name": "株式会社AlbaLink",
+    "url": "albabase.airhost.co/ja",
+    "location": "日本（関東エリア中心。茨城県鹿嶋市ほか）",
+    "summary": "買い取った空き家を一棟貸し民泊に再生して運営し、自社公式予約サイト「AlbaBase」で直接集客するAlbaLinkの民泊事業",
+    "assets": "空き家・訳あり物件の買取再販事業で取得した不動産と再生ノウハウ（年間26,000件超の相談実績）。鹿島アントラーズ（クラブパートナー）や鹿行5市との連携協定",
+    "customer": "家族・友人グループで貸切の宿を求める旅行者、サッカーファン・サポーター",
+    "problem": "住宅として流通しにくい地方・郊外の空き家が残る。民泊の集客は大手OTA中心で、運営ブランド単位での宿探しやリピーターの回遊が難しかった",
+    "value": "利用者は複数の一棟貸し物件をエリアや利用シーンで比較・予約でき、リピーターは別の施設へも横断的に泊まれる。運営側は自社集客で収益基盤を強化できる",
+    "features": "<1.空き家を再生した一棟貸し民泊>\n買取した空き家をリノベーションして運営する。「宿 鹿の角」は鹿島アントラーズ公式グッズで装飾したルームを備え、最大9名が宿泊できる。\n\n<2.自社予約サイトAlbaBase>\n関東中心の一棟貸し物件を一覧化し、エリアや利用シーン（ファミリー、合宿、ワーケーション、ペット同伴など）で選べる公式予約サイト。\n\n<3.リピーター回遊の促進>\n運営ブランド単位の宿探しにより、気に入った利用者が別エリア・別タイプの施設も比較・予約できる。",
+    "uniqueness": "従来は買い取った空き家を再販することが主力で、民泊の集客もAirbnbやBooking.comなど大手OTAが中心だった。AlbaLinkは再生した物件を自社で民泊として運営し、自社公式予約サイトを開設して直接集客と施設間の回遊を促す形に広げ、得た収益を次の空き家の買取・再生につなげる循環を狙う。運営棟数や予約実績は本文からは確認できない。",
+    "trafic": "非公表（運営棟数・予約数の記載なし。空き家の相談は全国で年間26,000件超（民泊事業単体ではない））"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000509.000055654.html",
+     "title": "AlbaLink、鹿嶋市の買取空き家を民泊へ再生…「宿 鹿の角」オープン",
+     "published": "2026-11-09",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000518.000055654.html",
+     "title": "AlbaLink、貸切一軒家に特化した民泊予約サイト「AlbaBase」を開設",
+     "published": "2026-11-16",
+     "body_read": true
+    },
+    {
+     "id": 3,
+     "url": "https://albabase.airhost.co/ja",
+     "title": "AlbaBase",
+     "published": "",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08273",
+    "R08282"
+   ],
+   "fit": "中",
+   "fit_reason": "買取空き家を民泊に再生し、自社予約サイトで直販。再販事業の用途転用",
+   "company_code": "5537",
+   "entity": "株式会社AlbaLink",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "一棟貸し民泊「宿 鹿の角」・自社予約サイト「AlbaBase」",
+   "category": "新サービス",
+   "stage": "提供中",
+   "paid": "有料（料金あり）"
+  },
+  {
+   "collect": true,
+   "note": "",
+   "price": "加盟希望者の資料請求などの確定リードが発生した場合のみFC本部に費用が発生（初期費用・月額費用なし）。単価は非公表",
+   "numbers": "",
+   "launch_date": "2026-11-25",
+   "hints": "M&A・事業承継プラットフォームの顧客網を別用途（FC独立開業・店舗承継）に展開／本部は成果報酬課金",
+   "final": {
+    "organization_name": "株式会社バトンズ",
+    "url": "batonz.jp/franchises",
+    "location": "日本",
+    "summary": "M&A・事業承継支援プラットフォーム「BATONZ」を運営するバトンズが、FC本部と連携し、フランチャイズ加盟による独立開業と加盟店の事業承継を支援する新サービス",
+    "assets": "M&A・事業承継プラットフォーム「BATONZ」の運営基盤とユーザー・案件ネットワーク（本文で、ユーザー数・案件数・成約件数で国内プラットフォーム市場No.1と記載）",
+    "customer": "フランチャイズ加盟で独立・開業したい個人・法人、後継者不在のFC加盟店オーナー、加盟者を集めたいFC本部",
+    "problem": "ゼロからの起業はリスクが高く業種選びも難しい。FC加盟店も後継者不在で黒字でも継続が難しくなることがある",
+    "value": "加盟希望者は本部の実績やサポート体制を比べて加盟を検討でき、既存店のオーナーは本部と連携して新しいオーナーを探せる。本部は掲載費用なしで加盟希望者と出会える",
+    "features": "<1.FC案件の掲載・検索>\n様々な業種のFC案件を、エリア・開業資金・業種から探せるポータル。新規加盟と既存店の引き継ぎの両方を比較できる。\n\n<2.既存店舗の承継>\n後継者を探す加盟店オーナーが本部と連携して新オーナーを探し、店舗数・ブランドを維持したまま承継できる。\n\n<3.成果報酬型の掲載>\n本部は初期費用・月額費用なしで掲載でき、資料請求などの確定リードが発生した場合のみ費用が発生する。",
+    "uniqueness": "従来のバトンズは主にM&Aによる事業承継のマッチングを提供していた。FC本部と直接連携して、新規加盟による独立開業と加盟店の承継を同じ場で扱い、本部側は確定リード発生時のみ課金する成果報酬型の掲載にした。提供開始日の発表で、導入本部数や成約実績は本文にない。",
+    "trafic": "非公表（提供開始直後。掲載本部数・成約数の記載なし。公式ページ掲載の注目FCは3件）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000461.000034376.html",
+     "title": "バトンズ、…新サービス「BATONZフランチャイズ」の提供開始",
+     "published": "2026-11-25",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://batonz.jp/franchises",
+     "title": "BATONZフランチャイズ",
+     "published": "",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08303"
+   ],
+   "fit": "中",
+   "fit_reason": "M&Aプラットフォームの顧客網をFC開業支援に拡張。成果報酬課金だが追加機能寄り",
+   "company_code": "554A",
+   "entity": "株式会社バトンズ",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "BATONZフランチャイズ",
+   "category": "新サービス",
+   "stage": "提供中",
+   "paid": "有料（料金非公表）"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "自治体連携の実績が100自治体（2026年12月1日時点、本文）",
+   "launch_date": "",
+   "hints": "既存の空き家買取事業の自治体連携拡大。IDC基準の根拠は弱い",
+   "final": {
+    "organization_name": "株式会社AlbaLink",
+    "url": "",
+    "location": "日本",
+    "summary": "空き家の流通促進に関する包括連携協定を自治体と締結し、熊本市・青森市・飛騨市から空家等管理活用支援法人に指定された",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "連携協定実績100自治体（2026年12月1日時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000521.000055654.html",
+     "title": "連携協定実績が100自治体に！ 肝付町と包括連携協定を締結",
+     "published": "2026-12-01",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000513.000055654.html",
+     "title": "熊本市より「空家等管理活用支援法人」に指定",
+     "published": "2026-11-16",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08283",
+    "R08284",
+    "R08288",
+    "R08289",
+    "R08292",
+    "R08293",
+    "R08295",
+    "R08296"
+   ],
+   "fit": "低",
+   "fit_reason": "自治体との連携協定・指定法人の続報のみ。新規の仕組みはない",
+   "company_code": "5537",
+   "entity": "株式会社AlbaLink",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "空き家の流通促進に関する自治体連携・空家等管理活用支援法人",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "#131 応募6,019万円（募集総額の226.9%、2026-11-18）、#132 応募6,156万円（172.1%、2026-12-02）",
+   "launch_date": "",
+   "hints": "既存サービスの個別案件の募集結果。1口1万円から",
+   "final": {
+    "organization_name": "プロパティエージェント株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "1口1万円からスマホで投資できる不動産クラウドファンディング「Rimple」の案件募集結果",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "Rimple's Selection #131 応募6,019万円、#132 応募6,156万円（案件単位。2026年11〜12月）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000423.000130175.html",
+     "title": "Rimple's Selection#131 募集総額226.9％の6,019万円の応募",
+     "published": "2026-11-18",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000430.000130175.html",
+     "title": "Rimple's Selection#132 募集総額172.1％の6,156万円の応募",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08264",
+    "R08272"
+   ],
+   "fit": "低",
+   "fit_reason": "既存の不動産クラファン案件の募集結果のみ",
+   "company_code": "5535",
+   "entity": "プロパティエージェント株式会社",
+   "parent": "ミガロホールディングス（5535）",
+   "entity_type": "子会社",
+   "business_name": "不動産クラウドファンディング「Rimple」（Rimple's Selection #131・#132）",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "動物病院事業は3拠点目、中部エリア初進出",
+   "launch_date": "2026-12",
+   "hints": "動物病院事業の拠点拡大。バックオフィス集約・経営と診療の分離",
+   "final": {
+    "organization_name": "犬猫生活株式会社",
+    "url": "",
+    "location": "日本（岐阜県高山市）",
+    "summary": "岐阜県高山市の山王動物病院を事業承継し、グループの動物病院事業3拠点目・中部初進出とする",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "動物病院事業3拠点（2026年12月時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000066.000041812.html",
+     "title": "犬猫生活、山王動物病院を事業承継",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08309"
+   ],
+   "fit": "低",
+   "fit_reason": "動物病院の事業承継による拠点追加。既存事業の拡大",
+   "company_code": "556A",
+   "entity": "犬猫生活株式会社",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "山王動物病院の事業承継（動物病院事業3拠点目）",
+   "category": "実績・続報",
+   "stage": "提供開始予定",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "月額390円（税込）",
+   "numbers": "",
+   "launch_date": "2026-11-11",
+   "hints": "無料広告モデルの漫画アプリに任意の広告非表示サブスクを追加",
+   "final": {
+    "organization_name": "エキサイト株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "漫画アプリ「コミルプ」で動画広告をスキップできる月額390円のプレミアムプランを提供開始",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（提供開始直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001194.000001346.html",
+     "title": "漫画アプリ「コミルプ」、月額390円の「コミルププレミアム」を提供開始",
+     "published": "2026-11-11",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08319"
+   ],
+   "fit": "低",
+   "fit_reason": "既存漫画アプリへの広告スキップ月額プラン追加",
+   "company_code": "5571",
+   "entity": "エキサイト株式会社",
+   "parent": "エキサイトホールディングス（5571）",
+   "entity_type": "子会社",
+   "business_name": "コミルププレミアム",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "paid": "有料（料金あり）"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "",
+   "launch_date": "",
+   "hints": "AI与信技術を不動産金融に展開する検討。2027年3月末を目安に具体化（MoUで実施は未確定）",
+   "final": {
+    "organization_name": "株式会社ABEJA",
+    "url": "",
+    "location": "日本",
+    "summary": "シンガポールのLyte Venturesと、日本の不動産分野での合弁会社設立とAI与信審査システム共同開発の検討に関するMoUを締結",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（検討段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000242.000010628.html",
+     "title": "ABEJA、Lyte VenturesとMoUを締結",
+     "published": "2026-11-09",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08329"
+   ],
+   "fit": "低",
+   "fit_reason": "海外企業とのMoU。合弁設立・共同開発の検討段階",
+   "company_code": "5574",
+   "entity": "株式会社ABEJA",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "Lyte Venturesとの不動産分野の合弁会社設立・AI与信審査システム共同開発の検討",
+   "category": "提携・共同開発",
+   "stage": "発表のみ",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "R08330はTDnet PDF、R08331はPR TIMES版で同内容として統合。追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "",
+   "launch_date": "",
+   "hints": "出版コンテンツを使ったAIサービス・学習データ認証の事業化を検討。2026年中の最終合意を目指す",
+   "final": {
+    "organization_name": "株式会社ABEJA",
+    "url": "",
+    "location": "日本",
+    "summary": "富士山マガジンサービスの株式を追加取得し、出版コンテンツを用いた法人向けAIエージェントとAI学習データ認証の共同事業を検討",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（検討段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000243.000010628.html",
+     "title": "ABEJA、富士山マガジンサービス株式の追加取得の決定及び共同事業の検討状況",
+     "published": "2026-11-19",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.release.tdnet.info/inbs/140120261119583374.pdf",
+     "title": "TDnet開示（同内容）",
+     "published": "2026-11-19",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08330",
+    "R08331"
+   ],
+   "fit": "低",
+   "fit_reason": "共同事業の検討状況と株式追加取得の発表。事業は検討段階",
+   "company_code": "5574",
+   "entity": "株式会社ABEJA",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "富士山マガジンサービスとの共同事業（法人向けAIエージェント・AI学習データ認証）",
+   "category": "提携・共同開発",
+   "stage": "開発中",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "",
+   "launch_date": "2026-11-27",
+   "hints": "AI受託開発の技術を半導体設計業界へ展開。3か月程度の実証から開始する想定",
+   "final": {
+    "organization_name": "株式会社Laboro.AI",
+    "url": "",
+    "location": "日本",
+    "summary": "半導体メーカーの設計資産を構造化し、設計者と協働するAIエージェント群で設計判断を支援するソリューションをリリース",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（リリース直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000078.000027192.html",
+     "title": "Laboro.AI、半導体設計向けAIソリューションをリリース",
+     "published": "2026-11-27",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08353"
+   ],
+   "fit": "低",
+   "fit_reason": "カスタムAI開発の延長の半導体設計向けソリューション。受託型",
+   "company_code": "5586",
+   "entity": "株式会社Laboro.AI",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "半導体設計支援ソリューション",
+   "category": "新サービス",
+   "stage": "提供中",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "台東区のMinnは2026年12月に11施設",
+   "launch_date": "2026-12（上野鶯谷）／2026-11-30（品川 East）",
+   "hints": "自社開発のsuitebookとAIによる高GOP運営モデル。第一リアルターとは約30施設の共同開発を目指す（目標値）",
+   "final": {
+    "organization_name": "株式会社SQUEEZE",
+    "url": "",
+    "location": "日本",
+    "summary": "自社開発の運営プラットフォームsuitebookを使うアパートメントホテル「Minn」を上野鶯谷と品川Eastで開業",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "台東区のMinnは11施設（2026年12月時点。全体の施設数は本文にない）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000271.000015235.html",
+     "title": "Minn 上野鶯谷を2026年12月開業",
+     "published": "2026-11-06",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000274.000015235.html",
+     "title": "Minn 品川 Eastを開業",
+     "published": "2026-11-30",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08369",
+    "R08378"
+   ],
+   "fit": "低",
+   "fit_reason": "既存ホテル運営ブランドMinnの新規開業。拠点拡大のみ",
+   "company_code": "558A",
+   "entity": "株式会社SQUEEZE",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "アパートメントホテル「Minn」（上野鶯谷・品川 East）",
+   "category": "実績・続報",
+   "stage": "提供開始予定",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "",
+   "launch_date": "2026-11-01",
+   "hints": "決済基盤の知見を免税送金（Pay-Out）領域へ展開。複数の承認送受信事業者と接続",
+   "final": {
+    "organization_name": "株式会社ネットスターズ",
+    "url": "",
+    "location": "日本",
+    "summary": "2026年11月からの新免税制度「リファンド方式」に対応し、税関確認後の送金処理を担う送金サービスを開始",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（提供開始直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000197.000019526.html",
+     "title": "ネットスターズ、免税送金サービスの提供を開始",
+     "published": "2026-11-05",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08379"
+   ],
+   "fit": "低",
+   "fit_reason": "免税制度改正に対応する送金サービス。決済基盤の延長",
+   "company_code": "5590",
+   "entity": "株式会社ネットスターズ",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "リファンド方式対応の免税送金サービス",
+   "category": "新サービス",
+   "stage": "提供中",
+   "paid": "不明"
+  },
+  {
+   "collect": true,
+   "note": "追加ページは取得せず（fit低）",
+   "price": "",
+   "numbers": "",
+   "launch_date": "2026-11-10",
+   "hints": "JPQR Globalのアウトバウンド決済で一部国・地域の精算にDandelionを活用予定",
+   "final": {
+    "organization_name": "株式会社ネットスターズ",
+    "url": "",
+    "location": "日本",
+    "summary": "200の国と地域に決済網を持つDandelionとサービス利用契約を結び、JPQR Globalのアウトバウンド決済の精算に活用する",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（準備段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000200.000019526.html",
+     "title": "ネットスターズ、Dandelionとクロスボーダー決済基盤を強化",
+     "published": "2026-11-10",
+     "body_read": true
+    }
+   ],
+   "release_ids": [
+    "R08381"
+   ],
+   "fit": "低",
+   "fit_reason": "海外決済事業者とのサービス利用契約。精算基盤の強化のみ",
+   "company_code": "5590",
+   "entity": "株式会社ネットスターズ",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "Dandelion Paymentsとの契約（JPQR Globalアウトバウンド決済の精算）",
+   "category": "提携・共同開発",
+   "stage": "開発中",
+   "paid": "不明"
+  }
+ ]
+}
