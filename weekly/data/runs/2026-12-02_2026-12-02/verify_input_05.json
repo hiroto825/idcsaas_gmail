@@ -1,26 +1,86 @@
 [
  {
-  "id": "R00196",
+  "id": "R00124",
   "source": "PR TIMES",
-  "code": "441A",
-  "company": "ＮＥ",
-  "date": "2026-12-02 11:30",
-  "title": "NE、ChatGPTやClaudeからネクストエンジンを使える「NE STUDIO MCP」を提供開始",
-  "summary": "[NE株式会社] [画像1: https://prtimes.jp/i/125456/72/resize/d125456-72-1bec02b0c7514540d0da-0.png ] NE（エヌイー）株式会社（本社：神奈川県横浜市、代表取締役社長CEO：比護 則良、以下「NE」）は、ChatGPTやClaudeから...",
-  "url": "https://prtimes.jp/main/html/rd/p/000000072.000125456.html",
+  "code": "3465",
+  "company": "ケイアイスター不動産",
+  "date": "2026-12-02 14:00",
+  "title": "オーストラリア・ビクトリア州オフィサーにて新たに約60区画の住宅開発用地を確保",
+  "summary": "[ケイアイスター不動産株式会社] ケイアイスター不動産株式会社（本社／埼玉県本庄市、代表取締役社長／塙 圭二、以下「当社」）のオーストラリア現地法人である KI-Star Real Estate Australia Pty Ltd（本社／オーストラリア ビクトリア州、以...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000759.000029869.html",
   "screen_label": "候補",
-  "screen_reason": "AIからの利用基盤（MCP）を新規提供"
+  "screen_reason": "海外での住宅開発用地の確保（事業展開）"
  },
  {
-  "id": "R00243",
-  "source": "TDnet",
-  "code": "7422",
-  "company": "東邦レマック",
-  "date": "2026-12-02 16:15",
-  "title": "子会社の設立に関するお知らせ",
-  "summary": "",
-  "url": "https://www.release.tdnet.info/inbs/140120261202590680.pdf",
+  "id": "R00125",
+  "source": "PR TIMES",
+  "code": "3479",
+  "company": "ＴＫＰ",
+  "date": "2026-12-02 11:41",
+  "title": "TKP、MTGの新コンセプト「JAPAN BEAUTY ReFa ROOM」を体現するホテルづくりへ",
+  "summary": "[株式会社TKP] [画像1: https://prtimes.jp/i/24137/589/resize/d24137-589-a253795873103977be65-0.jpg ] [画像3: https://prtimes.jp/i/24137/589/resize/d24137-589-4a19c7a2bc1ca49a1196-1.jpg ] 株式会社TKP（本社：東京都...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000589.000024137.html",
   "screen_label": "候補",
-  "screen_reason": "子会社設立（事業内容が不明のため残す）"
+  "screen_reason": "新コンセプトのホテル展開"
+ },
+ {
+  "id": "R00129",
+  "source": "PR TIMES",
+  "code": "3640",
+  "company": "電算",
+  "date": "2026-12-02 15:00",
+  "title": "沖縄県北谷町が後納型ふるさと納税「あとふる(R)」を導入",
+  "summary": "[株式会社電算] [画像1: https://prtimes.jp/i/41586/46/resize/d41586-46-6c14d42802fd18f6a6c2-2.png ] 株式会社電算（本社：東京都中央区、代表取締役社長：河野 純、以下「電算」）と沖縄県北谷町（町長：渡久地 政志、以下...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000046.000041586.html",
+  "screen_label": "候補",
+  "screen_reason": "自治体へ後納型ふるさと納税サービスを導入"
+ },
+ {
+  "id": "R00138",
+  "source": "PR TIMES",
+  "code": "3697",
+  "company": "ＳＨＩＦＴ",
+  "date": "2026-12-02 15:33",
+  "title": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始",
+  "summary": "[株式会社SHIFT] 品質を起点に、事業変革を支援する株式会社SHIFT（本社：東京都港区、代表取締役社長：丹下 大、東証プライム市場：3697、以下「SHIFT」）は、AIを活用したソースコード解析により、システムに潜在するセキュリテ...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000196.000018724.html",
+  "screen_label": "候補",
+  "screen_reason": "AI脆弱性診断の新セキュリティ対策パッケージ"
+ },
+ {
+  "id": "R00141",
+  "source": "PR TIMES",
+  "code": "3765",
+  "company": "ガンホー・オンライン・エンターテイメント",
+  "date": "2026-12-02 12:36",
+  "title": "【ラグナロク：アドベンチャーズ】正式サービス開始日が決定！",
+  "summary": "[ガンホー・オンライン・エンターテイメント株式会社] [画像1: https://prtimes.jp/i/25063/2211/resize/d25063-2211-24846b6652d9c4cee722-0.jpg ] 正式サービス開始日が2026年12月9日（水）に決定！https://ragnarokadv.gungho.jp/news/7 ガンホーのスマートフォ...",
+  "url": "https://prtimes.jp/main/html/rd/p/000002211.000025063.html",
+  "screen_label": "候補",
+  "screen_reason": "新作ゲームの正式サービス開始"
+ },
+ {
+  "id": "R00147",
+  "source": "PR TIMES",
+  "code": "3904",
+  "company": "カヤック",
+  "date": "2026-12-02 11:00",
+  "title": "【海外初の常設店】「うんこミュージアムSEOUL（ソウル）」、2027年1月16日（土）韓国にオープン",
+  "summary": "[株式会社カヤック] [画像1: https://prtimes.jp/i/14685/1011/resize/d14685-1011-3697f1a9becaf84d7ac1-0.jpg ] 株式会社カヤック（本社：神奈川県鎌倉市、代表取締役CEO：柳澤大輔、東証グロース：3904、以下「面白法人カヤック」...",
+  "url": "https://prtimes.jp/main/html/rd/p/000001011.000014685.html",
+  "screen_label": "候補",
+  "screen_reason": "既存展示の海外初の常設化（事業展開）"
+ },
+ {
+  "id": "R00155",
+  "source": "PR TIMES",
+  "code": "3936",
+  "company": "グローバルウェイ",
+  "date": "2026-12-02 15:00",
+  "title": "【Globalway】「MuleSoft Agent Fabric AIエージェント基盤PoC・導入支援サービス」を提供開始",
+  "summary": "[株式会社グローバルウェイ] 株式会社グローバルウェイ（本社：東京都港区、代表取締役会長兼社長 CEO：各務正人、以下「当社」）は、AIエージェントから既存の業務システムのデータや機能を利用するための基盤を整備する「MuleSoft Agent Fa...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000429.000018764.html",
+  "screen_label": "候補",
+  "screen_reason": "AIエージェント基盤のPoC・導入支援サービス"
  }
 ]

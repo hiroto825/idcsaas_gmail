@@ -1,0 +1,86 @@
+[
+ {
+  "id": "R00186",
+  "source": "PR TIMES",
+  "code": "4375",
+  "company": "セーフィー",
+  "date": "2026-12-02 11:00",
+  "title": "セーフィーとリバスタ、システム連携機能を2027年初頭に提供予定",
+  "summary": "[セーフィー株式会社] クラウド録画サービスシェアNo.1（※1）のセーフィー株式会社（東京都品川区、代表取締役社長CEO 佐渡島 隆平、以下「セーフィー」）と株式会社リバスタ（東京都江東区、代表取締役 高橋 巧、以下「リバスタ」）...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000392.000017641.html",
+  "screen_label": "候補",
+  "screen_reason": "他社とのシステム連携機能の提供予定"
+ },
+ {
+  "id": "R00187",
+  "source": "PR TIMES",
+  "code": "4378",
+  "company": "ＣＩＮＣ",
+  "date": "2026-12-02 09:00",
+  "title": "AI検索対策（GEO/LLMO）ツール「AIsearchmap（AIサーチマップ）」、累計導入社数が260社を突破",
+  "summary": "[株式会社CINC] 株式会社CINC（本社：東京都港区、代表取締役社長：石松友典、以下CINC）は2026年12月2日、AI検索対策（GEO/LLMO/AIO/AEO）ツール「AIsearchmap（AIサーチマップ）」の累計導入社数が260社を突破したことをお知ら...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000516.000019378.html",
+  "screen_label": "候補",
+  "screen_reason": "新サービスの導入社数の実績（続報）"
+ },
+ {
+  "id": "R00189",
+  "source": "PR TIMES",
+  "code": "4385",
+  "company": "メルカリ",
+  "date": "2026-12-02 11:10",
+  "title": "メルカリ、新しいAIサービスを\"かたち\"にする場「mercari0」を始動",
+  "summary": "[株式会社メルカリ] 株式会社メルカリ（以下、メルカリ）は、2026年12月2日（水）より、新しいAIサービスを\"かたち\"にし、いち早くお使いいただける場「mercari0（メルカリゼロ）」（ https://zero.ai.mercari.com&nbsp;）を始動し...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000599.000026386.html",
+  "screen_label": "候補",
+  "screen_reason": "新AIサービスを試す場「mercari0」の始動"
+ },
+ {
+  "id": "R00196",
+  "source": "PR TIMES",
+  "code": "441A",
+  "company": "ＮＥ",
+  "date": "2026-12-02 11:30",
+  "title": "NE、ChatGPTやClaudeからネクストエンジンを使える「NE STUDIO MCP」を提供開始",
+  "summary": "[NE株式会社] [画像1: https://prtimes.jp/i/125456/72/resize/d125456-72-1bec02b0c7514540d0da-0.png ] NE（エヌイー）株式会社（本社：神奈川県横浜市、代表取締役社長CEO：比護 則良、以下「NE」）は、ChatGPTやClaudeから...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000072.000125456.html",
+  "screen_label": "候補",
+  "screen_reason": "新サービス（NE STUDIO MCP）の提供開始"
+ },
+ {
+  "id": "R00197",
+  "source": "PR TIMES",
+  "code": "4452",
+  "company": "花王",
+  "date": "2026-12-02 10:10",
+  "title": "花王、敏感肌化粧品市場売上No.1*¹の「Curel（キュレル）」から　ふいに感じる乾燥を即時にケアする「角層深部バリアミスト」発売",
+  "summary": "[花王株式会社] [画像1: https://prtimes.jp/i/70897/714/resize/d70897-714-9f13c3a0f0ad6e9b4b35-0.jpg ] 花王株式会社（社長・長谷部佳宏）は、乾燥性敏感肌を考えた総合スキンケアブランド「Curel （キュレル）」から、『キ...",
+  "url": "https://prtimes.jp/main/html/rd/p/000000714.000070897.html",
+  "screen_label": "候補",
+  "screen_reason": "新商品（角層深部バリアミスト）の発売"
+ },
+ {
+  "id": "R00206",
+  "source": "TDnet",
+  "code": "4588",
+  "company": "オンコリスバイオファーマ",
+  "date": "2026-12-02 15:30",
+  "title": "腫瘍溶解ウイルスOBP-301の米国での食道がん化学放射線療法Phase1試験における安全性評価に関するお知らせ",
+  "summary": "",
+  "url": "https://www.release.tdnet.info/inbs/140120261201589966.pdf",
+  "screen_label": "候補",
+  "screen_reason": "新薬候補の臨床試験（Phase1）安全性評価の続報"
+ },
+ {
+  "id": "R00207",
+  "source": "TDnet",
+  "code": "4591",
+  "company": "リボミック",
+  "date": "2026-12-02 12:30",
+  "title": "軟骨無形成症治療薬（umedaptanib pegol）の国内第III相臨床試験:患者組み入れ完了のお知らせ",
+  "summary": "",
+  "url": "https://www.release.tdnet.info/inbs/140120261201590303.pdf",
+  "screen_label": "候補",
+  "screen_reason": "新薬候補の第III相試験の進捗（患者組入完了）"
+ }
+]
