@@ -136,7 +136,7 @@
    "facts_confirmed": "ZOZOTOWN上で商品に関する質問への回答、レビュー要約、類似商品検索、商品比較ができる生成AI機能を2026-12-02から提供（ブラウザ版、アプリ版は今後予定、利用回数制限あり、要ログイン）。",
    "todo": "",
    "current_status": "未確認",
-   "service_url": "https://zozo.jp/",
+   "service_url": "",
    "sources": [
     {
      "id": 1,
@@ -238,7 +238,7 @@
    "facts_confirmed": "2026-04-01にAI社員「美楽 ニーナ」が入社し「ウェルビーみのお HDC BOX」の常設展示スペースで質問対応。2026-12-02から接客アバター8名のデザインを公募（応募2026-12-02〜12-20）。接客開始時期は未定。",
    "todo": "",
    "current_status": "未確認",
-   "service_url": "https://www.miratap.co.jp/",
+   "service_url": "",
    "sources": [
     {
      "id": 1,
