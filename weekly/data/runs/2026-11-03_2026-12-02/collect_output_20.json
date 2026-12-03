@@ -1,0 +1,1080 @@
+{
+ "batch": "20",
+ "records": [
+  {
+   "release_ids": [
+    "R12502"
+   ],
+   "collect": true,
+   "fit": "高",
+   "fit_reason": "月額課金の新サービス。EC顧客網7万件超を別用途の保証に転用",
+   "company_code": "7695",
+   "entity": "株式会社IMI",
+   "parent": "リフォームテクノロジー（7695）",
+   "entity_type": "子会社",
+   "business_name": "保証できすぎくん",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-13",
+   "paid": "有料（料金あり）",
+   "price": "月額1,280円（税込）、年間15,360円、契約1年自動更新",
+   "numbers": "",
+   "hints": "住宅設備交換ECの顧客網(年7万超)を駆けつけ保証の月額課金に転用＝B候補／有料根拠あり",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社IMI（リフォームテクノロジーグループ）",
+    "url": "sunrefre.jp/dekisugikun",
+    "location": "日本",
+    "summary": "住宅設備交換ECの顧客基盤を活かし、水まわり・ガス・電気・ガラス・鍵の急なトラブルへの駆けつけと基本作業を月額定額で提供し、スマホ等の修理費用保険も付帯する住まいの保証サービス",
+    "assets": "住宅設備交換ECサイト「交換できるくん」の年間7万超の顧客基盤、グループ3社（リフォームテクノロジー・IMI・交換できるくん）の住宅設備の知見と保証ノウハウ。親会社はリフォームテクノロジー（7695）",
+    "customer": "住宅設備を購入した個人の生活者（将来はグループ外の不動産など住まい関連企業経由でも販売予定）",
+    "problem": "駆けつけサービスでは、安い基本作業料で集客しながら現場で追加作業の水増しや営業行為を行い、高額請求トラブルが起きている",
+    "value": "月額料金に出張費と到着後30分以内の原因調査・応急処置が含まれ、現場では基本作業のみで追加請求を急がれない。二次対応の作業内容と請求額もIMIが確認する",
+    "features": "<1.月額定額の駆けつけ・応急処置>\n水まわり・ガス・電気のトラブルを専用窓口で24時間365日受け付け、出張費と作業員1名による30分以内の原因調査・応急処置（部材2,000円まで）を月額1,280円（税込）に含めて提供する。\n\n<2.二次対応のチェック>\n本格的な修繕・修理・交換が必要な場合は、IMI指定の業者への取次で作業内容と請求額をIMIが確認し、業者の品質管理も行う。住宅設備の交換は交換できるくんの取扱商品・工事で対応する。\n\n<3.通信端末の修理費用保険>\n会員特典として、会員本人・家族のスマートフォン等の修理費用保険を付帯する（修理可能時は最大10万円、年間支払総額10万円まで、台数・回数の制限なし）。",
+    "uniqueness": "従来の駆けつけサービスは、安価な基本作業料で呼び込んだうえで現場の追加作業で収益を得る構造だった。IMIは駆けつけ費用を自社が負担する月額課金制にし、現場の作業員が追加請求に頼らずに作業対価を得られる仕組みへ変えた。販売は住宅設備交換ECの顧客基盤（年間7万超）を通じて始める。",
+    "trafic": "非公表（提供開始直後・会員数の記載なし）。参考：販売経路の交換できるくんは住宅設備交換で年間7万超の顧客（時点不明・IMI事業の実績ではない）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000005.000191542.html",
+     "title": "「保証できすぎくん」提供開始",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12597"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "カメラ技術と美容ネットワークを転用した有償撮影サービス。実証段階",
+   "company_code": "7751",
+   "entity": "キヤノンマーケティングジャパン株式会社",
+   "parent": "キヤノン（7751）",
+   "entity_type": "子会社",
+   "business_name": "プロフィールフォト",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-11-26",
+   "paid": "有料（料金あり）",
+   "price": "スタンダード110,000円（税込）／プレミアム165,000円（税込）※実証実験価格",
+   "numbers": "",
+   "hints": "イメージング知見＋美容領域で築いた約50名のMUAネットワークを撮影サービスに転用＝B候補／実証で有償提供",
+   "note": "会員向けサービス化を目指す",
+   "final": {
+    "organization_name": "キヤノンマーケティングジャパン株式会社",
+    "url": "personal.canon.jp/service/profile-photo",
+    "location": "日本",
+    "summary": "カメラ・写真の知見と、美容領域の実証で築いたメイクアップアーティストのネットワークを掛け合わせ、ヒアリングからヘアメイク・撮影・データ納品までを一貫して提供する有償のプロフィール撮影サービス（実証実験）",
+    "assets": "キヤノンMJが長年培ったイメージング領域の技術・ノウハウ、美容領域の取り組み「Personal Beauty Lesson Market」で構築した約50名のメイクアップアーティストとのネットワーク、銀座のキヤノンサロン。親会社はキヤノン（7751）",
+    "customer": "Webサイト・SNS・講演用などの写真を整えたい個人（ビジネスパーソン等）",
+    "problem": "プロフィール写真が見た目を整えるだけになり、伝えたい想いやビジョンまで表現できない。自分では気付かない魅力を引き出してもらう機会が少ない",
+    "value": "撮影前のヒアリングで伝えたい価値や印象を整理し、ヘアメイクと撮影を一貫して受けられるため、「どう見えるか」だけでなく「何を伝えるか」まで反映した写真を得られる",
+    "features": "<1.ヒアリングによる表現設計>\n撮影前に使用目的・与えたい印象・希望イメージを確認し、ヘアメイクアップアーティストとフォトグラファーが方向性を提案する。\n\n<2.ヘアメイクから撮影・納品までの一貫提供>\n約2時間の中でヘアメイクと撮影を行い、撮影した写真を確認したうえで色味を調整したデータを納品する。\n\n<3.2つのプラン>\nスタンダード（110,000円）とプレミアム（165,000円）から選べ、フォトグラファーの経験・使用機材が異なる。",
+    "uniqueness": "従来のプロフィール写真は撮影の技術的な仕上がりが中心だった。キヤノンMJはカメラ事業の技術と、美容領域の実証で得たメイクアップアーティストのネットワークを組み合わせ、想いやビジョンの整理から撮影までを一つのサービスにした。実証実験として有償で提供し、ニーズ・満足度・価格を検証したうえで会員向けサービス化を目指している。",
+    "trafic": "非公表（実証実験開始直後・利用者数の記載なし）。参考：美容領域の取り組みで約50名のメイクアップアーティストとのネットワークを構築（時点不明）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001485.000013943.html",
+     "title": "BeautyとImagingを融合した「プロフィールフォト」の実証実験を開始",
+     "published": "2026-11-26",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12910"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "サイネージ機器の知見を来店計測AIに展開。導入実績は先行導入のみ",
+   "company_code": "7836",
+   "entity": "アビックス株式会社",
+   "parent": "アビックス（7836）",
+   "entity_type": "自社",
+   "business_name": "AIフェイスアングル",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-30",
+   "paid": "有料（料金非公表）",
+   "price": "本文に料金記載なし",
+   "numbers": "",
+   "hints": "LED・サイネージ事業の知見とDiSiクラウドの放映ログをAI計測サービス化＝B候補／有料根拠は弱い（料金非公表）",
+   "note": "アビックス公式サイトにAI活用「月額2,200円～」の記載があるがAIフェイスアングルの料金かは未確認のため不採用",
+   "final": {
+    "organization_name": "アビックス株式会社",
+    "url": "avix.co.jp",
+    "location": "日本",
+    "summary": "カメラ1台でサイネージの視認者数・視認率と店舗の来店者数・来店率を年齢・性別とともに自動計測する、サイネージ効果測定／来店計測AIソリューション",
+    "assets": "LEDビジョン・デジタルサイネージの製造販売と自社サイネージ配信システム「DiSiクラウド」の放映ログ、約30年のサイネージ事業の顧客基盤（商業施設・企業）",
+    "customer": "サイネージの広告効果を示したい商業施設・サイネージ運営者、来店計測と人員配置の判断をしたい店舗・飲食チェーン",
+    "problem": "サイネージは放映回数は分かっても実際に何人が見たかが分からず、店舗も通行人のうち何人が入店したかが分からないまま経験と勘で判断されている",
+    "value": "置く場所を変えるだけでサイネージの視認計測と店舗の来店計測の両方ができ、広告枠の価値や店頭訴求の効果を数字で示せる",
+    "features": "<1.サイネージの視認計測>\n前を通った人・近づいた人・画面を見た人の3段階を数え、視認率・平均視認時間を年齢・性別とともに出し、DiSiクラウドの放映ログと突き合わせてコンテンツごとに比較する。\n\n<2.店舗の来店計測>\n入口のカメラで通行量・来店率・時間帯別ピークを計測し、制服の特徴でスタッフを除外する。\n\n<3.来店予測（オプション）>\n3か月の計測データから当日と1週間先の来店数・客層を予測し、バックヤードのサイネージに表示できる。\n\n<4.映像を保存しない構成>\nカメラとPC各1台で店舗内のPCで解析し、映像・顔画像は保存・送信せず数値データのみを記録する。",
+    "uniqueness": "従来のサイネージ事業は機器と配信システムの提供が中心で、広告として何人が見たかは把握できなかった。アビックスは自社のサイネージ知見と配信ログを活かし、同じ仕組みでサイネージの視認計測と店舗の来店計測の両方を行うAIサービスを追加した。先行導入は商業施設・スーパー・飲食チェーンで行われている。",
+    "trafic": "非公表（提供開始直後）。先行導入は商業施設・スーパーマーケット・飲食チェーンの3業態（社数・時点の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000075.000017900.html",
+     "title": "AIフェイスアングル提供開始",
+     "published": "2026-11-30",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12796"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社美容機器を宿泊施設の客室空間として提案。新プロジェクト発表段階",
+   "company_code": "7806",
+   "entity": "株式会社MTG",
+   "parent": "MTG（7806）",
+   "entity_type": "自社",
+   "business_name": "JAPAN BEAUTY ReFa ROOM",
+   "category": "新規事業・新会社",
+   "stage": "提供中",
+   "launch_date": "2026-12-01",
+   "paid": "有料（料金非公表）",
+   "price": "宿泊プラン料金は本文に記載なし（インナーケアドリンクは別料金）",
+   "numbers": "ReFa ROOM導入は累計4,317施設・123,616室（2026年9月30日現在）",
+   "hints": "ReFa製品を宿泊施設の客室しつらえに展開（BtoB空間提案）＝B候補／第一弾はISHINOYA熱海",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社MTG",
+    "url": "mtg.gr.jp",
+    "location": "日本",
+    "summary": "美容ブランドReFaのドライヤーやファインバブルシャワー、リカバリーウェア、ピロー、リネン、アメニティを施設・客室に合わせて組み合わせ、宿泊施設の客室をしつらえるプロジェクト",
+    "assets": "ReFaブランドの美容機器・寝具の製品群と、宿泊施設への導入実績（累計4,317施設・123,616室、2026年9月30日現在）。第一弾はTKP運営のISHINOYA熱海と共同発案",
+    "customer": "客室の付加価値を高めたいホテル・旅館などの宿泊施設、美容体験を求める宿泊者",
+    "problem": "旅の目的が「余白のある旅」へ移り、客室で過ごす時間そのものの価値が高まっている",
+    "value": "施設ごとの要望や客室コンセプトに合わせたしつらえの提案を受けられ、宿泊者は滞在中に美容体験ができる",
+    "features": "<1.ReFa製品による客室のしつらえ>\nドライヤー・ファインバブルシャワー・ヘアアイロンから、スリープウェア・ピロー・リネン・アメニティまでを施設や客室に合わせて組み合わせる。\n\n<2.第一弾ISHINOYA 熱海の宿泊プラン>\n全22室をReFaでしつらえた宿泊プランを2026年12月1日から提供し、ReFa式サウナの入り方も体験できる。\n\n<3.インナーケアドリンク>\nReFaのインナーケアドリンクを使ったアレンジドリンクを別料金で提供する。",
+    "uniqueness": "従来のReFa ROOMは、客室に製品を導入する形が中心だった。今回は製品の導入から一歩進めて、施設ごとの要望に合わせたアイテムの組み合わせを提案する形にし、TKPの空間再生の考え方と掛け合わせた継続的なプロジェクトとして始めた。",
+    "trafic": "ReFa ROOM導入は累計4,317施設・123,616室（2026年9月30日現在、MTG調べ）。本プロジェクト自体は第一弾（22室）で開始直後"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001177.000029736.html",
+     "title": "JAPAN BEAUTY ReFa ROOM 始動",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13238"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "オフィス知見・データを法人向けAIエージェントに展開。導入実績は未開示",
+   "company_code": "7972",
+   "entity": "株式会社イトーキ",
+   "parent": "イトーキ（7972）",
+   "entity_type": "自社",
+   "business_name": "ITOKI OFFICE AI AGENTS",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-04",
+   "paid": "有料（料金非公表）",
+   "price": "料金の記載なし",
+   "numbers": "",
+   "hints": "家具メーカーが設計データ・FM知見をAI SaaS＋伴走支援に展開（Office3.0）＝B候補／有料根拠は料金非公表",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社イトーキ",
+    "url": "itoki.jp",
+    "location": "日本",
+    "summary": "オフィス構築・運用の支援実績と設計データ、ファシリティマネジメントの知見を基盤に、拠点戦略の意思決定、移転・改修、会議室・席の空予約解消を支援する3つのAIエージェント群",
+    "assets": "オフィス構築・運用の支援実績、設計データ、長年蓄積したオフィスデザイン・FMの知見、自社センサーデバイス「ITOKI OFFICE DEVICES」、会議室予約システム「Reserve Any」",
+    "customer": "企業の総務・ファシリティマネジメント部門、経営企画部門",
+    "problem": "拠点情報が担当者個人のデータや経験に依存して偏在し、一括管理や比較ができない。少人数で多数の拠点を担い、意思決定に時間がかかる",
+    "value": "保有データから始めて拠点の稼働状況の可視化・分析、移転・改修の課題整理、空予約の解放ができ、導入初期は専門メンバーの伴走支援を受けられる",
+    "features": "<1.Facility Portfolio AI>\n各拠点の運用データを取り込み、可視化・分析・シミュレーションで拠点戦略の意思決定を支援する。\n\n<2.Workplace Insight AI>\nアンケート・ヒアリング記録・図面を読み込み、移転・改修プロジェクトの課題と改善の方向性を整理する。\n\n<3.Space Matching AI>\nセンサーの在席検知と予約情報を照合して空予約を検知し（No-Show Hunter）、空いた会議室・席をスマホで予約できる（Open Now）。",
+    "uniqueness": "イトーキはオフィス家具の製造販売から空間ソリューション、データ活用のOffice3.0へと事業を広げてきた。今回、蓄積した設計データとFM知見をAIエージェントとして提供し、データ整備から定着までを専門メンバーが伴走する形にした。",
+    "trafic": "非公表（提供開始直後・導入社数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000701.000032317.html",
+     "title": "ITOKI OFFICE AI AGENTS 提供開始",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13133"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "スポーツ靴の知見を医療従事者向けに展開。新シリーズだが商品の域",
+   "company_code": "7936",
+   "entity": "アシックスジャパン株式会社",
+   "parent": "アシックス（7936）",
+   "entity_type": "子会社",
+   "business_name": "AILESANA（エールサナ）／AILESANA LUX",
+   "category": "新商品",
+   "stage": "提供中",
+   "launch_date": "2026-11-24",
+   "paid": "有料（料金あり）",
+   "price": "メーカー希望小売価格25,300円（税込）",
+   "numbers": "",
+   "hints": "スポーツシューズの開発知見を医療従事者向け別顧客に転用＝B候補／売り方の変更は弱い",
+   "note": "",
+   "final": {
+    "organization_name": "アシックスジャパン株式会社",
+    "url": "asics.com/jp/ja-jp/working/medical/ailesana-lux",
+    "location": "日本",
+    "summary": "スポーツシューズの開発で培った知見を医療現場に生かした、医療従事者向けメディカルシューズの新シリーズ「AILESANA」とそのフラッグシップモデル「AILESANA LUX」",
+    "assets": "アシックスのスポーツシューズ開発の知見（FF BLAST PLUS、PureGEL、ASICSGRIPなどの素材・技術）と設計思想「ASICS Design Philosophy」。親会社はアシックス（7936）",
+    "customer": "医療現場で長時間働く医療従事者",
+    "problem": "医療現場ではサンダル型の履物が広く使われる一方、つま先を覆うシューズを求める医療機関もあり、長時間の立ち仕事や院内移動で足元に負担がかかる",
+    "value": "液体が浸入しにくく、つま先が補強された、クッション性・グリップ力を備えたシューズで、足元の負担を軽減しながら働ける",
+    "features": "<1.液体の浸入を抑えるアッパー>\n前部のフィルム加工で血液や薬液が内部に入りにくくし、つま先の補強とトゥアップ設計でストレッチャー等との接触やつまずきに配慮する。\n\n<2.クッションと衝撃緩衝>\n軽量で反発性に優れる「FF BLAST PLUS」と、かかとの「PureGEL」で足の負担を軽減する。\n\n<3.濡れた床でのグリップと耐久性>\n「HYBRID ASICSGRIP」で濡れた床面でのグリップ力と耐摩耗性（従来比約3倍）を両立し、BOAフィットシステムでフィット感を調整できる。",
+    "uniqueness": "アシックスは従来スポーツ用シューズが中心だった。スポーツシューズで培った素材・設計の知見を医療従事者向けのシリーズに展開し、東京銀座・グランフロント大阪での期間限定発売（11月24日～12月7日）後、12月1日からオンラインストアで販売する。",
+    "trafic": "非公表（発売直後・販売実績の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000349.000020802.html",
+     "title": "AILESANA LUX 発売",
+     "published": "2026-11-20",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12490"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "酒販の物流網を使った余剰在庫買取のオフプライス新業態。1店目のみ",
+   "company_code": "7686",
+   "entity": "株式会社カクヤス",
+   "parent": "ひとまいる（7686）",
+   "entity_type": "子会社",
+   "business_name": "暮らしのミカタ マジヤス",
+   "category": "新規事業・新会社",
+   "stage": "提供中",
+   "launch_date": "2026-12-01",
+   "paid": "有料（料金あり）",
+   "price": "商品例：ジンジャーエール500ml 29円、天然水2L 138円（税抜）など",
+   "numbers": "川口東領家店1店目（約400品目、駐車場9台）",
+   "hints": "酒販の仕入・物流を使い余剰在庫を買い取り箱出し陳列で安売りする新業態＝B候補／1号店のみ",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社カクヤス（株式会社ひとまいる子会社）",
+    "url": "kakuyasu.co.jp",
+    "location": "日本",
+    "summary": "メーカー・卸売業者の余剰在庫やパッケージ変更前・賞味期限が近い商品を一括で買い取り、箱出し陳列で安く販売するオフプライス店",
+    "assets": "首都圏で酒類等の販売・デリバリーを手掛けるカクヤスの仕入・物流・店舗網（旧カクヤス川口東領家店の店舗を転換）。親会社はひとまいる（7686、旧カクヤスグループ）",
+    "customer": "食品・日用品の値上がりで節約を意識する消費者、ローリングストックのまとめ買いをする生活者",
+    "problem": "食品や日用品の値上がりが続き、日々の買い物で節約を意識する人が増えている。通常の流通に乗りにくい余剰在庫は食品ロスにもなる",
+    "value": "仕入れに応じて品揃えが変わり、定番を固定しない代わりにお手頃な価格で購入できる。駐車場があり、まとめ買いにも使える",
+    "features": "<1.余剰在庫の一括買取>\nメーカー・卸売業者の注文キャンセル分やパッケージ変更前、賞味期限が近づいた商品を買い取って価格を抑える。\n\n<2.箱出しスタイルの陳列>\n段ボールのまま陳列してオペレーションコストを削減し、その分を価格に還元する。\n\n<3.入れ替わる品揃え>\n加工食品・飲料・菓子・酒・日用品など約400品目（予定）を仕入れ状況に合わせて入れ替える。",
+    "uniqueness": "従来の酒販店は定番商品を固定して販売していた。カクヤスは余剰在庫の買取と箱出し陳列を組み合わせ、品揃えを固定しないオフプライス業態として旧カクヤス店舗を転換し、1号店を川口に開いた。",
+    "trafic": "非公表（1号店開店直後。川口東領家店の約400品目・駐車場9台のみ）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000349.000022125.html",
+     "title": "新業態「暮らしのミカタ マジヤス」川口にオープン",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12407"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "新規出店（飲食店）で売り方・資産転用の仕組みは弱い",
+   "company_code": "7621",
+   "entity": "株式会社うかい",
+   "parent": "うかい（7621）",
+   "entity_type": "自社",
+   "business_name": "THE UKAI TOFUYA",
+   "category": "新規事業・新会社",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-12",
+   "paid": "有料（料金あり）",
+   "price": "ディナー等のメニュー価格は本文に記載なし",
+   "numbers": "席数156席（ダイニング60・個室7室62・ラウンジ34）",
+   "hints": "自社工場のとうふを主役にしたホテル内の新レストラン／飲食店の新店",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社うかい",
+    "url": "ukai.co.jp/the-ukai-tofuya",
+    "location": "日本",
+    "summary": "東京・八王子の自社工場のとうふ・豆乳・油揚げを主役に、朝食からディナー・バーまでを提供する京王プラザホテル内のとうふ料理店",
+    "assets": "八王子の自社工場で毎朝つくるとうふ・豆乳・油揚げ、レストランや洋菓子店の運営ノウハウ",
+    "customer": "新宿を訪れる国内外の来訪者・ホテル宿泊者",
+    "problem": "",
+    "value": "とうふを中心に朝食・ランチ・アフタヌーンティー・ディナー・バーを一日通して楽しめる",
+    "features": "<1.自社製とうふの料理>\n自家製のとうふ・豆乳・油揚げを主役にした料理を提供する。\n\n<2.時間帯別の多彩なメニュー>\nうかい初の朝食、とうふを使ったセイボリー・デザートのアフタヌーンティー、ディナー、バーを提供する。\n\n<3.個室・ラウンジ・カウンター>\n156席（個室7室、カフェラウンジ等）を備える。",
+    "uniqueness": "",
+    "trafic": "非公表（開業前・2026年12月12日オープン予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000110.000013588.html",
+     "title": "とうふ料理店「THE UKAI TOFUYA」京王プラザホテルにオープン",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12605"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存事業の組織再編。新サービスの内容なし",
+   "company_code": "7752",
+   "entity": "リコーインダストリアルメディアソリューションズ株式会社",
+   "parent": "リコー（7752）",
+   "entity_type": "子会社",
+   "business_name": "サーマル事業の子会社化",
+   "category": "新規事業・新会社",
+   "stage": "発表のみ",
+   "launch_date": "2027-07-01",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "既存のサーマルメディア・スマートパッケージング事業を新設子会社へ承継（会社分割）",
+   "note": "TDnet開示。事業内容の記載のみで顧客・課金の情報なし",
+   "final": {
+    "organization_name": "リコーインダストリアルメディアソリューションズ株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "リコーの感熱紙・熱転写リボン・ラベルレスサーマル等のサーマル事業とスマートパッケージング事業を、100%子会社へ会社分割で承継する再編",
+    "assets": "化学処方設計、精密塗工、印刷・加工、品質保証およびグローバルな生産・供給の技術基盤",
+    "customer": "",
+    "problem": "",
+    "value": "自律的で迅速な意思決定により競争力を高め、機能性包材等の新規ビジネスの成長を加速する",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（2026年11月6日設立、効力発生は2027年7月1日予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261105565194.pdf",
+     "title": "当社子会社の設立および会社分割によるサーマル事業承継",
+     "published": "2026-11-06",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12736"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存くじサービスの販売形態の追加",
+   "company_code": "7803",
+   "entity": "株式会社ブシロードクリエイティブ",
+   "parent": "ブシロード（7803）",
+   "entity_type": "子会社",
+   "business_name": "くじロードSTAND",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2026-11-21",
+   "paid": "有料（料金あり）",
+   "price": "1回880円（税込）（ヴァンガード Divinez くじロード）",
+   "numbers": "",
+   "hints": "既存くじサービス「くじロード」に自販機型の販売方式を追加",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社ブシロードクリエイティブ",
+    "url": "kujiroad-portal.com",
+    "location": "日本",
+    "summary": "ハズレなしのくじサービス「くじロード」に、タッチパネルで1会計最大10回まで購入できる自販機型くじを追加し、第1弾をヴァンガードのくじで開始",
+    "assets": "IP（カードファイト!! ヴァンガード）、くじロードのサービス、Annivroad by Bushiroad Creative Store等の店舗",
+    "customer": "IPグッズのファン",
+    "problem": "",
+    "value": "スワイプで賞を確認し景品をその場で受け取れる",
+    "features": "<1.自販機型くじ>\nタッチパネルに表示されたくじをスワイプして賞を確認し、景品をすぐ受け取れる。\n\n<2.まとめ購入>\n1回の会計で最大10回購入できる（10回分ごとにPRカード特典）。",
+    "uniqueness": "",
+    "trafic": "非公表（販売開始直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000009889.000014827.html",
+     "title": "自販機型くじ「くじロードSTAND」がスタート",
+     "published": "2026-11-19",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12773"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "ホテルジム導入事例の発表で新事業の仕組みは弱い",
+   "company_code": "7806",
+   "entity": "株式会社MTG",
+   "parent": "MTG（7806）",
+   "entity_type": "自社",
+   "business_name": "Nike Strengthのホテル導入",
+   "category": "提携・共同開発",
+   "stage": "提供開始予定",
+   "launch_date": "2027-01-31",
+   "paid": "有料（料金非公表）",
+   "price": "",
+   "numbers": "日本国内ホテルとの契約は本件が初（2026年10月時点）",
+   "hints": "国内独占販売するトレーニング機器のホテル初導入（導入事例）",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社MTG",
+    "url": "mtg.gr.jp",
+    "location": "日本",
+    "summary": "MTGが国内独占販売するNike Strengthのトレーニング機器・空間ディレクションが、2027年1月開業のザ マリタイムホテル 横浜ベイのジムに導入される",
+    "assets": "Nike Strengthの国内独占販売権、機能性とデザイン性を備えたトレーニング空間のディレクション",
+    "customer": "ホテル宿泊者、ホテル運営会社（Plan・Do・See）",
+    "problem": "",
+    "value": "旅先でも心身を整えられるウェルネス空間を提供する",
+    "features": "<1.トレーニング空間のディレクション>\n機器の提供にとどまらず、ジム空間をディレクションする。",
+    "uniqueness": "",
+    "trafic": "非公表（国内ホテルとの契約は本件が初）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001151.000029736.html",
+     "title": "Nike Strength 国内ホテル初導入",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12847"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "共同実証のみで事業化・課金の話なし",
+   "company_code": "7826",
+   "entity": "株式会社フルヤ金属",
+   "parent": "フルヤ金属（7826）",
+   "entity_type": "自社",
+   "business_name": "食塩電解用電極の貴金属トレーサビリティ・DPP実証",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "旭化成・Circulariseとの貴金属トレーサビリティ／DPP発行の実証",
+   "note": "公式URLは本文からは未確認のため空欄",
+   "final": {
+    "organization_name": "株式会社フルヤ金属",
+    "url": "",
+    "location": "日本",
+    "summary": "旭化成およびCirculariseと共同で、食塩電解用電極に使う貴金属（Ir・Ru）の由来と循環履歴を追跡し、DPPを発行する実証",
+    "assets": "Ir・Ruの精製・加工・リサイクルの知見",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証開始段階）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000013.000097131.html",
+     "title": "貴金属トレーサビリティおよびDPP発行の検証開始",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12884"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "無償のIP活用施策",
+   "company_code": "7832",
+   "entity": "株式会社バンダイナムコエンターテインメント",
+   "parent": "バンダイナムコホールディングス（7832）",
+   "entity_type": "子会社",
+   "business_name": "どんちゃんと、どーん！どーん！おともだちプロジェクト",
+   "category": "その他",
+   "stage": "提供中",
+   "launch_date": "2026-11-26",
+   "paid": "無料",
+   "price": "無償配布",
+   "numbers": "運動会応援キットを1,040名の園児に配布",
+   "hints": "IPを使った子ども向け無償施策",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バンダイナムコエンターテインメント",
+    "url": "tomodachi.taiko-ch.net",
+    "location": "日本",
+    "summary": "「太鼓の達人」の音楽とキャラクターで、子どもたちの学び・遊び・運動を応援するプロジェクト（体操動画、イラスト・工作キット等を無償提供）",
+    "assets": "「太鼓の達人」のIP（音楽・キャラクター）",
+    "customer": "保育園・幼稚園・保育教育施設、家庭",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "運動会応援キットを1,040名の園児に配布（時点は本文に明記なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002407.000051316.html",
+     "title": "どんちゃんと、どーん！どーん！おともだちプロジェクト本格始動",
+     "published": "2026-11-26",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12892"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存施設の海外出店",
+   "company_code": "7832",
+   "entity": "株式会社バンダイナムコエクスペリエンス",
+   "parent": "バンダイナムコホールディングス（7832）",
+   "entity_type": "子会社",
+   "business_name": "CRAYON SHINCHAN YUME PARK（香港）",
+   "category": "新サービス",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-09",
+   "paid": "有料（料金非公表）",
+   "price": "",
+   "numbers": "国内4店舗展開（2022年2月開始）",
+   "hints": "キャラクターIPのインドアプレイグラウンドの初の海外出店",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バンダイナムコエクスペリエンス",
+    "url": "",
+    "location": "日本、香港",
+    "summary": "「クレヨンしんちゃん オラの あそべるゆめぱ～く」の初の海外店舗を香港の屯門市広場に開業（現地法人NEALが運営）",
+    "assets": "国内で培ったキャラクター体験施設の企画・開発ノウハウ、『クレヨンしんちゃん』のIP",
+    "customer": "生後6か月から12歳の子どもと親",
+    "problem": "",
+    "value": "",
+    "features": "<1.キャラクターの遊具空間>\nトランポリンや滑り台などの遊具を導入する。",
+    "uniqueness": "",
+    "trafic": "国内4店舗（2022年2月開始）。海外店舗は開業前"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000557.000159118.html",
+     "title": "香港へ「クレヨンしんちゃん オラの あそべるゆめぱ～く」初の海外展開",
+     "published": "2026-11-30",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12895"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "CSR的な取り組み",
+   "company_code": "7832",
+   "entity": "株式会社バンダイナムコエンターテインメント",
+   "parent": "バンダイナムコホールディングス（7832）",
+   "entity_type": "子会社",
+   "business_name": "PAC-MAN PLAY！for the Future",
+   "category": "その他",
+   "stage": "提供中",
+   "launch_date": "2026-12-01",
+   "paid": "無料",
+   "price": "",
+   "numbers": "",
+   "hints": "IPを使った社会貢献アクション（渋谷区クリーンアップへの協力）",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社バンダイナムコエンターテインメント",
+    "url": "bandainamcoent.co.jp/sustainability/pacman-project",
+    "location": "日本",
+    "summary": "「PAC-MAN」を活用し、パートナーと連携して笑顔あふれる未来をつくるアクションを展開するプロジェクト（第一弾は渋谷区主催のクリーンアップ施策への協力）",
+    "assets": "「PAC-MAN」IP",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002414.000051316.html",
+     "title": "「PAC-MAN」を活用したアクション「PAC-MAN PLAY！for the Future」を始動",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12908"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存商品の納期短縮",
+   "company_code": "7836",
+   "entity": "アビックス株式会社",
+   "parent": "アビックス（7836）",
+   "entity_type": "自社",
+   "business_name": "LEDビジョン「即納モデル」",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2026-11-05",
+   "paid": "有料（料金非公表）",
+   "price": "お問い合わせください",
+   "numbers": "",
+   "hints": "LEDビジョンを順次入荷し最短3日から納品する体制（納期の短縮）",
+   "note": "",
+   "final": {
+    "organization_name": "アビックス株式会社",
+    "url": "avix.co.jp",
+    "location": "日本",
+    "summary": "通常約3か月かかるLEDビジョンの納期を、計画的な順次入荷により最短3日からに短縮する「即納モデル」",
+    "assets": "LEDビジョンの調達・在庫の仕組み、新橋ショールーム",
+    "customer": "店舗・施設のオープン・リニューアル、イベント、急な入れ替えが必要な法人",
+    "problem": "受注後の生産・輸送・検査で約3か月かかり、日程が決まった案件に間に合わない",
+    "value": "最短3日から導入できる",
+    "features": "<1.即納体制>\n製品を順次入荷して出荷準備に入れる状態を維持する。",
+    "uniqueness": "",
+    "trafic": "非公表（受付開始直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000073.000017900.html",
+     "title": "LEDビジョン「即納モデル」の受付を開始",
+     "published": "2026-11-05",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R12948"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "単発の出版プロジェクト",
+   "company_code": "7849",
+   "entity": "スターツ出版株式会社",
+   "parent": "スターツ出版（7849）",
+   "entity_type": "自社",
+   "business_name": "読者編集部（神永学×スターツ出版文庫）",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-04",
+   "paid": "無料",
+   "price": "",
+   "numbers": "読者編集者3名を選出",
+   "hints": "読者が企画・編集に参加する出版企画",
+   "note": "",
+   "final": {
+    "organization_name": "スターツ出版株式会社",
+    "url": "novema.jp",
+    "location": "日本",
+    "summary": "小説サイト「ノベマ!」で募集した読者3名が、作家神永学氏とともに企画・編集・販促に参加し、2027年秋頃刊行予定の新作をつくるプロジェクト",
+    "assets": "小説サイト「ノベマ!」、スターツ出版文庫、神永学氏のYouTubeチャンネル",
+    "customer": "10〜20代を中心とした読者",
+    "problem": "",
+    "value": "",
+    "features": "<1.読者編集会議の配信>\n月1回の編集会議をYouTubeで配信する。",
+    "uniqueness": "",
+    "trafic": "読者編集者3名を選出"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002298.000000607.html",
+     "title": "神永学×スターツ出版文庫「読者編集部」始動",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13002"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存ガチャ事業の海外出店",
+   "company_code": "7867",
+   "entity": "株式会社タカラトミーアーツ",
+   "parent": "タカラトミー（7867）",
+   "entity_type": "共同",
+   "business_name": "Kiddleton×Gacha",
+   "category": "新規事業・新会社",
+   "stage": "提供開始予定",
+   "launch_date": "2026-11-13",
+   "paid": "有料（料金非公表）",
+   "price": "",
+   "numbers": "北米のガチャ設置100拠点以上（2026年9月現在）",
+   "hints": "GENDAグループ会社と北米で初のガチャ専門店を出店",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社タカラトミーアーツ（Kiddleton US, LLCと共同）",
+    "url": "",
+    "location": "米国（フロリダ州）",
+    "summary": "北米フロリダ州オーランドのH Mart内に、260面のガチャマシンを並べるKiddletonブランド初のガチャ専門店を開店",
+    "assets": "「Gacha」ブランドのカプセルトイ製品、GENDAグループのKiddleton US運営基盤",
+    "customer": "北米の来店客",
+    "problem": "",
+    "value": "",
+    "features": "<1.ガチャ専門店>\n約56㎡の店内に260面のガチャマシンを設置する。",
+    "uniqueness": "",
+    "trafic": "北米でのガチャ設置100拠点以上（2026年9月現在、協業開始は2025年11月）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000367.000009185.html",
+     "title": "初のガチャ専門店「Kiddleton×Gacha」北米フロリダに誕生",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13009"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "海外子会社設立で課金・仕組みの具体なし",
+   "company_code": "7868",
+   "entity": "CAREEWAY Pte. Ltd.",
+   "parent": "広済堂ホールディングス（7868）",
+   "entity_type": "子会社",
+   "business_name": "CAREEWAY（AI教育アプリ「GWAP」）",
+   "category": "新規事業・新会社",
+   "stage": "提供開始予定",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "海外人材事業の中核拠点としてシンガポール子会社を設立",
+   "note": "",
+   "final": {
+    "organization_name": "CAREEWAY Pte. Ltd.",
+    "url": "",
+    "location": "日本、シンガポール",
+    "summary": "広済堂ホールディングスが海外人材事業の中核拠点としてシンガポールに設立した現地法人で、AI教育アプリ「GWAP」による外国人の育成・採用・定着支援を展開する",
+    "assets": "海外人材事業、独自の可視化AI教育コンテンツ",
+    "customer": "外国人材と受け入れ企業",
+    "problem": "",
+    "value": "",
+    "features": "<1.AI教育アプリ「GWAP」>\n日本語学習・スピーキング評価・職種別研修・多言語コミュニケーション支援を提供する。",
+    "uniqueness": "",
+    "trafic": "非公表（設立直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000223.000002816.html",
+     "title": "海外事業法人「CAREEWAY Pte. Ltd.」を設立",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13035"
+   ],
+   "collect": false,
+   "fit": "低",
+   "fit_reason": "上場企業レックとは別会社（未上場）",
+   "company_code": "7874",
+   "entity": "レック・テクノロジー・コンサルティング株式会社",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "OSモダナイゼーション検証ラボ",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-12-01",
+   "paid": "有料（料金あり）",
+   "price": "100万円～／80万円～（税別）",
+   "numbers": "",
+   "hints": "",
+   "note": "上場企業レック（7874）とは別会社（PR TIMES上「未上場」の独立系ITインフラ企業）",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000014.000187608.html",
+     "title": "企業の古いサーバーOSをスムーズに更新するサービス開始",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13077"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "実証のみ",
+   "company_code": "7911",
+   "entity": "TOPPAN株式会社",
+   "parent": "TOPPANホールディングス（7911）",
+   "entity_type": "子会社",
+   "business_name": "分散鍵管理スキーム（BitGoとの実証）",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "実証期間2026年8月〜10月",
+   "hints": "デジタル資産の秘密鍵の3者分散管理＋vLEI法人確認の実証",
+   "note": "",
+   "final": {
+    "organization_name": "TOPPAN株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "カード発行事業で培った秘密鍵管理の環境・ノウハウとBitGoの運用管理ノウハウを組み合わせ、デジタル資産の秘密鍵を顧客・TOPPAN・BitGoの3か所で分散管理する実証",
+    "assets": "カード発行事業の秘密鍵管理環境・運用ノウハウ、vLEI発行サービス「vLEI-Gateway」",
+    "customer": "デジタル資産を管理する法人",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証実験のみ）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002022.000033034.html",
+     "title": "TOPPANとBitGo、分散鍵管理スキームの実証実験を実施",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13082"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "実証のみ",
+   "company_code": "7911",
+   "entity": "TOPPAN株式会社",
+   "parent": "TOPPANホールディングス（7911）",
+   "entity_type": "子会社",
+   "business_name": "vLEIとDPP発行基盤の連携実証（K4SECURITY）",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "実証期間2026年6月29日〜11月6日",
+   "hints": "vLEIをK4SECURITYのDPP基盤に連携した企業身元検証の実証",
+   "note": "",
+   "final": {
+    "organization_name": "TOPPAN株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "法人デジタル証明書vLEIとK4SECURITYのDPP発行基盤「KSPTS」を連携し、DPPに企業の身元を偽造・改ざんできない形で格納する実証",
+    "assets": "vLEI発行サービス",
+    "customer": "EUへ製品を輸出する企業",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証実験のみ）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002024.000033034.html",
+     "title": "TOPPANとK4SECURITY、DPP対応に向けた企業の身元検証の実証実験を実施",
+     "published": "2026-11-17",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13086"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "実証のみ",
+   "company_code": "7911",
+   "entity": "TOPPAN株式会社",
+   "parent": "TOPPANホールディングス（7911）",
+   "entity_type": "共同",
+   "business_name": "冷凍食品包装回収プロジェクト「ごちそうさまの、その先に。」ステップ2",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-11",
+   "paid": "不明",
+   "price": "",
+   "numbers": "2024年10月開始、5社で実施",
+   "hints": "余剰フィルムをポリエチレン袋にリサイクルする実証",
+   "note": "",
+   "final": {
+    "organization_name": "TOPPAN株式会社（アミタ、イトーヨーカ堂、ニチレイフーズ、日清製粉ウェルナと共同）",
+    "url": "",
+    "location": "日本",
+    "summary": "ニチレイフーズと日清製粉ウェルナの工場で出る余剰フィルムを、自社内で使うポリエチレン袋にリサイクルするクローズドループ型の実証",
+    "assets": "TOPPANのリサイクル技術、アミタの企業間連携・資源循環スキーム構築",
+    "customer": "食品メーカー",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表（実証実験のみ）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000002026.000033034.html",
+     "title": "冷凍食品包装フィルムをポリエチレン袋にリサイクルする実証実験を開始",
+     "published": "2026-11-26",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13149"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "店舗の出店・改装",
+   "company_code": "7938",
+   "entity": "株式会社リーガルコーポレーション",
+   "parent": "リーガルコーポレーション（7938）",
+   "entity_type": "自社",
+   "business_name": "R+ PLUS REGAL CORPORATION イオンモール伊達店",
+   "category": "新規事業・新会社",
+   "stage": "提供中",
+   "launch_date": "2026-11-27",
+   "paid": "有料（料金あり）",
+   "price": "特別カラースニーカー48,400円（税込）",
+   "numbers": "",
+   "hints": "既存店舗の新業態への転換出店",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社リーガルコーポレーション",
+    "url": "regal.co.jp",
+    "location": "日本",
+    "summary": "REGAL SHOES福島店を移転・刷新し、紳士靴・婦人靴・シューケア・バッグ・革小物を扱う新業態として開店",
+    "assets": "REGAL・KENFORD等の自社ブランド、Clarks等の取扱ブランド",
+    "customer": "靴・革小物の購入者",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "非公表"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000206.000023397.html",
+     "title": "『R+ PLUS REGAL CORPORATION イオンモール伊達店』オープン",
+     "published": "2026-11-27",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R13184"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "共同開発の技術発表（発売はラムダシステムズ）",
+   "company_code": "7951",
+   "entity": "ヤマハ株式会社",
+   "parent": "ヤマハ（7951）",
+   "entity_type": "共同",
+   "business_name": "同時翻訳テロッパー（ラムダシステムズ共同開発）",
+   "category": "提携・共同開発",
+   "stage": "提供開始予定",
+   "launch_date": "2027-03",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "「スマホでレシーバー」の音声認識・翻訳機能をテロップシステムと連携",
+   "note": "発売はラムダシステムズ（2027年春予定）",
+   "final": {
+    "organization_name": "ヤマハ株式会社（ラムダシステムズと共同開発）",
+    "url": "",
+    "location": "日本",
+    "summary": "ヤマハの音声認識・自動翻訳機能とラムダシステムズのテロップ自動作画・送出を連携し、ローカル環境で日英のテロップを自動生成するシステム",
+    "assets": "SoundUD技術を用いた「スマホでレシーバー」の音声認識・自動翻訳機能",
+    "customer": "イベント・映像配信の運営者、放送・映像関連業務",
+    "problem": "",
+    "value": "",
+    "features": "<1.日英のテロップ自動生成>\n音声認識・自動翻訳の結果からテロップを自動作成する。\n\n<2.ローカル運用>\nインターネット接続なしで動作する。",
+    "uniqueness": "",
+    "trafic": "非公表（2027年春発売予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001219.000010701.html",
+     "title": "「同時翻訳テロッパー」を共同開発",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}
