@@ -1,6 +1,6 @@
 {
- "total": 277,
- "dropped_by_rule": 136,
- "to_screen": 141,
- "batches": 3
+ "total": 489,
+ "dropped_by_rule": 164,
+ "to_screen": 325,
+ "batches": 6
 }
