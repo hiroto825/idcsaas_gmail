@@ -11,6 +11,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 from common import load_json, DATA, ROOT
 from dedupe import dedupe
+import skeleton
 
 args = dict(zip(sys.argv[1::2], sys.argv[2::2]))
 run = args["--run"]
@@ -25,7 +26,7 @@ screen = {r["id"]: r for r in load_json(os.path.join(run_dir, "screen_result.jso
 recs = []
 for p in sorted(glob.glob(os.path.join(run_dir, "collect_output_*.json"))):
     recs += load_json(p, {}).get("records", [])
-got = dedupe([r for r in recs if r.get("collect", True)])
+got = skeleton.apply(run_dir, dedupe([r for r in recs if r.get("collect", True)]))
 dropped = [r for r in recs if not r.get("collect", True)]
 done_ids = {i for r in recs for i in r.get("release_ids", [])}
 drop_ids = {i: r.get("note", "") for r in dropped for i in r.get("release_ids", [])}
@@ -33,7 +34,7 @@ CAT_ORDER = ["新規事業・新会社", "新サービス", "新商品", "実証
 FIT = {"高": 0, "中": 1, "低": 2}
 got.sort(key=lambda r: (FIT.get(r.get("fit"), 3), CAT_ORDER.index(r.get("category")) if r.get("category") in CAT_ORDER else 99, r.get("company_code", "")))
 REQ = ["organization_name", "url", "location", "summary", "assets", "customer", "problem", "value", "features", "uniqueness", "trafic"]
-missing = lambda r: [k for k in REQ if not str((r.get("final") or {}).get(k) or "").strip()]
+missing = lambda r: [k for k in REQ if not str((r.get("final") or {}).get(k) or "").strip()] + (["骨子B（特定不可）"] if str(r.get("skeleton", "")).startswith("B") else [])
 fin = [r for r in got if r.get("fit") in ("高", "中") and not missing(r)]
 
 

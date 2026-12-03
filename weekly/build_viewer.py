@@ -6,6 +6,7 @@ Output: weekly/output/viewer_<run>.html  (template: weekly/html/viewer_template.
 import os, sys, glob, json
 from common import load_json, DATA, ROOT
 from dedupe import dedupe
+import skeleton
 
 args = dict(zip(sys.argv[1::2], sys.argv[2::2]))
 run = args["--run"]
@@ -22,7 +23,7 @@ data = {
     "period": relj.get("period"),
     "collected_at": relj.get("collected_at"),
     "feeds": relj.get("n_prtimes_feeds"),
-    "records": dedupe([r for r in recs if r.get("collect", True)]),
+    "records": skeleton.apply(run_dir, dedupe([r for r in recs if r.get("collect", True)])),
     "releases": [
         {"id": r["id"], "src": r["source"], "code": r["code"], "co": r["company"], "date": r["date"],
          "title": r["title"], "url": r["url"],
