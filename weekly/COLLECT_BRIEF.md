@@ -10,7 +10,10 @@
 
 ## 手順
 1. 本文を開く: `python3 /home/user/idcsaas_gmail/scripts/fetch_text.py <URL> 15000`（開けなければ title/summary だけで書き、`note` にその旨）
-2. 本文から事業の情報を抜き出す。追加ページ・検索はしない（速さ優先）
+2. 本文から事業の情報を抜き出す
+   - `fit` が高・中になりそうなものは、`final` の全項目（とくに url・trafic・value）を埋めるために、
+     公式のサービスページや同社の過去リリースを **1件あたり3ページまで** fetch_text.py で追加で開いてよい。WebSearch は1件あたり1回まで
+   - `fit` が低のものは追加ページを開かない
 3. 同じ事業が同じバッチ内に複数あれば 1 件に統合し、`release_ids` に全 id を入れる
 4. `fit` を付ける
    - **高**: お手本と同じタイプ。自社資産の別用途転用、または売り方・課金・取引の仕組みの変更が本文から具体的に言え、サービスとして提供（予定）
@@ -44,7 +47,8 @@
   "final": {
     "organization_name": "", "url": "", "location": "日本",
     "summary": "", "assets": "", "customer": "", "problem": "", "value": "",
-    "features": "<1.〇〇機能>\n説明\n\n<2.〇〇>\n説明", "uniqueness": ""
+    "features": "<1.〇〇機能>\n説明\n\n<2.〇〇>\n説明", "uniqueness": "",
+    "trafic": "売上・ユーザー数・会員数・導入社数・拠点数・利用回数・DL数などの実績値を時点付きで（例: 会員数33万人超（2026年4月時点）、提携施設475施設（2026年4月時点））"
   },
   "sources": [{"id": 1, "url": "", "title": "", "published": "YYYY-MM-DD", "body_read": true}]
  }
@@ -52,6 +56,8 @@
 ```
 
 `final` は IDC マスター形式（⑦最終整形）の値。**全レコードで埋める**（本文に情報がない項目は空欄。推測で埋めない）。
+⑦には **organization_name・url・location・summary・assets・customer・problem・value・features・uniqueness・trafic が1つでも空のレコードは出力されない**。
+高・中のものは追加ページで埋める努力をすること。trafic は実績値のみ（目標・計画値・市場規模は不可。ない場合は空欄）。
 書き方の例は `/home/user/idcsaas_gmail/data/pilot50/final_format.json`。features は 2〜4 個。uniqueness は「従来は〜。〇〇は〜にした。」の形で、本文から言える範囲で。
 
 ## 厳守

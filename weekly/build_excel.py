@@ -31,7 +31,9 @@ drop_ids = {i: r.get("note", "") for r in dropped for i in r.get("release_ids", 
 CAT_ORDER = ["新規事業・新会社", "新サービス", "新商品", "実証・PoC", "提携・共同開発", "実績・続報", "機能追加・リニューアル", "その他"]
 FIT = {"高": 0, "中": 1, "低": 2}
 got.sort(key=lambda r: (FIT.get(r.get("fit"), 3), CAT_ORDER.index(r.get("category")) if r.get("category") in CAT_ORDER else 99, r.get("company_code", "")))
-fin = [r for r in got if r.get("fit") in ("高", "中")]
+REQ = ["organization_name", "url", "location", "summary", "assets", "customer", "problem", "value", "features", "uniqueness", "trafic"]
+missing = lambda r: [k for k in REQ if not str((r.get("final") or {}).get(k) or "").strip()]
+fin = [r for r in got if r.get("fit") in ("高", "中") and not missing(r)]
 
 
 def sheet(ws, header, rows, widths=None, freeze="B2"):
@@ -60,7 +62,7 @@ premise = [
                "または売り方・課金の仕組みを変えた新規事業を狙って収集。各事業に「適合度」（高・中・低）を付けた。"
                "IDC 収録基準（有料実績・A/B）の厳密な判定はしていない。"),
     ("適合度", "高＝お手本と同じタイプと本文から言える／中＝新しい事業だが仕組みの新しさが弱い・発表段階・続報／低＝新商品・機能追加など。"
-             "⑦最終整形には高・中のみ載せる。"),
+             "⑦最終整形には高・中のうち、必須項目（組織名・URL・概要・資産・顧客・課題・価値・機能・独自性・trafic）がすべて埋まったものだけを載せる。"),
     ("情報源", "TDnet（適時開示・全上場企業）＋ PR TIMES（上場企業と名前が一致した企業アカウントの RSS）。"
              "企業サイトのみの発表、別名の子会社アカウントは取りこぼす可能性がある。"),
     ("処理の流れ", "①全リリース収集（プログラム）→ ②ルールで決算・人事等を除外 → ③AI 一次選別（Haiku） → "
@@ -84,23 +86,27 @@ summary = [
     ("　段階別", " / ".join(f"{k} {v}" for k, v in stg.most_common())),
     ("　有料かどうか", " / ".join(f"{k} {v}" for k, v in paid.most_common())),
     ("本文確認後に対象外", len(dropped)),
+    ("⑦最終整形に出力（高・中で項目がすべて埋まったもの）", len(fin)),
+    ("　高・中だが項目の穴で⑦に出さなかった", sum(1 for r in got if r.get("fit") in ("高", "中") and missing(r))),
 ]
 sheet(ws, ["項目", "値"], summary, {1: 36, 2: 90})
 
-HDR2 = ["適合度", "適合の理由", "分類", "段階", "コード", "事業主体", "親会社", "区分", "事業・サービス名", "概要", "提供開始", "有料", "料金",
-        "数値実績", "IDC基準の手がかり", "顧客", "課題", "提供価値", "活用資産", "出典"]
+HDR2 = ["適合度", "⑦出力", "空欄の項目", "適合の理由", "分類", "段階", "コード", "事業主体", "親会社", "区分", "事業・サービス名", "概要", "提供開始", "有料", "料金",
+        "trafic（実績値）", "IDC基準の手がかり", "顧客", "課題", "提供価値", "活用資産", "出典"]
 
 
 def row(r):
     f = r.get("final") or {}
     src = "\n".join(f"{s.get('title','')} ({s.get('published','')}) {s.get('url','')}" for s in r.get("sources", []))
-    return [r.get("fit"), r.get("fit_reason"), r.get("category"), r.get("stage"), r.get("company_code"), r.get("entity"), r.get("parent"), r.get("entity_type"),
-            r.get("business_name"), f.get("summary"), r.get("launch_date"), r.get("paid"), r.get("price"), r.get("numbers"),
+    ms = missing(r)
+    out7 = "○" if r.get("fit") in ("高", "中") and not ms else "—"
+    return [r.get("fit"), out7, "、".join(ms), r.get("fit_reason"), r.get("category"), r.get("stage"), r.get("company_code"), r.get("entity"), r.get("parent"), r.get("entity_type"),
+            r.get("business_name"), f.get("summary"), r.get("launch_date"), r.get("paid"), r.get("price"), f.get("trafic") or r.get("numbers"),
             r.get("hints"), f.get("customer"), f.get("problem"), f.get("value"), f.get("assets"), src]
 
 
-W = {i: 28 for i in range(1, 21)}; W.update({1: 8, 2: 36, 3: 14, 4: 12, 5: 7, 8: 9, 11: 12, 12: 14, 10: 50, 20: 60})
-sheet(wb.create_sheet("②収集一覧"), HDR2, [row(r) for r in got], W, "J2")
+W = {i: 28 for i in range(1, 23)}; W.update({1: 8, 2: 7, 3: 22, 4: 36, 5: 14, 6: 12, 7: 7, 10: 9, 13: 12, 14: 14, 12: 50, 22: 60})
+sheet(wb.create_sheet("②収集一覧"), HDR2, [row(r) for r in got], W, "L2")
 
 rows = []
 for r in rel:
@@ -118,8 +124,8 @@ FINAL_COLS = ["master_id", "organization_name", "url", "location", "summary", "f
               "funding_amount", "investors", "business_model", "industry", "trend", "service_model", "target1_gender",
               "target1_age", "target2_gender", "target2_age", "target1_industry", "target1_department",
               "target2_industry", "target2_department", "skills", "assets", "description", "customer", "problem",
-              "value", "features", "uniqueness"]
-wide = ("summary", "assets", "customer", "problem", "value", "features", "uniqueness")
+              "value", "features", "uniqueness", "trafic"]
+wide = ("summary", "assets", "customer", "problem", "value", "features", "uniqueness", "trafic")
 sheet(wb.create_sheet("⑦最終整形"), FINAL_COLS, [[(r.get("final") or {}).get(k, "") for k in FINAL_COLS] for r in fin],
       {i: (60 if k in wide else 16) for i, k in enumerate(FINAL_COLS, 1)}, "C2")
 
