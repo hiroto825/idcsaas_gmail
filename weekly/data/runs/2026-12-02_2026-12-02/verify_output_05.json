@@ -1,0 +1,107 @@
+{
+ "batch": "05",
+ "cases": [
+  {
+   "company_code": "441A",
+   "entity": "NE株式会社",
+   "parent": "なし（東証グロース上場・441A）",
+   "entity_type": "自社",
+   "business_name": "NE STUDIO MCP",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "2026-12-02（提供開始日と本文に記載）",
+   "target_customer_problem": "ネクストエンジン利用のEC事業者。複数画面を行き来する受注・在庫処理に時間がかかる",
+   "offering_value": "ChatGPT/Claude等から受注・商品・在庫の参照・更新、独自アプリ作成をAI対話で行える",
+   "revenue_model": "参照のみは月1,000回・3GBまで無料。更新・送信・アプリ稼働の月は月額5,000円（税抜）から、利用回数に応じ追加料金。アプリ作成は開発チケット1本5,000円",
+   "origin_assets": "既存SaaS「ネクストエンジン」およびNE STUDIO（2026年5月API刷新、6月MCPサーバーβ版の延長）",
+   "paid_evidence": "料金体系は本文に記載（出典1）。ただし有料契約数は未確認",
+   "scalability": "ネクストエンジン利用企業全般に共通提供（本文より）",
+   "ingenuity": "既存SaaSへのAI接続（MCP）インターフェース追加であり、新規事業としての従来比の変化は限定的（評価）",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "事業単体の実績数値は本文に無し（契約社数6,700社超はネクストエンジン全体）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "非該当",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "AI連携の追加で、本文上は支払者・提供構造の変更等は確認できない",
+    "effect": ""
+   },
+   "reason": "既存SaaS（ネクストエンジン／NE STUDIO）に対するAI接続機能（MCP）の追加であり、基準の対象外「単なるAI導入・機能追加」に該当。本文中に別事業としての新規性やA/Bの根拠なし。",
+   "facts_confirmed": "2026-12-02提供開始。ChatGPT/Claude/Claude Code/Codex対応。料金は上記。2026年5月API刷新、6月MCPβ版提供の経緯。",
+   "todo": "",
+   "current_status": "提供中",
+   "service_url": "https://next-engine.net/lp/ne-studio-mcp/（本文記載のURL。未閲覧）",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000072.000125456.html",
+     "title": "NE、ChatGPTやClaudeからネクストエンジンを使える「NE STUDIO MCP」を提供開始",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "提供開始日、機能、料金、既存SaaSの拡張であること"
+    }
+   ],
+   "fact_vs_inference_note": "「機能追加に当たる」「新規性は限定的」は評価（推論）。",
+   "release_ids": [
+    "R00196"
+   ],
+   "final": null
+  },
+  {
+   "company_code": "7422",
+   "entity": "東邦レマック株式会社（子会社3社は名称未定）",
+   "parent": "東邦レマック 7422",
+   "entity_type": "子会社",
+   "business_name": "不動産・再生可能エネルギー・障害福祉の子会社3社設立",
+   "verdict": "除外",
+   "region": "日本",
+   "launch_date": "設立予定2026-12-21（事業開始は未確認）",
+   "target_customer_problem": "未確認",
+   "offering_value": "未確認",
+   "revenue_model": "未確認",
+   "origin_assets": "未確認",
+   "paid_evidence": "なし（本文に商品・料金の記載なし）",
+   "scalability": "未確認",
+   "ingenuity": "未確認",
+   "A": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "evidence": "事業単体の実績数値は本文に無し（契約社数6,700社超はネクストエンジン全体）",
+    "period": ""
+   },
+   "B": {
+    "judgement": "未確認",
+    "viewpoint": "",
+    "comparison": "",
+    "difference": "",
+    "effect": ""
+   },
+   "reason": "会社設立（予定）のみの発表で、具体的な商品・サービス、有料提供の根拠が無い。基準の対象外「会社設立のみ」に該当。",
+   "facts_confirmed": "2026-12-02取締役会決議で100%子会社3社（不動産、再エネ、障害福祉）を2026-12-21設立予定。目的は事業ごとの責任と収支の明確化。",
+   "todo": "",
+   "current_status": "未確認",
+   "service_url": "",
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261202590680.pdf",
+     "title": "子会社の設立に関するお知らせ",
+     "published": "2026-12-02",
+     "in_period_2026": true,
+     "body_read": true,
+     "supports": "設立予定・事業内容・目的"
+    }
+   ],
+   "fact_vs_inference_note": "事実のみ。",
+   "release_ids": [
+    "R00243"
+   ],
+   "final": null
+  }
+ ]
+}
