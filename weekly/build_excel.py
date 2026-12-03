@@ -10,6 +10,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 from common import load_json, DATA, ROOT
+from dedupe import dedupe
 
 args = dict(zip(sys.argv[1::2], sys.argv[2::2]))
 run = args["--run"]
@@ -24,7 +25,7 @@ screen = {r["id"]: r for r in load_json(os.path.join(run_dir, "screen_result.jso
 recs = []
 for p in sorted(glob.glob(os.path.join(run_dir, "collect_output_*.json"))):
     recs += load_json(p, {}).get("records", [])
-got = [r for r in recs if r.get("collect", True)]
+got = dedupe([r for r in recs if r.get("collect", True)])
 dropped = [r for r in recs if not r.get("collect", True)]
 done_ids = {i for r in recs for i in r.get("release_ids", [])}
 drop_ids = {i: r.get("note", "") for r in dropped for i in r.get("release_ids", [])}
