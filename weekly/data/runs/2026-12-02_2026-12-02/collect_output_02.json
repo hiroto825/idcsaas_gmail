@@ -1,184 +1,184 @@
 {
- "batch": "02",
- "records": [
-  {
-   "release_ids": [
-    "R00061"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "音声AI技術をオンプレAI基盤の月額提供へ。ただし提供開始前で仕組みは弱い",
-   "company_code": "265A",
-   "entity": "Hmcomm株式会社",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "Voice AI Agent Platform ZBOX",
-   "category": "新サービス",
-   "stage": "提供開始予定",
-   "launch_date": "2026年12月中旬以降（技術検証完了が前提）",
-   "paid": "有料（料金あり）",
-   "price": "月額利用料98,000円〜（税別・予定）。初期導入費用・ハードウェア費用・保守運用支援費用は個別見積",
-   "numbers": "",
-   "hints": "自社の音声AI・AI Agent技術をQNAP機器上のオンプレ基盤として月額ライセンス提供＝売り方の変更候補／導入実績なし・提供前",
-   "note": "",
-   "final": {
-    "organization_name": "Hmcomm株式会社",
-    "url": "hmcom.co.jp",
-    "location": "日本",
-    "summary": "自社の音声AI・AI Agent技術(VAAP)をQNAP社のAI実行基盤上に載せ、企業内で動かせるオンプレミスAI基盤として月額ライセンスで提供する事業",
-    "assets": "音声AI・AI Agent技術「Voice AI Agent Platform（VAAP）」、QNAP社のデータ管理・AI実行基盤との協業",
-    "customer": "外部クラウドへのデータ送信に制約がある金融機関、大企業、官公庁、製造業・管理部門・コンタクトセンター等",
-    "problem": "機密文書や顧客情報などをAIで活用したいが、外部クラウドへ送信できない業務があり、クラウドAPIの従量費も予見しにくい",
-    "value": "企業内でAIを実行でき、データの処理場所・アクセス権限・AIに許可する操作を自社で管理できる。日常的なAI処理をローカル実行することでAI運用コストの低減を目指す",
-    "features": "<1.企業内データを活用するAI>\n社内文書を参照した検索・回答、音声認識・要約、会議記録の保存・検索などを想定。\n\n<2.業務に応じたAI Agentの管理>\n業務に必要なアクセス権限、重要操作の承認、操作履歴の監査をVAAP側で設計し、AI Agentに許可する操作範囲を定める。\n\n<3.導入から継続利用までの支援>\n対象業務の選定、環境構築、AI Agentの設定、既存システム連携、導入後の運用支援を組み合わせる。",
-    "uniqueness": "従来、VAAPは当社の技術として提供されており、企業内での実行環境は限られていた。ZBOXではQNAP社の機器上で実行する基盤とし、月額利用料＋保守・運用支援料による継続課金の形にする（本文より。提供開始は技術検証の完了が前提）。",
-    "trafic": ""
-   },
-   "sources": [
+  "batch": "02",
+  "records": [
     {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000247.000033941.html",
-     "title": "Ｈｍｃｏｍｍ、QNAP製品を活用した企業向けAI基盤 Voice AI Agent Platform ZBOX月額9万8千円から提供予定",
-     "published": "2026-12-02",
-     "body_read": true
+      "release_ids": [
+        "R00061"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "音声AI技術をオンプレAI基盤の月額提供へ。ただし提供開始前で仕組みは弱い",
+      "company_code": "265A",
+      "entity": "Hmcomm株式会社",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "Voice AI Agent Platform ZBOX",
+      "category": "新サービス",
+      "stage": "提供開始予定",
+      "launch_date": "2026年12月中旬以降（技術検証完了が前提）",
+      "paid": "有料（料金あり）",
+      "price": "月額利用料98,000円〜（税別・予定）。初期導入費用・ハードウェア費用・保守運用支援費用は個別見積",
+      "numbers": "",
+      "hints": "自社の音声AI・AI Agent技術をQNAP機器上のオンプレ基盤として月額ライセンス提供＝売り方の変更候補／導入実績なし・提供前",
+      "note": "",
+      "final": {
+        "organization_name": "Hmcomm株式会社",
+        "url": "hmcom.co.jp",
+        "location": "日本",
+        "summary": "自社の音声AI・AI Agent技術(VAAP)をQNAP社のAI実行基盤上に載せ、企業内で動かせるオンプレミスAI基盤として月額ライセンスで提供する事業",
+        "assets": "音声AI・AI Agent技術「Voice AI Agent Platform（VAAP）」、QNAP社のデータ管理・AI実行基盤との協業",
+        "customer": "外部クラウドへのデータ送信に制約がある金融機関、大企業、官公庁、製造業・管理部門・コンタクトセンター等",
+        "problem": "機密文書や顧客情報などをAIで活用したいが、外部クラウドへ送信できない業務があり、クラウドAPIの従量費も予見しにくい",
+        "value": "企業内でAIを実行でき、データの処理場所・アクセス権限・AIに許可する操作を自社で管理できる。日常的なAI処理をローカル実行することでAI運用コストの低減を目指す",
+        "features": "<1.企業内データを活用するAI>\n社内文書を参照した検索・回答、音声認識・要約、会議記録の保存・検索などを想定。\n\n<2.業務に応じたAI Agentの管理>\n業務に必要なアクセス権限、重要操作の承認、操作履歴の監査をVAAP側で設計し、AI Agentに許可する操作範囲を定める。\n\n<3.導入から継続利用までの支援>\n対象業務の選定、環境構築、AI Agentの設定、既存システム連携、導入後の運用支援を組み合わせる。",
+        "uniqueness": "従来、VAAPは当社の技術として提供されており、企業内での実行環境は限られていた。ZBOXではQNAP社の機器上で実行する基盤とし、月額利用料＋保守・運用支援料による継続課金の形にする（本文より。提供開始は技術検証の完了が前提）。",
+        "trafic": ""
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000247.000033941.html",
+          "title": "Ｈｍｃｏｍｍ、QNAP製品を活用した企業向けAI基盤 Voice AI Agent Platform ZBOX月額9万8千円から提供予定",
+          "published": "2026-12-02",
+          "body_read": true
+        },
+        {
+          "id": 2,
+          "url": "https://hmcom.co.jp",
+          "title": "音とAIで新しい価値を創る Hmcomm株式会社",
+          "published": "",
+          "body_read": true
+        }
+      ]
     },
     {
-     "id": 2,
-     "url": "https://hmcom.co.jp",
-     "title": "音とAIで新しい価値を創る Hmcomm株式会社",
-     "published": "",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R00078"
-   ],
-   "collect": true,
-   "fit": "中",
-   "fit_reason": "電力データAI(NILM)を需給調整DRに転用。成長戦略説明で新規性は本文から弱い",
-   "company_code": "281A",
-   "entity": "インフォメティス株式会社",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "BridgeLAB DR（需要側調整力事業）",
-   "category": "実績・続報",
-   "stage": "提供中",
-   "launch_date": "",
-   "paid": "不明",
-   "price": "",
-   "numbers": "BridgeLAB DR 累計申込社数30社超（本文。時点は本文の記載を要確認）",
-   "hints": "NILM技術を省エネから需給調整市場(DR)へ展開＝別用途転用候補／既存事業の続報・成長戦略説明で有料根拠は不明",
-   "note": "追加ページは未取得（成長戦略の説明リリースのため）",
-   "final": {
-    "organization_name": "インフォメティス株式会社",
-    "url": "https://www.informetis.com/",
-    "location": "日本",
-    "summary": "電力データから機器ごとの使われ方を読み解くAI(NILM)を核に、需要側から電力の調整力を生み出すDRプラットフォーム「BridgeLAB DR」を展開する事業",
-    "assets": "独自AI技術NILM、需要予測・需要家コミュニケーション・機器制御技術、東京電力グループとの合弁会社エナジーゲートウェイを軸とする大手電力会社5社との協業",
-    "customer": "電力会社（旧一般電気事業者）および電力の需要家",
-    "problem": "AI・データセンター等で電力需要が増え、瞬間の需給バランスを調整する調整力が不足する",
-    "value": "需要側のリソースを動員して調整力を生み出し、需給調整を支える",
-    "features": "",
-    "uniqueness": "",
-    "trafic": ""
-   },
-   "sources": [
+      "release_ids": [
+        "R00078"
+      ],
+      "collect": true,
+      "fit": "中",
+      "fit_reason": "電力データAI(NILM)を需給調整DRに転用。成長戦略説明で新規性は本文から弱い",
+      "company_code": "281A",
+      "entity": "インフォメティス株式会社",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "BridgeLAB DR（需要側調整力事業）",
+      "category": "実績・続報",
+      "stage": "提供中",
+      "launch_date": "",
+      "paid": "不明",
+      "price": "",
+      "numbers": "BridgeLAB DR 累計申込社数30社超（本文。時点は本文の記載を要確認）",
+      "hints": "NILM技術を省エネから需給調整市場(DR)へ展開＝別用途転用候補／既存事業の続報・成長戦略説明で有料根拠は不明",
+      "note": "追加ページは未取得（成長戦略の説明リリースのため）",
+      "final": {
+        "organization_name": "インフォメティス株式会社",
+        "url": "https://www.informetis.com/",
+        "location": "日本",
+        "summary": "電力データから機器ごとの使われ方を読み解くAI(NILM)を核に、需要側から電力の調整力を生み出すDRプラットフォーム「BridgeLAB DR」を展開する事業",
+        "assets": "独自AI技術NILM、需要予測・需要家コミュニケーション・機器制御技術、東京電力グループとの合弁会社エナジーゲートウェイを軸とする大手電力会社5社との協業",
+        "customer": "電力会社（旧一般電気事業者）および電力の需要家",
+        "problem": "AI・データセンター等で電力需要が増え、瞬間の需給バランスを調整する調整力が不足する",
+        "value": "需要側のリソースを動員して調整力を生み出し、需給調整を支える",
+        "features": "<1.NILMによる機器ごとの電力把握>\n電力データから機器ごとの使われ方を読み解く独自AI(NILM)を核とする。\n\n<2.DRプラットフォームの統合機能>\nNILMに、高度な需要予測技術・需要家コミュニケーション技術・機器制御技術を統合し、需要側から調整力を生み出す。\n\n<3.大手電力会社との協業実績>\n中国電力の商用家庭向けDRサービスへの採用(2026年4月)、関西電力とのエネルギー柔軟性ソリューションに向けた技術協業(同6月)、九州電力の家庭向け機器制御DR実証への参画(同8月)。",
+        "uniqueness": "従来、同社のNILMは電力データから機器ごとの使われ方を読み解く省エネ用途が中心だった。同社はNILMに需要予測・需要家コミュニケーション・機器制御を統合し、東京電力グループとの合弁会社エナジーゲートウェイを軸とする大手電力会社5社との協業を通じて、工場・ビル・蓄電池など需要側のリソースを需給調整に参加させる事業に展開した。",
+        "trafic": "BridgeLAB DR 累計申込社数30社超（2026年10月15日公表）"
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000079.000012366.html",
+          "title": "「電力の価値」が変わる ― AI・データセンター時代の需給調整市場の本質",
+          "published": "2026-12-02",
+          "body_read": true
+        }
+      ]
+    },
     {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000079.000012366.html",
-     "title": "「電力の価値」が変わる ― AI・データセンター時代の需給調整市場の本質",
-     "published": "2026-12-02",
-     "body_read": true
-    }
-   ]
-  },
-  {
-   "release_ids": [
-    "R00111"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "既存コンサル/RPO事業の名称刷新と領域拡張。仕組みの転換は具体的でない",
-   "company_code": "330A",
-   "entity": "株式会社TalentX",
-   "parent": "",
-   "entity_type": "自社",
-   "business_name": "タレントアクイジション（TA）・パートナー",
-   "category": "機能追加・リニューアル",
-   "stage": "提供中",
-   "launch_date": "",
-   "paid": "不明",
-   "price": "",
-   "numbers": "",
-   "hints": "既存コンサル事業のブランド刷新。HRDX・AI実装支援(FDE方式)を追加／料金・実績なし",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社TalentX",
-    "url": "https://mytalent.jp/consulting/",
-    "location": "日本",
-    "summary": "採用コンサルティング・RPOに加え、HRDX・AI実装支援を行う事業ブランドとして既存コンサル事業を刷新",
-    "assets": "採用プラットフォーム「MyTalent Platform」の開発・提供と採用コンサルの知見",
-    "customer": "採用課題を抱える企業",
-    "problem": "採用戦略、実務、システム導入、データ活用が個別に進み分断されている",
-    "value": "",
-    "features": "",
-    "uniqueness": "",
-    "trafic": ""
-   },
-   "sources": [
+      "release_ids": [
+        "R00111"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "既存コンサル/RPO事業の名称刷新と領域拡張。仕組みの転換は具体的でない",
+      "company_code": "330A",
+      "entity": "株式会社TalentX",
+      "parent": "",
+      "entity_type": "自社",
+      "business_name": "タレントアクイジション（TA）・パートナー",
+      "category": "機能追加・リニューアル",
+      "stage": "提供中",
+      "launch_date": "",
+      "paid": "不明",
+      "price": "",
+      "numbers": "",
+      "hints": "既存コンサル事業のブランド刷新。HRDX・AI実装支援(FDE方式)を追加／料金・実績なし",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社TalentX",
+        "url": "https://mytalent.jp/consulting/",
+        "location": "日本",
+        "summary": "採用コンサルティング・RPOに加え、HRDX・AI実装支援を行う事業ブランドとして既存コンサル事業を刷新",
+        "assets": "採用プラットフォーム「MyTalent Platform」の開発・提供と採用コンサルの知見",
+        "customer": "採用課題を抱える企業",
+        "problem": "採用戦略、実務、システム導入、データ活用が個別に進み分断されている",
+        "value": "",
+        "features": "",
+        "uniqueness": "",
+        "trafic": ""
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000317.000036924.html",
+          "title": "TalentX、RPOを軸とするコンサルティング事業を「タレントアクイジション（TA）・パートナー」として刷新",
+          "published": "2026-12-02",
+          "body_read": true
+        }
+      ]
+    },
     {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000317.000036924.html",
-     "title": "TalentX、RPOを軸とするコンサルティング事業を「タレントアクイジション（TA）・パートナー」として刷新",
-     "published": "2026-12-02",
-     "body_read": true
+      "release_ids": [
+        "R00125"
+      ],
+      "collect": true,
+      "fit": "低",
+      "fit_reason": "ブランド提携による客室しつらえ。売り方・課金の変更は本文にない",
+      "company_code": "3479",
+      "entity": "株式会社TKP",
+      "parent": "",
+      "entity_type": "共同",
+      "business_name": "JAPAN BEAUTY ReFa ROOM（ISHINOYA 熱海）",
+      "category": "提携・共同開発",
+      "stage": "提供中",
+      "launch_date": "",
+      "paid": "有料（料金非公表）",
+      "price": "館内でReFa製品を販売。ReFa式ドリンクは別料金（金額記載なし）",
+      "numbers": "TKPの宿泊施設38施設（2026年11月30日時点・直営、開業前含む）",
+      "hints": "MTGのReFaとTKPの共同。宿泊施設をブランドのショーケースとして活用／仕組みは提携中心",
+      "note": "",
+      "final": {
+        "organization_name": "株式会社TKP",
+        "url": "",
+        "location": "日本",
+        "summary": "MTGの美容ブランドReFaと組み、ISHINOYA 熱海の全22室をReFa製品でしつらえる美容と宿泊を融合したホテルづくり",
+        "assets": "TKPのホテル・旅館事業と最上級ブランド「石のや」、MTGのReFaブランド",
+        "customer": "国内外の個人客",
+        "problem": "",
+        "value": "",
+        "features": "",
+        "uniqueness": "",
+        "trafic": ""
+      },
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://prtimes.jp/main/html/rd/p/000000589.000024137.html",
+          "title": "TKP、MTGの新コンセプト「JAPAN BEAUTY ReFa ROOM」を体現するホテルづくりへ",
+          "published": "2026-12-02",
+          "body_read": true
+        }
+      ]
     }
-   ]
-  },
-  {
-   "release_ids": [
-    "R00125"
-   ],
-   "collect": true,
-   "fit": "低",
-   "fit_reason": "ブランド提携による客室しつらえ。売り方・課金の変更は本文にない",
-   "company_code": "3479",
-   "entity": "株式会社TKP",
-   "parent": "",
-   "entity_type": "共同",
-   "business_name": "JAPAN BEAUTY ReFa ROOM（ISHINOYA 熱海）",
-   "category": "提携・共同開発",
-   "stage": "提供中",
-   "launch_date": "",
-   "paid": "有料（料金非公表）",
-   "price": "館内でReFa製品を販売。ReFa式ドリンクは別料金（金額記載なし）",
-   "numbers": "TKPの宿泊施設38施設（2026年11月30日時点・直営、開業前含む）",
-   "hints": "MTGのReFaとTKPの共同。宿泊施設をブランドのショーケースとして活用／仕組みは提携中心",
-   "note": "",
-   "final": {
-    "organization_name": "株式会社TKP",
-    "url": "",
-    "location": "日本",
-    "summary": "MTGの美容ブランドReFaと組み、ISHINOYA 熱海の全22室をReFa製品でしつらえる美容と宿泊を融合したホテルづくり",
-    "assets": "TKPのホテル・旅館事業と最上級ブランド「石のや」、MTGのReFaブランド",
-    "customer": "国内外の個人客",
-    "problem": "",
-    "value": "",
-    "features": "",
-    "uniqueness": "",
-    "trafic": ""
-   },
-   "sources": [
-    {
-     "id": 1,
-     "url": "https://prtimes.jp/main/html/rd/p/000000589.000024137.html",
-     "title": "TKP、MTGの新コンセプト「JAPAN BEAUTY ReFa ROOM」を体現するホテルづくりへ",
-     "published": "2026-12-02",
-     "body_read": true
-    }
-   ]
-  }
- ]
+  ]
 }
