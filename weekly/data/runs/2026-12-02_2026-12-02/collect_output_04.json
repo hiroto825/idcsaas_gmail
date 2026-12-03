@@ -1,0 +1,177 @@
+{
+ "batch": "04",
+ "records": [
+  {
+   "release_ids": [
+    "R00271"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社TV視聴データを広告メニューとして外販。ただし既存DMPの新メニュー",
+   "company_code": "6185",
+   "entity": "SMN株式会社",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "TV×TVerクロスターゲティング",
+   "category": "新サービス",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12（中に提供開始予定）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "TVer月間ユーザー5,300万人、累計DL1億、TVBridge DMP接続テレビ1,500万台・ID8,000万超（2026年12月時点）",
+   "hints": "自社DMPのテレビ視聴データをTVer広告配信に連携＝データ外販型。株式会社TVerとの共同提供。有料根拠・料金の記載なし",
+   "note": "追加ページは未取得（本文のみ）",
+   "final": {
+    "organization_name": "SMN株式会社",
+    "url": "tv-bridge.com/dmp/",
+    "location": "日本",
+    "summary": "TVerの広告配信基盤とSMNのTVBridge DMPを連携し、地上波テレビ視聴データを使ってTVer広告を配信できる新メニュー「TV×TVerクロスターゲティング」",
+    "assets": "SMNのテレビ視聴データ活用DMP「TVBridge DMP」（国内大手テレビメーカー複数社の接続テレビの視聴データ）と、TVerの広告配信基盤",
+    "customer": "テレビとデジタルを統合したマーケティングを行う広告主企業",
+    "problem": "視聴体験がテレビ画面とデジタルデバイスに分散し、視聴デバイスを横断して効果的に広告を届けるニーズが高まっている",
+    "value": "地上波テレビCMの接触実績や番組視聴データに応じてTVer上で広告を出し分けでき、テレビ非視聴層へのリーチ補完や重複接触など広告投資効率の最大化を図れる",
+    "features": "<1.ノンテレ層へのリーチ補完>\n地上波テレビを視聴しないユーザーへTVer広告を配信する。\n\n<2.テレビCM視聴層への重複接触>\n地上波CMに接触した視聴者にTVerで重ねて配信し、接触回数に応じた配信制御や出し分けもオプションで可能。\n\n<3.番組視聴ターゲティング>\n特定の地上波番組・カテゴリの視聴者へTVer上で配信する。",
+    "uniqueness": "従来のTVer広告のターゲティングに、地上波テレビのCM視聴データ・番組視聴データを組み合わせ、地上波とTVerを横断した配信を可能にした。地上波CMを出稿していない企業も、希望する番組の視聴者層へTVerでアプローチできる。",
+    "trafic": "TVer月間ユーザー数5,300万人・累計アプリDL数1億（2026年12月時点）、TVBridge DMP接続テレビ1,500万台・接続ID8,000万超（2026年12月時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000418.000013903.html",
+     "title": "TVerとSMNが連携、地上波テレビ視聴データを活用した新メニュー「TV×TVerクロスターゲティング」提供開始",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00269"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "資本業務提携と共同開発の発表段階。サービス・課金の仕組みが未提示",
+   "company_code": "6165",
+   "entity": "パンチ工業株式会社",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "パンチ工業×ロボットバンク 省力化工場共創プロジェクト",
+   "category": "提携・共同開発",
+   "stage": "発表のみ",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "自社工場を実証フィールドにし、製造ノウハウを活かしロボット製品を共同開発する構想。宮古工場で搬送ロボット導入開始。提供形態・課金の記載なし",
+   "note": "追加ページは未取得",
+   "final": {
+    "organization_name": "パンチ工業株式会社",
+    "url": "punch.co.jp",
+    "location": "日本",
+    "summary": "ロボットバンクと資本業務提携し、既存工場を改築せずに省力化するロボット製品の共同開発と工場実証を行うプロジェクト",
+    "assets": "パンチ工業の精密加工技術・製造ノウハウ・現場改善力、宮古工場（岩手県）、製造業ネットワーク",
+    "customer": "",
+    "problem": "地方の工場で深刻な人手不足が続き、稼働維持が課題になっている",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000087.000068373.html",
+     "title": "「フィジカルAI」が日本の工場にやって来る！ パンチ工業とロボットバンクの共創",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00210"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "自治体・協議会主催のドローン配送の1日限りの実証。事業化の記載なし",
+   "company_code": "4667",
+   "entity": "アイサンテクノロジー株式会社",
+   "parent": "",
+   "entity_type": "共同",
+   "business_name": "相楽東部ドローン配送実証実験",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "2026-12-03",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "京都府グレーターけいはんな物流ネットワーク推進協議会（アイサンテクノロジーが代表）による実証。道の駅〜野殿城跡約4km、DJI FlyCart 30使用。採算性検証も実施。有料根拠なし",
+   "note": "取材案内の本文のみ",
+   "final": {
+    "organization_name": "アイサンテクノロジー株式会社",
+    "url": "",
+    "location": "日本（京都府南山城村）",
+    "summary": "お弁当等をドローンで配送する実証実験を通じ、地域の物流サービスのあり方や採算性を検証する取り組み",
+    "assets": "",
+    "customer": "",
+    "problem": "物流業界の人手不足や地域の物流・公共交通の課題",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000294.000050415.html",
+     "title": "物流業界の人手不足解決に向けて～相楽東部におけるドローン配送の実証実験を実施～",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00244"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "サッカークラブとの事業連携・アンバサダー就任の発表のみ",
+   "company_code": "5380",
+   "entity": "株式会社新東通信",
+   "parent": "新東（5380）",
+   "entity_type": "自社",
+   "business_name": "FC Sol Nacienteとの事業連携／日西スポーツ交流",
+   "category": "提携・共同開発",
+   "stage": "発表のみ",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "1986年開設のバルセロナオフィスのネットワークを転用し、スポンサー開拓・渉外支援を行う構想。具体的な課金の記載なし",
+   "note": "追加ページは未取得",
+   "final": {
+    "organization_name": "株式会社新東通信",
+    "url": "shinto-tsushin.co.jp/spain/",
+    "location": "日本、スペイン",
+    "summary": "元サッカー日本代表の大久保嘉人氏を日西スポーツ交流アンバサダーに迎え、同氏創設のFC Sol Nacienteとスポンサー開拓・現地渉外などで事業連携する",
+    "assets": "1986年開設のバルセロナオフィスの現地ネットワーク、広告・マーケティングの知見",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000191.000103090.html",
+     "title": "新東通信、スペイン事業が新たなステージへ",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}

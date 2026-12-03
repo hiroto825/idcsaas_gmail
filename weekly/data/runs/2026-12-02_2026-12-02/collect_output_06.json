@@ -1,0 +1,177 @@
+{
+ "batch": "06",
+ "records": [
+  {
+   "release_ids": [
+    "R00433"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "自社用地でのオフィスビル開発。売り方・用途の転用は本文になし",
+   "company_code": "9142",
+   "entity": "九州旅客鉄道株式会社",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "（仮称）博多駅東2丁目オフィスプロジェクト",
+   "category": "その他",
+   "stage": "開発中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "鉄道会社の不動産開発（賃貸オフィス）。事業モデルの新しさ記載なし",
+   "note": "本文取得済み。開業時期の記載なし",
+   "final": {
+    "organization_name": "九州旅客鉄道株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "博多駅筑紫口エリアで進めるオフィスビル開発プロジェクト。博多コネクティッドボーナスの認定を取得",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000001486.000037933.html",
+     "title": "博多駅筑紫口エリアにおいて、新たなオフィス開発プロジェクト始動！",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00453"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "建材水平リサイクルの実証。課金・売り方の変更は本文になし",
+   "company_code": "9432",
+   "entity": "NTT都市開発株式会社・NTTアーバンソリューションズ株式会社（三協立山と共同）",
+   "parent": "NTT（9432）",
+   "entity_type": "共同",
+   "business_name": "窓の開閉部分（アルミサッシ・ガラス）の水平リサイクル",
+   "category": "実証・PoC",
+   "stage": "実証中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "江東区千石二丁目の解体物件でアルミ・ガラス計1,700kgを回収（2026年12月発表時点）",
+   "hints": "解体現場を都市の鉱山として活用、CEチャレンジャーズのスキーム利用。有料根拠なし",
+   "note": "本文取得済み。追加ページは低のため未取得",
+   "final": {
+    "organization_name": "NTT都市開発株式会社",
+    "url": "",
+    "location": "日本",
+    "summary": "建物解体時に出る窓のアルミサッシ・ガラスを手作業で分離回収し、同じ製品の原料へ戻す水平リサイクルを三協立山らと推進",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "江東区千石二丁目の解体物件でアルミ・ガラス計1,700kgを回収（2026年12月時点）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000199.000134094.html",
+     "title": "建設現場における先進的資源循環モデル「窓の開閉部分（アルミサッシ・ガラス）の水平リサイクル」を推進",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00473"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社ロボット基盤の別用途（商業施設の事前検証）。課金等は不明",
+   "company_code": "9622",
+   "entity": "株式会社スペースデータ",
+   "parent": "",
+   "entity_type": "自社",
+   "business_name": "RobotBrain 商業施設シミュレーション",
+   "category": "新サービス",
+   "stage": "開発中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "RobotBrain（2026年10月提供開始）の活用例。AIカメラ・ロボット導入前の事前検証という用途展開＝転用候補。料金・提供形態の記載なし",
+   "note": "本文取得済み。追加ページ未取得。今後は実測データ・API連携を進める段階",
+   "final": {
+    "organization_name": "株式会社スペースデータ",
+    "url": "https://catalog.robotbrain.space/",
+    "location": "日本",
+    "summary": "ロボットの現場実装基盤「RobotBrain」を使い、商業施設の人流・客層を再現してAIカメラやロボットの設置場所を導入前に確かめるシミュレーション",
+    "assets": "空間知能の技術とロボットの現場実装基盤RobotBrain（Sim to Real／Real to Sim）",
+    "customer": "AIカメラや案内・巡回ロボットの導入を検討する商業施設",
+    "problem": "AIカメラやロボットの設置場所を図面や下見、導入後の試験運用で決めることが多く、時間帯・曜日で変わる来館者の動きと重ねた事前比較が難しい",
+    "value": "館内を再現した仮想空間で24種類の来館者を歩かせ、混み具合・客層・カメラの画角・ロボットの経路を導入前に確かめられ、設備投資の失敗を減らせる",
+    "features": "<1.混み具合と客層の確認>\nヒートマップで混雑を示し、属性で絞り込める。モール内5か所で通過人数を向き別に計測。\n\n<2.AIカメラの設置場所・画角の検証>\n仮想空間でカメラ位置と画角を設定し、映る通路と来館者を確認する。\n\n<3.ロボットの動きの検証>\n案内・見守り・閉店後の巡回ルートを来館者が歩く空間で試す。",
+    "uniqueness": "従来、設置場所は図面や下見、導入後の試験運用で決めることが多かった。スペースデータは、空間知能で再現した館内に属性の異なる来館者を歩かせ、導入前に機器の配置を比較できるようにした。",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000303.000080352.html",
+     "title": "スペースデータ、商業施設の人の流れと客層をAIカメラやロボットの導入前に確かめられるシミュレーションを開発",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R00486"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存韓国業態の知見による飲食の新ブランド出店。仕組みの変更なし",
+   "company_code": "9850",
+   "entity": "株式会社グルメ杵屋レストラン",
+   "parent": "グルメ杵屋（9850）",
+   "entity_type": "子会社",
+   "business_name": "酒と韓国のおかず 呑んで韓 仙台エスパル店",
+   "category": "新商品",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-15",
+   "paid": "有料（料金非公表）",
+   "price": "",
+   "numbers": "48席",
+   "hints": "既存の韓国業態（シジャン・やおみ）の知見を凝縮した新ブランド。飲食店の新業態出店",
+   "note": "本文取得済み",
+   "final": {
+    "organization_name": "株式会社グルメ杵屋レストラン",
+    "url": "",
+    "location": "日本（宮城県仙台市）",
+    "summary": "既存の韓国業態の知見を凝縮した、働く大人向けの韓国酒場の新ブランド1号店をエスパル仙台に開く",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": "48席（2026年12月15日開業予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000186.000090386.html",
+     "title": "【新業態】仙台駅直結・エスパル仙台に新たな韓国酒場が誕生！",
+     "published": "2026-12-02",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}
