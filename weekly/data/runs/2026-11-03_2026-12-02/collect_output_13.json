@@ -1,0 +1,1024 @@
+{
+ "batch": "13",
+ "records": [
+  {
+   "release_ids": [
+    "R08031"
+   ],
+   "collect": true,
+   "fit": "高",
+   "fit_reason": "自社の記事データへのAI参照を対価化し分配。データ外販型で売り方の新設",
+   "company_code": "5243",
+   "entity": "note株式会社",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "AIコンテンツ参照対価の還元",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-12（支払い予定）",
+   "paid": "有料（料金非公表）",
+   "price": "対価額は非公表",
+   "numbers": "対象期間2026年4〜7月のAI参照実績に応じて分配",
+   "hints": "自社プラットフォームのコンテンツをAI事業者に参照させ対価を得て還元＝データ外販・取引の仕組み新設(A/B候補)",
+   "note": "追加ページは詳細ヘルプのURLのみ確認（本文は未取得）。リリース本文のみで作成",
+   "final": {
+    "organization_name": "note株式会社",
+    "url": "note.com",
+    "location": "日本",
+    "summary": "大手AI事業者がAIの回答生成でnoteの公開記事を参照した実績に応じて対価を受け取り、運営手数料を差し引いてクリエイターに分配する仕組み。2026年4〜7月分を同年12月中旬に支払う",
+    "assets": "クリエイターが投稿した公開記事の蓄積と、メディアプラットフォーム「note」の運営基盤。2025年以前からのAI学習対価還元プログラムでAI事業者と交渉してきた実績",
+    "customer": "note上で記事を公開しているクリエイター（AI回答に参照された実績のある人。申請不要）、およびコンテンツ参照の対価を支払うAI事業者",
+    "problem": "生成AIはコンテンツを学習・参照して回答をつくるが、その際にクリエイターへ対価が還元される仕組みがまだ十分に整っていない",
+    "value": "クリエイターは投稿を増やすだけで、AIに参照された実績に応じた対価を受け取れる（銀行振込またはAmazonギフトカード）。AI事業者は対価を支払ってコンテンツを参照できる",
+    "features": "<1.AI参照実績に応じた対価の分配>\nAIがユーザーの質問に答える際にnoteの公開記事を参照した実績に応じて、受け取った対価から運営手数料を差し引いた額をクリエイターに分配する仕組み。\n\n<2.申請不要・対象の広い設計>\n対象期間（2026年4〜7月）に参照実績のあるクリエイターには個別に通知し、AI学習対価還元プログラムへの参加有無や学習拒否設定を問わず対象とする。辞退も可能。\n\n<3.対象範囲の限定>\n誰でも閲覧できるテキスト部分が対象で、有料記事の有料部分・メンバーシップ特典・画像・音声・動画は対象外。",
+    "uniqueness": "従来、記事などのコンテンツがAIに活用されても、クリエイターに対価が届く仕組みは整っていなかった。noteは大手AI事業者と交渉し、AIの「学習」ではなく回答時の「参照」に対して一定期間の対価を受け取り、参照実績に応じてクリエイターへ分配する形にした。プラットフォームが蓄積した公開記事を、広告や会員課金とは別の収益源（AI事業者からの対価）に転換する取り組みである。",
+    "trafic": "非公表（対価の総額・対象クリエイター数の記載なし。支払いは2026年12月中旬予定）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000449.000017890.html",
+     "title": "大手AI事業者から受け取った対価をクリエイターに還元へ",
+     "published": "2026-11-18",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.help-note.com/hc/ja/articles/64400638217753",
+     "title": "リリース記載の詳細ページ（未取得）",
+     "published": "",
+     "body_read": false
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07194"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社マッチング基盤を銀行顧客向けに展開。共同事業で発表段階",
+   "company_code": "479A",
+   "entity": "PRONI株式会社（商工中金と共同事業）",
+   "parent": "PRONI（479A）",
+   "entity_type": "共同",
+   "business_name": "マルシェバンク",
+   "category": "新規事業・新会社",
+   "stage": "提供開始予定",
+   "launch_date": "2026-12-01",
+   "paid": "無料",
+   "price": "利用者は無料。収益モデルは記載なし",
+   "numbers": "商工中金の取引基盤12万社、PRONIアイミツのマッチングデータ68万件以上",
+   "hints": "自社の受発注マッチング基盤・AIを銀行の顧客基盤向け(別顧客)に転用＝B候補／利用者無料で収益源不明",
+   "note": "サービスサイトでは2026年12月1日オープンと記載",
+   "final": {
+    "organization_name": "PRONI株式会社",
+    "url": "marchebank.jp",
+    "location": "日本",
+    "summary": "PRONIの受発注プラットフォーム「PRONIアイミツ」の機能とマッチングデータ・AIを使い、商工中金の取引先である中小・中堅企業にDX・人材・福利厚生等の事業者を紹介するビジネスマッチングサービス。商工中金との共同事業で、銀行向けビジネスマッチング事業の第一弾",
+    "assets": "受発注プラットフォーム「PRONIアイミツ」の機能、68万件以上のマッチングデータとAIの運営ノウハウ、DXコンシェルジュ。商工中金側の取引基盤（中小・中堅企業12万社）と全国47都道府県の営業拠点",
+    "customer": "商工中金の取引先である中小・中堅企業（発注側）と、紹介を受けるパートナー事業者（受注側）",
+    "problem": "自社に合うサービスや事業者を比較・選定するための情報や人材が不足し、対応に踏み出せない中小企業がある。PRONI単独では接点を持ちにくい顧客層がある",
+    "value": "コンシェルジュに課題を相談すると候補事業者の紹介を受けられ、専用サイトで検索や面談申込もできる。利用料は無料で、事業者側には課題・要件が整理された商談機会が届く",
+    "features": "<1.DXコンシェルジュによる課題整理と事業者紹介>\nPRONIのDXコンシェルジュが課題や発注要件をヒアリングし、両社のパートナー事業者ネットワークから候補を紹介して比較・検討を支援する。\n\n<2.専用サイトでの事業者検索・面談申込>\n利用者が専用サイトで事業者を検索し、直接面談を申し込める機能。サービス開始時はDX・人材・福利厚生等の分野で1,000社以上を紹介対象とする。\n\n<3.商工中金取引先限定・無料利用>\n商工中金の取引先限定で、専用サイトの利用・相談・紹介をすべて無料で提供する。",
+    "uniqueness": "従来のビジネスマッチングは銀行の営業担当者による対面での取引先紹介が中心だった。PRONIは、自社の受発注マッチングの仕組みとAI・コンシェルジュ運営を銀行の顧客基盤に載せる形で提供し、商工中金の対面の課題把握力と組み合わせる。商工中金の一部営業店でのトライアルを経て、2026年12月に提供を開始し、将来は他の地域金融機関への展開も協議する。",
+    "trafic": "マルシェバンク自体の実績は非公表（2026年12月開始）。参考: PRONIアイミツのマッチングデータ68万件以上（プラットフォーム全体）、商工中金の取引基盤12万社（顧客基盤であり利用者数ではない）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000074.000069475.html",
+     "title": "PRONI（プロニ）、商工中金と資本業務提携。ビジネスマッチングサービス「マルシェバンク」を共同で立ち上げ",
+     "published": "2026-11-13",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://marchebank.jp/",
+     "title": "マルシェバンク",
+     "published": "",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07990",
+    "R07991",
+    "R07993"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "新子会社の遠隔操作ロボ提供。法人モニター募集の発表段階で仕組みは未確定",
+   "company_code": "5240",
+   "entity": "monoAI Robotics株式会社",
+   "parent": "monoAI technology（5240）",
+   "entity_type": "子会社",
+   "business_name": "即ロボ",
+   "category": "新規事業・新会社",
+   "stage": "発表のみ",
+   "launch_date": "法人モニター募集中。正式提供時期は未定",
+   "paid": "不明",
+   "price": "正式提供の開始時期・料金はモニター検証後に決定",
+   "numbers": "非公表（モニター募集段階）",
+   "hints": "遠隔操作技術(XR/仮想空間の知見)をロボット現場導入サービスに展開＝新規事業／料金未定、有料根拠なし",
+   "note": "R07990(適時開示)・R07991(PR)・R07993(展示)は同一事業。R07995(Tokimia)は別事業",
+   "final": {
+    "organization_name": "monoAI Robotics株式会社",
+    "url": "monoai-robotics.co.jp",
+    "location": "日本",
+    "summary": "訓練されたパイロットが遠隔地からロボットを操縦し、製造・物流・小売・介護の現場作業を支援するサービス。monoAI technologyの100％子会社が提供し、法人モニターを募集して実用化を検証している",
+    "assets": "親会社がXR・メタバース領域で培った仮想空間構築の知見（デジタルツイン）と、遠隔操作の基盤技術。フィジカルAI事業として2026年に新設した100％子会社（神戸市）",
+    "customer": "地方で採用・人員確保が難しい企業、夜間・早朝の人員配置に課題を抱える企業、繰り返し作業の負担を減らしたい製造・物流・小売・介護の法人",
+    "problem": "現場では物の形や置き方、作業順序が変わるため、すべての作業をロボットの自律動作だけで安定して完結させるにはなお課題がある。人手不足で夜間・早朝の人員確保も難しい",
+    "value": "人が状況を確認しながら遠隔でロボットを操作することで、変化する現場作業にも対応でき、まず一つの工程からロボット活用を始められる（特定業務への対応や24時間稼働は保証しない）",
+    "features": "<1.遠隔操作によるロボット現場作業>\n離れた場所のパイロットがロボットを遠隔操縦し、部品の補充・箱詰め、検品・梱包、棚補充、配膳・下膳などの作業を支援する機能。\n\n<2.法人モニターによる適用検証>\n顧客の現場課題や業務内容を共有してもらい、ロボットの適用可能性や運用条件を共同で検証する募集。検証結果を踏まえて正式提供の時期と料金を決める。\n\n<3.デジタルツインによる導入前検証>\n導入前にシミュレーションで検証する仕組みで、開示ではサービスの柱の一つとされている（導入前シミュレーション、汎用遠隔操縦基盤、導入・運用サービスの3つ）。",
+    "uniqueness": "従来のロボット導入は、自律動作が現場の変化に対応しきれないことが課題だった。即ロボは、人の遠隔操縦を組み合わせることで学習済みの自律動作を待たずに現場へ導入できるとし、導入前検証から運用までを一体で提供する構想である。現時点では法人モニター募集の段階で、正式な提供時期・料金は未定。",
+    "trafic": "非公表（法人モニター募集段階で導入実績の記載なし。リリースの活用イメージ図はAI生成で実績を示すものではない）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261113579173.pdf",
+     "title": "（開示事項の経過）新たな事業（フィジカルAI事業）に関する遠隔操作ロボットサービス「即ロボ」の発表及び法人モニター募集開始のお知らせ",
+     "published": "2026-11-13",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000185.000013447.html",
+     "title": "monoAI technology、フィジカルAI子会社『monoAI Robotics株式会社』が「現場で即働けるロボットを提供」【即ロボ】法人様モニターを募集開始",
+     "published": "2026-11-13",
+     "body_read": true
+    },
+    {
+     "id": 3,
+     "url": "https://prtimes.jp/main/html/rd/p/000000186.000013447.html",
+     "title": "monoAI Robotics、「RoboNext Future」で「即ロボ」を展示・実演　代表本城がフィジカルAIの未来を講演",
+     "published": "2026-11-20",
+     "body_read": true
+    },
+    {
+     "id": 4,
+     "url": "https://monoai-robotics.co.jp",
+     "title": "monoAI Robotics 公式サイト",
+     "published": "",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08043",
+    "R08044"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "eKYC事業のAI評価ノウハウを別用途の評価サイトに転用。無償で収益化は未確認",
+   "company_code": "5246",
+   "entity": "株式会社ELEMENTS",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "Kurabe（クラベ）",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-12",
+   "paid": "無料",
+   "price": "登録不要・無償（個社固有の評価は別途問い合わせ）",
+   "numbers": "非公表",
+   "hints": "eKYC事業で培ったAI学習・評価・GPU効率化ノウハウを別用途へ転用＝B候補／無償公開で有料根拠なし",
+   "note": "R08043は適時開示、R08044はPR。NEDO研究開発成果の一部公開",
+   "final": {
+    "organization_name": "株式会社ELEMENTS",
+    "url": "elementsinc.jp/kurabe",
+    "location": "日本",
+    "summary": "業務のタスクごとに、利用するAIモデルと実行環境の組み合わせを精度・処理速度・推定コストの3指標で比較できる、国内業務向けAIリーダーボードのWebサイト。NEDO事業の研究開発成果の一部として無償で公開",
+    "assets": "オンライン本人確認「LIQUID eKYC」（700社以上が利用）で10年以上培った、大規模学習・高速推論基盤とAIのデータ加工・学習・評価・GPU利用効率化のノウハウ",
+    "customer": "DX・AI活用の推進部署など、複数の業務でAIモデルの導入や切り替えを検討する国内企業。評価環境を自社で構築する余力がない企業",
+    "problem": "業務タスクに即したAI評価には評価方法やデータセット・基準の整備に専門知識と工数が必要で、日本語・国内の業務に合う指標も少なく、AIモデルと実行環境の選定が難しい",
+    "value": "評価結果を登録不要で見られ、自社業務に合うAIモデルと実行環境の候補を絞り込める。商用API・クラウド・セルフホストを同じ基準で比較できる",
+    "features": "<1.タスク別の評価>\n日本語の業務文書の構造化など、実際の業務タスクを単位に評価し、タスクのベンチマークも同時に表示する機能。\n\n<2.モデル×実行環境の組み合わせ比較>\nOpenAI・Anthropic・Googleなどの商用モデル、公開モデルのクラウド利用、自社環境でのセルフホストを、精度・処理速度・推定コストで横断比較する機能。\n\n<3.業務特化ベンチマークの拡充>\n今後、金融や製造分野などの業務特化ベンチマークを順次追加する計画。個社固有のデータでの評価は別途問い合わせで受け付ける。",
+    "uniqueness": "従来、企業がAIモデルを選ぶには評価の仕組みを自社で用意する必要があった。ELEMENTSは、eKYC事業のAI運用で得た評価・学習のノウハウを、国内業務向けの公開評価サイトとして切り出し、無償で公開した。個社固有の評価は別途の相談としており、有償化の仕組みは今回の発表では示されていない。",
+    "trafic": "非公表（2026年11月12日提供開始直後で、利用数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261111572583.pdf",
+     "title": "国産AIリーダーボード「Kurabe（クラベ）」のサービス提供開始に関するお知らせ",
+     "published": "2026-11-12",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://prtimes.jp/main/html/rd/p/000000171.000061051.html",
+     "title": "ELEMENTS、国内業務向けAIリーダーボード「Kurabe（クラベ）」のサービス提供開始",
+     "published": "2026-11-12",
+     "body_read": true
+    },
+    {
+     "id": 3,
+     "url": "https://elementsinc.jp/kurabe/",
+     "title": "Kurabe 公式ページ",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08251"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社顔認証技術を既存決済端末のアプリとして提供。β版で実績は限定的",
+   "company_code": "5535",
+   "entity": "DXYZ株式会社",
+   "parent": "ミガロホールディングス（5535）",
+   "entity_type": "子会社",
+   "business_name": "FreeiD Pay（stera market版・β）",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-05（β版）",
+   "paid": "不明",
+   "price": "料金の記載なし",
+   "numbers": "FreeiD全体の導入実績503棟（2026年11月末時点、入退室等を含む）",
+   "hints": "自社の顔認証IDを決済に展開、既存端末へアプリ追加で導入＝売り方の変更／料金・決済実績は非公表",
+   "note": "5535はミガロHD、事業主体はグループ会社DXYZ",
+   "final": {
+    "organization_name": "DXYZ株式会社",
+    "url": "dxyz.co.jp",
+    "location": "日本",
+    "summary": "顔認証IDプラットフォーム「FreeiD」の決済機能「FreeiD Pay」を、三井住友カードの「stera market」から既存の決済端末「stera terminal standard」にアプリとして追加できるようにした、顔認証決済のβ版",
+    "assets": "顔認証IDプラットフォーム「FreeiD」（一度の顔登録で入退室・決済・本人確認を利用可能）と、イベント・商業施設での顔認証決済の実証実績。三井住友カードの加盟店向け端末とアプリ配信基盤を活用",
+    "customer": "「stera terminal standard」を導入している小売・飲食などの加盟店と、その利用者",
+    "problem": "小売・飲食では人手不足が深刻で省人化やレジ業務の効率化が求められる。顔認証決済は専用機器の設置が必要で、普及しにくい",
+    "value": "加盟店は新しい機器を設置せず、既存端末にアプリを追加するだけで顔認証決済を導入でき、利用者は財布やスマホを出さずに顔だけで支払える",
+    "features": "<1.既存端末へのアプリ追加で導入>\n「stera market」から「FreeiD Pay」アプリを追加するだけで、新たな機器を設置せずに顔認証決済を使える。\n\n<2.顔を向けるだけの決済>\nスタッフが金額を入力し、客が端末のカメラに顔を向けると認証・決済が完了する。決済金額に応じてPINコード入力の併用も設定できる。\n\n<3.FreeiDアプリとの連携>\n決済完了をプッシュ通知とメールで知らせ、今後は利用店舗検索やクーポン・来店回数に応じた特典の配信も予定する。",
+    "uniqueness": "従来の顔認証決済は専用機器の設置が必要で導入が進みにくかった。DXYZは全国の加盟店に普及している決済端末のアプリ配信基盤に乗せることで、設置不要の導入を可能にした。現在はβ版で、正式版に向けて改善を進めている。",
+    "trafic": "FreeiD全体の導入実績は503棟（2026年11月末時点）、導入企業・取引先100社以上（公式サイト、入退室等を含み決済単体の数値ではない）。FreeiD Pay単体は非公表（β版提供開始直後）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000414.000130175.html",
+     "title": "ミガロホールディングスのグループ会社DXYZの顔認証決済サービス「FreeiD Pay」三井住友カード「stera market」でβ版の提供を開始",
+     "published": "2026-11-05",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://www.dxyz.co.jp/",
+     "title": "DXYZ 公式サイト",
+     "published": "",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07411"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "自社旗艦店の施設・美容スタッフを訪日客向け有料体験に展開。新規性は限定的",
+   "company_code": "4911",
+   "entity": "株式会社資生堂（SHISEIDO THE STORE）",
+   "parent": "資生堂（4911）",
+   "entity_type": "自社",
+   "business_name": "Global Beauty Journey",
+   "category": "新サービス",
+   "stage": "提供中",
+   "launch_date": "2026-11-10（専用ページ公開）",
+   "paid": "有料（料金あり）",
+   "price": "1人29,700円（税込、「THE GINZA ハイブリッドジェルオイル」商品代を含む）",
+   "numbers": "非公表",
+   "hints": "旗艦店の貸切空間とスタッフを訪日外国人向け有料プログラムに転用＝別顧客向け／単価設定あり",
+   "note": "専用ページは『グローバルVIPゲスト向け』と記載。料金は本文のみ",
+   "final": {
+    "organization_name": "株式会社資生堂",
+    "url": "thestore.shiseido.co.jp/globalbeautyjourney",
+    "location": "日本（東京・銀座）",
+    "summary": "資生堂銀座本店「SHISEIDO THE STORE」の4階ラウンジを貸し切り、肌分析・スキンケア・メイク体験と買い物を約120分で提供する、訪日外国人向けの事前予約制の有料美容プログラム。団体ツアーにも対応",
+    "assets": "資生堂銀座本店SHISEIDO THE STORE（4階ラウンジ・2階販売スペース）と美容スタッフ、プレステージブランド（THE GINZA、クレ・ド・ポー ボーテ、SHISEIDO等）、肌分析の機器",
+    "customer": "訪日外国人のお客さま（4〜20名の団体、ツアー含む）",
+    "problem": "訪日旅行者のニーズが商品の購入だけでなく文化や価値観を体験するコト消費に広がっている",
+    "value": "完全貸切の空間で肌分析にもとづくスキンケア・メイクの体験と、混雑を気にしないプライベートショッピングを受けられる",
+    "features": "<1.肌分析と美容体験>\n肌の水分量や透明度を客観的に測る肌分析のうえで、スキンケア・メイクアップを実習形式で体験する。\n\n<2.貸切ラウンジでの団体対応>\n4名〜20名の団体向けに4階ラウンジを完全貸切にし、約90分の体験と最大30分のお買い物で構成する。\n\n<3.プライベートショッピング>\n測定結果と肌悩みに合わせた商品レコメンドを受け、混雑を避けて購入できる。",
+    "uniqueness": "従来、店舗は商品を販売する場だったが、SHISEIDO THE STOREは貸切空間と美容スタッフによる体験を、29,700円（商品代込み）の訪日客向けプログラムとして切り出し、団体ツアーでも予約できるようにした。ただし既存店舗の体験メニューの拡張で、仕組みの新しさは限定的。",
+    "trafic": "非公表（専用ページ公開直後で利用者数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000003229.000005794.html",
+     "title": "SHISEIDO THE STORE訪日外国人向け120分のプレミアム美容体験！団体ツアーにも対応した特別美容プログラム「Global Beauty Journey」が本格始動",
+     "published": "2026-11-16",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://thestore.shiseido.co.jp/globalbeautyjourney/jp/",
+     "title": "GLOBAL BEAUTY JOURNEY",
+     "published": "",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07227"
+   ],
+   "collect": true,
+   "fit": "中",
+   "fit_reason": "既存BtoB決済を保険会社グループの顧客網で新たに提供。協業の続報型",
+   "company_code": "4819",
+   "entity": "株式会社デジタルガレージ",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "共同",
+   "business_name": "支払ステーション by DGFT請求書カード払い",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-11-09",
+   "paid": "有料（料金あり）",
+   "price": "利用額の3%（ダイナースクラブは4%、税別）",
+   "numbers": "非公表",
+   "hints": "自社BtoB決済をDaiichi Lifeグループの顧客網に展開＝販路・パッケージ化／既存サービスのカスタマイズ",
+   "note": "",
+   "final": {
+    "organization_name": "株式会社デジタルガレージ",
+    "url": "lp.dginvoice.jp/benefit-one",
+    "location": "日本",
+    "summary": "取引先の請求書をクレジットカードで支払えるBtoB決済「DGFT請求書カード払い」を、ベネフィット・ワンと第一生命のクライアント向けにカスタマイズした支援パッケージ",
+    "assets": "BtoB決済ソリューション「DGFT請求書カード払い」と、Daiichi Lifeグループ（ベネフィット・ワン、第一生命）の法人顧客基盤",
+    "customer": "ベネフィット・ワンおよび第一生命のクライアントである中小企業",
+    "problem": "カード決済に対応していない請求書は銀行振込が必要で、資金繰りや業務効率に負担がある",
+    "value": "借り入れなしで請求書の支払いをカード払いに切り替え、支払い期日を実質最大60日先延ばしでき、資金繰りの改善と業務効率化につながる",
+    "features": "<1.請求書のカード払い代行>\n取引先の請求書をクレジットカードで支払う代わりに、DGが指定日に取引先へ振り込む機能。最短当日から申請できる。\n\n<2.支払い期日の繰り延べ>\nカード引落日により実質最大60日支払いを先延ばしできる（繰延日数は申請日時やカードの引落日で異なる）。\n\n<3.Daiichi Lifeグループ向けパッケージ>\nベネフィット・ワンと第一生命の顧客基盤を通じて案内する、同グループの非保険ソリューションとしての提供形態。",
+    "uniqueness": "従来、請求書は銀行振込で支払う前提だったが、DGは自社の請求書カード払いを保険・福利厚生グループの顧客網に載せ、非保険領域の法人向けソリューションとして提供する形にした。サービス自体は既存の「DGFT請求書カード払い」で、今回は販路の拡大にあたる。",
+    "trafic": "非公表（協業開始直後で利用社数の記載なし）"
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000491.000023393.html",
+     "title": "デジタルガレージ、Daiichi Lifeグループと協業し、中小企業の資金繰りを支援する \"非保険ソリューション\" として、請求書カード払いサービスを提供開始",
+     "published": "2026-11-09",
+     "body_read": true
+    },
+    {
+     "id": 2,
+     "url": "https://lp.dginvoice.jp/benefit-one",
+     "title": "支払ステーション by DGFT請求書カード払い",
+     "published": "",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07310"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存合弁の資本業務提携完了の開示のみ",
+   "company_code": "4840",
+   "entity": "株式会社LIMNO（合弁会社化）",
+   "parent": "トライアイズ（4840）",
+   "entity_type": "合弁・関連会社",
+   "business_name": "LIMNO合弁会社化（アイコム49%）",
+   "category": "提携・共同開発",
+   "stage": "提供中",
+   "launch_date": "2026-11-16",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "提携・出資のみ",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261116580930.pdf",
+     "title": "アイコム株式会社との戦略的資本業務提携に基づく株式会社ＬＩＭＮＯの合弁会社化及び自己株式処分に係る払込みの各完了に関するお知らせ",
+     "published": "2026-11-16",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07381"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "新薬開発のための子会社設立。サービス提供の話なし",
+   "company_code": "4891",
+   "entity": "Glorna Therapeutics株式会社",
+   "parent": "ティムス（4891）",
+   "entity_type": "子会社",
+   "business_name": "Glorna Therapeutics",
+   "category": "新規事業・新会社",
+   "stage": "開発中",
+   "launch_date": "2026-12-02（設立予定）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "NOX-A12の臨床開発を目的とした新会社／医薬品研究開発のみ",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261127587812.pdf",
+     "title": "子会社設立に関するお知らせ",
+     "published": "2026-11-30",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07542"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "化粧品原料の研究開発発表。売る仕組みは記載なし",
+   "company_code": "4934",
+   "entity": "プレミアアンチエイジング株式会社",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "ワインパミス抽出物",
+   "category": "新商品",
+   "stage": "発表のみ",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "廃棄ブドウ搾りかすを化粧品原料へ転用（アップサイクル）／原料開発のみ",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000221.000014975.html",
+     "title": "【国内初*】年間約1万トンの廃棄ブドウの搾りかすから、新しい化粧品原料を開発・登録。独自の製法で抗糖化・抗酸化作用などを有する「ワインパミス抽出物※」",
+     "published": "2026-11-12",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07629"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "海外販売子会社の設立。既存事業の現地法人化",
+   "company_code": "4994",
+   "entity": "Taisei Lamick Korea Co., Ltd.（仮称）",
+   "parent": "大成ラミックグループ（4994）",
+   "entity_type": "子会社",
+   "business_name": "韓国現地法人設立",
+   "category": "新規事業・新会社",
+   "stage": "提供開始予定",
+   "launch_date": "2027-04（営業開始予定）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "既存の包装フィルム・充填機の韓国販売・保守",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261109568939.pdf",
+     "title": "海外子会社（孫会社）設立に関するお知らせ",
+     "published": "2026-11-09",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07786"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "再生医療の開発パイプライン進捗資料",
+   "company_code": "504A",
+   "entity": "イノバセル株式会社",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "事業進捗アップデート（2026年12月期第3四半期）",
+   "category": "実績・続報",
+   "stage": "開発中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "細胞治療の開発進捗／製品・サービスとして売る話なし",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261111573333.pdf",
+     "title": "事業進捗アップデート 2026年12月期第3四半期",
+     "published": "2026-11-11",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07860"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "自社AI基盤上の議事録アプリ追加。機能追加型",
+   "company_code": "5129",
+   "entity": "株式会社FIXER",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "GaiXerScribe",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2026-11-18",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "オンプレ型生成AIアプライアンス上のアプリ追加",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000155.000009536.html",
+     "title": "FIXER、議事録作成アプリ「GaiXerScribe」を提供開始",
+     "published": "2026-11-18",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07957"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "販売合弁会社設立の合意のみ。詳細未定",
+   "company_code": "5210",
+   "entity": "本邦合弁販売会社（名称未定）",
+   "parent": "日本山村硝子（5210）",
+   "entity_type": "合弁",
+   "business_name": "宏全國際集団との合弁販売会社",
+   "category": "提携・共同開発",
+   "stage": "発表のみ",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "宏全社は9か国52拠点",
+   "hints": "台湾企業製キャップ等の日本販売の合弁／詳細は決定次第",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000188.000055093.html",
+     "title": "宏全國際集団（台湾）と本邦合弁販売会社設立に合意",
+     "published": "2026-11-11",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07995"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "他社（BDE）向けアプリの受託開発。自社基盤の利用事例",
+   "company_code": "5240",
+   "entity": "ベネリックデジタルエンターテインメント株式会社（アプリ提供）／monoAI technology（開発）",
+   "parent": "monoAI technology（5240）",
+   "entity_type": "共同",
+   "business_name": "Tokimia（トキミア）PC版β",
+   "category": "実績・続報",
+   "stage": "提供中",
+   "launch_date": "2026-11-30（PC版β）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "iOS・Android版は2026年11月9日公開",
+   "hints": "XR CLOUD基盤のOEM開発事例／アプリの提供主体はBDE社",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000189.000013447.html",
+     "title": "monoAI technologyが開発を担当した推し活アプリ「Tokimia（トキミア）」、PC版（β版）が本日公開",
+     "published": "2026-11-30",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08001"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "メディア事業のM&A。仕組みの新しさは弱い",
+   "company_code": "5242",
+   "entity": "株式会社アイズ",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "店舗経営のオキテ（M&A）",
+   "category": "新規事業・新会社",
+   "stage": "提供中",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "メディアを自社マッチング事業の送客基盤に活用",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000671.000005365.html",
+     "title": "株式会社アイズ、店舗経営者向けのプラットフォーム「店舗経営のオキテ」のM&Aを実施",
+     "published": "2026-11-13",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08045"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "既存eKYCへの対面KYCアプリ追加。法改正対応の機能追加",
+   "company_code": "5246",
+   "entity": "株式会社Liquid（ELEMENTSグループ）",
+   "parent": "ELEMENTS（5246）",
+   "entity_type": "子会社",
+   "business_name": "対面KYC専用アプリ（LIQUID eKYC）",
+   "category": "機能追加・リニューアル",
+   "stage": "提供中",
+   "launch_date": "2027-01以降（新規契約分）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "既存eKYCの対面版",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000179.000061051.html",
+     "title": "事業者側の開発不要、店頭で本人確認を完結できる「対面KYC専用アプリ」新規契約受付開始",
+     "published": "2026-11-17",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08063"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "自社建設向け製品群の統合ブランド発表。AI連携が中心",
+   "company_code": "5254",
+   "entity": "株式会社Arent",
+   "parent": "なし（上場企業本体）",
+   "entity_type": "自社",
+   "business_name": "現場ドック（GENBA Dock）",
+   "category": "新サービス",
+   "stage": "発表のみ",
+   "launch_date": "2026-12（順次）",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "既存プロダクトのシリーズ化／FDEによる導入支援",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000174.000063436.html",
+     "title": "建設業のためのAIドッキングプラットフォーム「現場ドック（GENBA Dock）」を発表現場が大まかに伝えたことを、AIが各業務ツールへの入力として提案。元請と協力会社の入力の手間を減らす",
+     "published": "2026-11-25",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08227"
+   ],
+   "collect": true,
+   "fit": "低",
+   "fit_reason": "海外金融会社の子会社化（M&A）。新サービスなし",
+   "company_code": "547A",
+   "entity": "PT Multindo Auto Finance",
+   "parent": "ムニノバホールディングス（547A）（アイフル経由）",
+   "entity_type": "子会社",
+   "business_name": "MAF子会社化",
+   "category": "提携・共同開発",
+   "stage": "提供中",
+   "launch_date": "2026-11-04",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "インドネシアの中古商用車ローン会社を子会社化",
+   "note": "",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://www.release.tdnet.info/inbs/140120261102563064.pdf",
+     "title": "当社連結子会社によるPT Multindo Auto Financeの株式取得(子会社化)完了に関するお知らせ",
+     "published": "2026-11-04",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07695"
+   ],
+   "collect": false,
+   "fit": "低",
+   "fit_reason": "対象外",
+   "company_code": "5025",
+   "entity": "株式会社マーキュリー・アド",
+   "parent": "マーキュリー（5025）",
+   "entity_type": "自社",
+   "business_name": "キャンパスフォトAR",
+   "category": "その他",
+   "stage": "",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "",
+   "note": "上場企業マーキュリー(5025)とは別会社（リリース記載の会社概要で、マーキュリー・アドは未上場・大阪）",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000056.000064289.html",
+     "title": "大学式典当日の「撮影待ち行列」をARで解消！好きな場所から大学の門や看板を背景に記念撮影ができる新サービス『キャンパスフォトAR』を提供開始",
+     "published": "2026-11-27",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R07813"
+   ],
+   "collect": false,
+   "fit": "低",
+   "fit_reason": "対象外",
+   "company_code": "5076",
+   "entity": "インフロニア・ホールディングス",
+   "parent": "インフロニア（5076）",
+   "entity_type": "自社",
+   "business_name": "自治体インフラ課題の公募（企業版ふるさと納税）",
+   "category": "その他",
+   "stage": "",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "",
+   "note": "新事業・サービスではなく寄附先の公募（CSR）",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000031.000121668.html",
+     "title": "インフロニア、全国自治体のインフラ課題を公募",
+     "published": "2026-11-24",
+     "body_read": true
+    }
+   ]
+  },
+  {
+   "release_ids": [
+    "R08033"
+   ],
+   "collect": false,
+   "fit": "低",
+   "fit_reason": "対象外",
+   "company_code": "5243",
+   "entity": "株式会社KADOKAWA",
+   "parent": "なし",
+   "entity_type": "自社",
+   "business_name": "ダ・ヴィンチnote",
+   "category": "その他",
+   "stage": "",
+   "launch_date": "",
+   "paid": "不明",
+   "price": "",
+   "numbers": "",
+   "hints": "",
+   "note": "事業主体はKADOKAWA（上場企業noteの顧客）。上場企業noteとは別会社",
+   "final": {
+    "organization_name": "",
+    "url": "",
+    "location": "日本",
+    "summary": "",
+    "assets": "",
+    "customer": "",
+    "problem": "",
+    "value": "",
+    "features": "",
+    "uniqueness": "",
+    "trafic": ""
+   },
+   "sources": [
+    {
+     "id": 1,
+     "url": "https://prtimes.jp/main/html/rd/p/000000451.000017890.html",
+     "title": "KADOKAWAが、noteで月額制メディアの「ダ・ヴィンチnote」を12月1日にスタート",
+     "published": "2026-12-01",
+     "body_read": true
+    }
+   ]
+  }
+ ]
+}
