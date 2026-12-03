@@ -134,7 +134,7 @@
    "release_ids": [
     "R00244"
    ],
-   "collect": true,
+   "collect": false,
    "fit": "低",
    "fit_reason": "サッカークラブとの事業連携・アンバサダー就任の発表のみ",
    "company_code": "5380",
@@ -149,7 +149,7 @@
    "price": "",
    "numbers": "",
    "hints": "1986年開設のバルセロナオフィスのネットワークを転用し、スポンサー開拓・渉外支援を行う構想。具体的な課金の記載なし",
-   "note": "追加ページは未取得",
+   "note": "株式会社新東通信は上場企業 新東（5380）とは別会社。追加ページは未取得",
    "final": {
     "organization_name": "株式会社新東通信",
     "url": "shinto-tsushin.co.jp/spain/",

@@ -91,7 +91,7 @@
    "release_ids": [
     "R00473"
    ],
-   "collect": true,
+   "collect": false,
    "fit": "中",
    "fit_reason": "自社ロボット基盤の別用途（商業施設の事前検証）。課金等は不明",
    "company_code": "9622",
@@ -106,7 +106,7 @@
    "price": "",
    "numbers": "",
    "hints": "RobotBrain（2026年10月提供開始）の活用例。AIカメラ・ロボット導入前の事前検証という用途展開＝転用候補。料金・提供形態の記載なし",
-   "note": "本文取得済み。追加ページ未取得。今後は実測データ・API連携を進める段階",
+   "note": "株式会社スペースデータは上場企業スペース（9622）とは別会社。本文取得済み。追加ページ未取得。今後は実測データ・API連携を進める段階",
    "final": {
     "organization_name": "株式会社スペースデータ",
     "url": "https://catalog.robotbrain.space/",
