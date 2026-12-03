@@ -1,7 +1,8 @@
 # 情報整理ブリーフ（Stage 3 / Sonnet 用・広く収集モード）
 
-一次選別で「候補」になったリリースの本文を読み、**合否を判定せずに**事業の情報を整理する。
-後で人が IDC の収録基準（`/home/user/idcsaas_gmail/data/pilot50/RESEARCH_BRIEF.md`）で判断するための材料を作るのが目的。
+一次選別で「候補」になったリリースの本文を読み、事業の情報を整理する。厳密な合否判定（IDC 収録基準）はしないが、
+**お手本の事例にどれだけ近いか**（`fit`）を付ける。お手本は `/home/user/idcsaas_gmail/data/pilot50/final_format.json`（13件）と
+`/home/user/idcsaas_gmail/weekly/SCREEN_BRIEF.md` の「拾いたい事例」「共通点」。必ず両方読むこと。
 
 ## 入力
 `/home/user/idcsaas_gmail/weekly/data/runs/<RUN>/verify_input_<XX>.json`
@@ -11,7 +12,11 @@
 1. 本文を開く: `python3 /home/user/idcsaas_gmail/scripts/fetch_text.py <URL> 15000`（開けなければ title/summary だけで書き、`note` にその旨）
 2. 本文から事業の情報を抜き出す。追加ページ・検索はしない（速さ優先）
 3. 同じ事業が同じバッチ内に複数あれば 1 件に統合し、`release_ids` に全 id を入れる
-4. 本文を読んだ結果、新しい事業・サービス・商品と**明らかに無関係**だった場合だけ `"collect": false`（理由を `note` に）。それ以外はすべて `"collect": true`
+4. `fit` を付ける
+   - **高**: お手本と同じタイプ。自社資産の別用途転用、または売り方・課金・取引の仕組みの変更が本文から具体的に言え、サービスとして提供（予定）
+   - **中**: 新しい事業・サービスだが、仕組みの新しさが本文だけでは弱い／まだ発表段階／既存の新規事業の続報
+   - **低**: 新商品・機能追加・研究開発・提携発表のみなど、お手本のタイプではない
+5. `fit` が低のものも `"collect": true` で残す（Excel で絞り込む）。新しい事業・サービス・商品と明らかに無関係な場合だけ `"collect": false`
 
 ## 出力
 `/home/user/idcsaas_gmail/weekly/data/runs/<RUN>/collect_output_<XX>.json`
@@ -21,6 +26,8 @@
  {
   "release_ids": ["R00012"],
   "collect": true,
+  "fit": "高|中|低",
+  "fit_reason": "お手本との共通点・違い（60字以内）",
   "company_code": "1234",
   "entity": "事業主体の企業名（子会社ならその名前）",
   "parent": "上場親会社名（コード）",

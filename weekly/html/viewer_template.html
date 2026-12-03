@@ -67,11 +67,11 @@ details summary{cursor:pointer;font-weight:700;font-size:18px;padding:6px 0}
     <div>
       <div class="kpis">
         <div class="k acc"><b id="kA">0</b><span>収集した事業</span></div>
-        <div class="k hold"><b id="kH">0</b><span>提供中</span></div>
-        <div class="k ex"><b id="kE">0</b><span>有料と確認</span></div>
+        <div class="k hold"><b id="kH">0</b><span>適合度 高</span></div>
+        <div class="k ex"><b id="kE">0</b><span>適合度 中</span></div>
       </div>
       <p class="meta" id="meta"></p>
-      <p class="meta">この段階では IDC の収録基準で合否を判定していません。新しい事業・サービス・商品に関する発表を広く集め、本文から項目を整理しています。AI が作成したため、使う前に出典で確認してください。</p>
+      <p class="meta">お手本（ReCute・NURA・KINTO・はこビュン等）と同じタイプ＝自社資産の別用途転用や、売り方・課金の仕組みを変えた新規事業かどうかで「適合度」を付けています。IDC 収録基準（有料実績・A/B）の厳密な判定はしていません。AI が作成したため、使う前に出典で確認してください。</p>
     </div>
   </div>
 </div></div>
@@ -103,26 +103,27 @@ const rows=[["収集したリリース",R.length],["ルール除外の後",cnt([
 const max=Math.max(1,R.length);
 $("fun").innerHTML=rows.map((r,i)=>`<div class="fr${i===3?" hi":""}"><span>${r[0]}</span><div class="bar" style="width:${Math.max(r[1]?1.2:0,r[1]/max*100)}%"></div><span class="n">${r[1].toLocaleString()}</span></div>`).join("");
 $("funTitle").textContent=`${R.length.toLocaleString()}件のリリースから ${C.length}件の事業を収集`;
-$("kA").textContent=C.length;$("kH").textContent=C.filter(c=>c.stage==="提供中").length;$("kE").textContent=C.filter(c=>String(c.paid||"").startsWith("有料")).length;
+$("kA").textContent=C.length;$("kH").textContent=C.filter(c=>c.fit==="高").length;$("kE").textContent=C.filter(c=>c.fit==="中").length;
+const FO={"高":0,"中":1,"低":2};C.sort((a,b)=>(FO[a.fit]??3)-(FO[b.fit]??3));
 const src=R.reduce((a,r)=>(a[r.src]=(a[r.src]||0)+1,a),{});
 $("meta").textContent=`TDnet ${src["TDnet"]||0}件／PR TIMES ${src["PR TIMES"]||0}件（${D.feeds||0}アカウント確認）・収集 ${String(D.collected_at||"").replace("T"," ")}`;
-const cats=C.reduce((a,c)=>(a[c.category]=(a[c.category]||0)+1,a),{});
-let cf="すべて";
-$("cf").innerHTML=[["すべて",C.length],...Object.entries(cats).sort((a,b)=>b[1]-a[1])].map(([k,v])=>`<button data-c="${esc(k)}" aria-pressed="${k===cf}">${esc(k)}<span class="cnt">${v}</span></button>`).join("");
+const cats=C.reduce((a,c)=>(a[c.fit]=(a[c.fit]||0)+1,a),{});
+let cf="高・中";
+$("cf").innerHTML=[["高・中",(cats["高"]||0)+(cats["中"]||0)],["高",cats["高"]||0],["中",cats["中"]||0],["低",cats["低"]||0],["すべて",C.length]].map(([k,v])=>`<button data-c="${esc(k)}" aria-pressed="${k===cf}">${esc(k)}<span class="cnt">${v}</span></button>`).join("");
 const card=c=>{const f=c.final||{};return `<article class="card">
 <div class="org">${esc(f.organization_name||c.entity)}　${esc(c.parent||"")}</div>
 <h3>${esc(c.business_name)}</h3>
-<div class="tags"><span class="tag">${esc(c.category)}</span><span class="tag off">${esc(c.stage)}</span><span class="tag${String(c.paid||"").startsWith("有料")?" paid":" off"}">${esc(c.paid)}</span></div>
+<div class="tags"><span class="tag${c.fit==="低"?" off":""}">適合度 ${esc(c.fit||"")}</span><span class="tag off">${esc(c.category)}</span><span class="tag off">${esc(c.stage)}</span><span class="tag${String(c.paid||"").startsWith("有料")?" paid":" off"}">${esc(c.paid)}</span></div>
 <p>${esc(f.summary)}</p>
 <dl class="kv">${c.launch_date?`<dt>提供開始</dt><dd>${esc(c.launch_date)}</dd>`:""}${c.price?`<dt>料金</dt><dd>${esc(c.price)}</dd>`:""}${c.numbers?`<dt>数値実績</dt><dd>${esc(c.numbers)}</dd>`:""}${f.customer?`<dt>顧客</dt><dd>${esc(f.customer)}</dd>`:""}</dl>
-${c.hints?`<div class="hint"><b>IDC基準の手がかり：</b>${esc(c.hints)}</div>`:""}
+${c.fit_reason?`<div class="hint"><b>適合の理由：</b>${esc(c.fit_reason)}</div>`:""}${c.hints?`<p class="org">IDC基準の手がかり：${esc(c.hints)}</p>`:""}
 <details class="more"><summary>課題・価値・機能・独自性を見る</summary>
 ${f.problem?`<span class="lbl">課題</span><p>${esc(f.problem)}</p>`:""}${f.value?`<span class="lbl">提供価値</span><p>${esc(f.value)}</p>`:""}${f.assets?`<span class="lbl">活用資産</span><p>${esc(f.assets)}</p>`:""}
 ${f.features?`<span class="lbl">機能・特徴</span><div class="feat">${esc(f.features)}</div>`:""}${f.uniqueness?`<span class="lbl">独自性</span><p>${esc(f.uniqueness)}</p>`:""}
 </details>
 <span class="lbl">出典</span>${(c.sources||[]).map(s=>`<div class="src"><a href="${url(s.url)}">${esc(s.title||s.url)}</a>（${esc(s.published)}）</div>`).join("")}</article>`};
 function draw(){const q=$("q").value.trim().toLowerCase();
- const list=C.filter(c=>(cf==="すべて"||c.category===cf)&&(!q||JSON.stringify([c.entity,c.business_name,c.company_code,c.final&&c.final.summary]).toLowerCase().includes(q)));
+ const list=C.filter(c=>(cf==="すべて"||(cf==="高・中"?c.fit!=="低":c.fit===cf))&&(!q||JSON.stringify([c.entity,c.business_name,c.company_code,c.final&&c.final.summary]).toLowerCase().includes(q)));
  $("cards").innerHTML=list.length?list.map(card).join(""):`<div class="empty">該当する事業はありません。</div>`}
 $("cf").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cf=b.dataset.c;$("cf").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
 $("q").addEventListener("input",draw);

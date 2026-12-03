@@ -29,7 +29,9 @@ dropped = [r for r in recs if not r.get("collect", True)]
 done_ids = {i for r in recs for i in r.get("release_ids", [])}
 drop_ids = {i: r.get("note", "") for r in dropped for i in r.get("release_ids", [])}
 CAT_ORDER = ["新規事業・新会社", "新サービス", "新商品", "実証・PoC", "提携・共同開発", "実績・続報", "機能追加・リニューアル", "その他"]
-got.sort(key=lambda r: (CAT_ORDER.index(r.get("category")) if r.get("category") in CAT_ORDER else 99, r.get("company_code", "")))
+FIT = {"高": 0, "中": 1, "低": 2}
+got.sort(key=lambda r: (FIT.get(r.get("fit"), 3), CAT_ORDER.index(r.get("category")) if r.get("category") in CAT_ORDER else 99, r.get("company_code", "")))
+fin = [r for r in got if r.get("fit") in ("高", "中")]
 
 
 def sheet(ws, header, rows, widths=None, freeze="B2"):
@@ -54,8 +56,11 @@ ws = wb.active; ws.title = "⓪前提"
 premise = [
     ("この表は何か", f"{start}〜{end} に国内上場企業（約3,700社）とその子会社が出したリリースから、"
                     "新しい事業・サービス・商品に関する発表を広く集め、IDC マスター形式に整理したもの。"),
-    ("収集方針", "この段階では IDC の収録基準による合否判定をしない（実証・提携・予定段階も含めて広く収集）。"
-               "収録の判断は、②の「段階」「有料」「数値実績」「IDC基準の手がかり」を見て後で行う。"),
+    ("収集方針", "お手本（ReCute・NURA・KINTO・はこビュン等の13事例）と同じタイプ＝既存企業が自社資産を別用途に転用、"
+               "または売り方・課金の仕組みを変えた新規事業を狙って収集。各事業に「適合度」（高・中・低）を付けた。"
+               "IDC 収録基準（有料実績・A/B）の厳密な判定はしていない。"),
+    ("適合度", "高＝お手本と同じタイプと本文から言える／中＝新しい事業だが仕組みの新しさが弱い・発表段階・続報／低＝新商品・機能追加など。"
+             "⑦最終整形には高・中のみ載せる。"),
     ("情報源", "TDnet（適時開示・全上場企業）＋ PR TIMES（上場企業と名前が一致した企業アカウントの RSS）。"
              "企業サイトのみの発表、別名の子会社アカウントは取りこぼす可能性がある。"),
     ("処理の流れ", "①全リリース収集（プログラム）→ ②ルールで決算・人事等を除外 → ③AI 一次選別（Haiku） → "
@@ -74,6 +79,7 @@ summary = [
     ("ルール除外（決算・人事等）", pre.get("dropped_by_rule", "")),
     ("AI 一次選別の候補", sum(1 for r in screen.values() if r.get("screen_label") != "対象外")),
     ("収集した事業（統合後）", len(got)),
+    ("　適合度", " / ".join(f"{k} {sum(r.get('fit') == k for r in got)}" for k in ("高", "中", "低"))),
     ("　分類別", " / ".join(f"{k} {v}" for k, v in cat.most_common())),
     ("　段階別", " / ".join(f"{k} {v}" for k, v in stg.most_common())),
     ("　有料かどうか", " / ".join(f"{k} {v}" for k, v in paid.most_common())),
@@ -81,20 +87,20 @@ summary = [
 ]
 sheet(ws, ["項目", "値"], summary, {1: 36, 2: 90})
 
-HDR2 = ["分類", "段階", "コード", "事業主体", "親会社", "区分", "事業・サービス名", "概要", "提供開始", "有料", "料金",
+HDR2 = ["適合度", "適合の理由", "分類", "段階", "コード", "事業主体", "親会社", "区分", "事業・サービス名", "概要", "提供開始", "有料", "料金",
         "数値実績", "IDC基準の手がかり", "顧客", "課題", "提供価値", "活用資産", "出典"]
 
 
 def row(r):
     f = r.get("final") or {}
     src = "\n".join(f"{s.get('title','')} ({s.get('published','')}) {s.get('url','')}" for s in r.get("sources", []))
-    return [r.get("category"), r.get("stage"), r.get("company_code"), r.get("entity"), r.get("parent"), r.get("entity_type"),
+    return [r.get("fit"), r.get("fit_reason"), r.get("category"), r.get("stage"), r.get("company_code"), r.get("entity"), r.get("parent"), r.get("entity_type"),
             r.get("business_name"), f.get("summary"), r.get("launch_date"), r.get("paid"), r.get("price"), r.get("numbers"),
             r.get("hints"), f.get("customer"), f.get("problem"), f.get("value"), f.get("assets"), src]
 
 
-W = {i: 28 for i in range(1, 19)}; W.update({1: 14, 2: 12, 3: 7, 6: 9, 9: 12, 10: 14, 8: 50, 18: 60})
-sheet(wb.create_sheet("②収集一覧"), HDR2, [row(r) for r in got], W, "H2")
+W = {i: 28 for i in range(1, 21)}; W.update({1: 8, 2: 36, 3: 14, 4: 12, 5: 7, 8: 9, 11: 12, 12: 14, 10: 50, 20: 60})
+sheet(wb.create_sheet("②収集一覧"), HDR2, [row(r) for r in got], W, "J2")
 
 rows = []
 for r in rel:
@@ -114,7 +120,7 @@ FINAL_COLS = ["master_id", "organization_name", "url", "location", "summary", "f
               "target2_industry", "target2_department", "skills", "assets", "description", "customer", "problem",
               "value", "features", "uniqueness"]
 wide = ("summary", "assets", "customer", "problem", "value", "features", "uniqueness")
-sheet(wb.create_sheet("⑦最終整形"), FINAL_COLS, [[(r.get("final") or {}).get(k, "") for k in FINAL_COLS] for r in got],
+sheet(wb.create_sheet("⑦最終整形"), FINAL_COLS, [[(r.get("final") or {}).get(k, "") for k in FINAL_COLS] for r in fin],
       {i: (60 if k in wide else 16) for i, k in enumerate(FINAL_COLS, 1)}, "C2")
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
