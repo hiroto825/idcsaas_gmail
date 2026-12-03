@@ -91,7 +91,7 @@ input[type=date]{font:inherit;font-size:16px;width:100%;padding:9px 10px;border:
         <div><b id="tRel">—</b>収集リリース数の目安</div>
         <div><b>0円</b>費用</div>
       </div>
-      <p class="note">目安は 2026年11月の実測（TDnet 約170件／営業日、ルール除外後 約35%）からの概算。PR TIMES の件数は初回実行後に更新します。</p>
+      <p class="note">目安は 2026年11〜12月の実測（TDnet 約130〜170件／営業日＋PR TIMES、ルール除外後 約50%）からの概算。</p>
     </div>
   </div>
 </div></div>
@@ -127,10 +127,10 @@ function render(){
   $("days").textContent=Math.max(days,0);
   const rel=Math.round(biz*170*1.4),screen=Math.round(rel*.35),cand=Math.round(screen*.3);
   const st=[
-    ["1","リリース収集","TDnet（全上場企業）＋ PR TIMES（約1,500社の企業ページ）",`${rel.toLocaleString()}件`,"約25分",25+days*.3,false],
+    ["1","リリース収集","TDnet（全上場企業）＋ PR TIMES（2,160社・2,580アカウント）",`${rel.toLocaleString()}件`,"約10分",10+days*.5,false],
     ["2","ルール除外","決算・配当・人事などをキーワードで除外",`→ ${screen.toLocaleString()}件`,"数秒",0,false],
-    ["3","AI 一次選別","Haiku がタイトルと概要で「候補／対象外」を判定",`→ ${cand.toLocaleString()}件`,fmtMin(5+screen/60),5+screen/60,true],
-    ["4","AI 精査","Sonnet が本文を読み、収録・保留・除外を判定",`候補 ${cand}件`,fmtMin(10+cand*1.5),10+cand*1.5,true],
+    ["3","AI 一次選別","Haiku がお手本（ReCute・KINTO 等）と同じタイプの新規事業かをタイトルと概要で判定",`→ ${cand.toLocaleString()}件`,fmtMin(5+screen/60),5+screen/60,true],
+    ["4","AI 情報整理","Sonnet が本文を読み、⑦の項目と適合度（高・中・低）を整理",`候補 ${cand}件`,fmtMin(5+cand*.3),5+cand*.3,true],
     ["5","出力","Excel"+($("viewer").checked?"＋閲覧用HTML":"")+($("sheet").checked?"＋スプレッドシート":""),"⓪〜⑦シート","数分",3,false]];
   $("route").innerHTML=st.map(r=>`<li class="st${r[6]?" ai":""}"><div class="dot">${r[0]}</div><div><h3>${r[1]}</h3><p>${r[2]}</p></div><div class="fig">${r[3]}<small>${r[4]}</small></div></li>`).join("");
   $("tTime").textContent=bad?"—":fmtMin(st.reduce((a,r)=>a+r[5],0));
