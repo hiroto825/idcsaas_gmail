@@ -28,6 +28,48 @@ def norm_url(u):
     return re.sub(r"^www\.", "", u)
 
 
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+_seen = {}
+
+
+def full_url(u):
+    u = str(u or "").strip()
+    if not u:
+        return ""
+    return u if re.match(r"^https?://", u) else "https://" + u
+
+
+def opens(u):
+    """True if the URL answers with a non-error status (redirects followed)."""
+    import urllib.request
+    if u in _seen:
+        return _seen[u]
+    ok = False
+    for method in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(u, method=method, headers={"User-Agent": UA, "Accept-Language": "ja"})
+            with urllib.request.urlopen(req, timeout=20) as res:
+                ok = res.status < 400
+        except Exception:
+            ok = False
+        if ok:
+            break
+    _seen[u] = ok
+    return ok
+
+
+def working_url(r):
+    """First URL that actually opens: official URL, then pages the skeleton step read, then the release itself."""
+    cands = [(r.get("final") or {}).get("url")]
+    cands += [s if isinstance(s, str) else s.get("url") for s in r.get("skeleton_sources", [])]
+    cands += [s.get("url") for s in r.get("sources", []) if isinstance(s, dict)]
+    for u in cands:
+        u = full_url(u)
+        if u and opens(u):
+            return u
+    return ""
+
+
 def same(a, b):
     """Same business: same organization and (same specific URL, or same summary opening)."""
     if norm(a[IO]) != norm(b[IO]):
@@ -52,10 +94,14 @@ def main():
     rows, dup, hole = [], 0, 0
     for r in got:
         f = r.get("final") or {}
-        if str(r.get("skeleton", "")).startswith("B") or any(not str(f.get(k) or "").strip() for k in REQ):
+        if str(r.get("skeleton", "")).startswith("B") or any(not str(f.get(k) or "").strip() for k in REQ if k != "url"):
             hole += 1
             continue
         row = [str(f.get(k) or "") for k in FINAL_COLS]
+        row[IU] = working_url(r)
+        if not row[IU]:                       # no URL that opens -> leave it out
+            hole += 1
+            continue
         if any(same(row, e) for e in existing + rows):
             dup += 1
             continue

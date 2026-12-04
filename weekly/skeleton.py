@@ -54,6 +54,7 @@ def apply(run_dir, recs):
                 f[k] = s[k]
         if s.get("features"):
             f["features"] = fmt_features(s["features"])
+        r["skeleton_sources"] = s.get("sources", [])
         if s.get("url"):
             f["url"] = s["url"]
         r["final"], r["skeleton"] = f, "A"

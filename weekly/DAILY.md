@@ -34,8 +34,13 @@ D=$(TZ=Asia/Tokyo date -d yesterday +%F); RUN=${D}_${D}; echo $RUN
    `weekly/data/runs/$RUN/existing.json` に保存（取得結果が空なら `[]`）
 2. `cd weekly && python3 sheet_rows.py --run $RUN --existing data/runs/$RUN/existing.json`
    → `data/runs/$RUN/sheet_rows.json`（シートに既にある事業は除外済み）
+   url 列は実際に開けることを確認済みのものだけ（公式ページが開けなければ読んだページ→リリースURLの順に差し替え、どれも開けなければその行は出さない）
 3. 行があれば append_values（range `シート1!A1`）で追記。1回 20 行までに分けて順に送る
 4. もう一度 get_values で最終行付近を読み、追記されたことを確認
+
+5. 「実行ログ」シートに1行追記する（append_values、range `実行ログ!A1`）。列:
+   No（前行+1）｜対象期間（$D）｜実行日時（JST, `TZ=Asia/Tokyo date '+%F %H:%M'`）｜実行種別（定期）｜リリース件数｜ルール除外後｜候補件数｜適合 高｜適合 中｜適合 低｜シート追加件数｜追加行（シート1 の「n〜m行目」）｜結果・備考（成功／どこで失敗したか、重複除外件数など）
+   件数は `python3 weekly/status.py --run $RUN` と collect_output の fit 集計から取る。途中で失敗した場合も分かる範囲で記録する
 
 ## 3. Slack 通知（毎回送る。0件でも送る）
 slack_send_message で channel_id `U05TS3HSRK2` に送る。形式:
