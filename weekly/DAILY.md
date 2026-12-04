@@ -24,7 +24,7 @@ D=$(TZ=Asia/Tokyo date -d yesterday +%F); RUN=${D}_${D}; echo $RUN
 7. `python3 weekly/status.py --run $RUN` で抜けがないか確認。抜けたバッチは同じプロンプトで再実行
 8. 骨子: `cd weekly && python3 skeleton.py --run $RUN --batch 12` → `skeleton_input_XX.json` ごとに Sonnet サブエージェント:
    ```
-   /home/user/idcsaas_gmail/weekly/SKELETON_BRIEF.md を読み、その指示どおりに RUN=<RUN>, XX=<XX> で実行してください（SKELETON_PROMPT.md も必ず全文読むこと）。作業用ファイルはスクラッチパッド配下に置くこと。数値の対応づけに推定が入る場合、その数値は書かないこと。
+   /home/user/idcsaas_gmail/weekly/SKELETON_BRIEF.md を読み、その指示どおりに RUN=<RUN>, XX=<XX> で実行してください（SKELETON_PROMPT.md も必ず全文読むこと）。作業用ファイルはスクラッチパッド配下に置くこと。数値の対応づけに推定が入る場合、その数値は書かないこと。features の文字数合わせで文を足すときは句点が「。。」と重ならないようにすること。
    ```
    全バッチで `python3 skeleton.py --run $RUN --check XX` が NG 0 になることを確認。`grep -l '。。'` で句点の重なりがあれば `。` に直す
 - WebSearch はどの工程でも使わない（fetch_text.py だけ）
