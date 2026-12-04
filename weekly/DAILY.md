@@ -3,7 +3,7 @@
 前日1日分（JST）の上場企業リリースを調べ、⑦最終整形の行を Google スプレッドシートに追記し、Slack に通知する。
 人の確認は挟まない。途中で止めずに最後まで流すこと。
 
-- 追記先: https://docs.google.com/spreadsheets/d/1Ai0K4izJK_C_XPm6hB4mYP0kM5Of4vZ3RobnpHahl9s （シート「シート1」、A〜AD の30列、1行目は見出し）
+- 追記先: https://docs.google.com/spreadsheets/d/1Ai0K4izJK_C_XPm6hB4mYP0kM5Of4vZ3RobnpHahl9s （シート「収集データ」、A〜AD の30列、1行目は見出し）
 - 通知先: Slack のユーザー本人への DM（channel_id = `U05TS3HSRK2`）
 
 ## 0. 準備
@@ -30,16 +30,16 @@ D=$(TZ=Asia/Tokyo date -d yesterday +%F); RUN=${D}_${D}; echo $RUN
 - WebSearch はどの工程でも使わない（fetch_text.py だけ）
 
 ## 2. シートへ追記
-1. Google Sheets の get_values で `シート1!A1:AD5000` を読み、`values` をそのまま JSON 配列で
+1. Google Sheets の get_values で `収集データ!A1:AD5000` を読み、`values` をそのまま JSON 配列で
    `weekly/data/runs/$RUN/existing.json` に保存（取得結果が空なら `[]`）
 2. `cd weekly && python3 sheet_rows.py --run $RUN --existing data/runs/$RUN/existing.json`
    → `data/runs/$RUN/sheet_rows.json`（シートに既にある事業は除外済み）
    url 列は実際に開けることを確認済みのものだけ（公式ページが開けなければ読んだページ→リリースURLの順に差し替え、どれも開けなければその行は出さない）
-3. 行があれば append_values（range `シート1!A1`）で追記。1回 20 行までに分けて順に送る
+3. 行があれば append_values（range `収集データ!A1`）で追記。1回 20 行までに分けて順に送る
 4. もう一度 get_values で最終行付近を読み、追記されたことを確認
 
 5. 「実行ログ」シートに1行追記する（append_values、range `実行ログ!A1`）。列:
-   No（前行+1）｜対象期間（$D）｜実行日時（JST, `TZ=Asia/Tokyo date '+%F %H:%M'`）｜実行種別（定期）｜リリース件数｜ルール除外後｜候補件数｜適合 高｜適合 中｜適合 低｜シート追加件数｜追加行（シート1 の「n〜m行目」）｜結果・備考（成功／どこで失敗したか、重複除外件数など）
+   No（前行+1）｜対象期間（$D）｜実行日時（JST, `TZ=Asia/Tokyo date '+%F %H:%M'`）｜実行種別（定期）｜リリース件数｜ルール除外後｜候補件数｜適合 高｜適合 中｜適合 低｜シート追加件数｜追加行（収集データ の「n〜m行目」）｜結果・備考（成功／どこで失敗したか、重複除外件数など）
    件数は `python3 weekly/status.py --run $RUN` と collect_output の fit 集計から取る。途中で失敗した場合も分かる範囲で記録する
 
 ## 3. Slack 通知（毎回送る。0件でも送る）
